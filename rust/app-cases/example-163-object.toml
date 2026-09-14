@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["object", "patch", "$DAGPB_WITH_LINK", "rm-link", "--allow-non-unixfs", "foo"]
+status.code = 1
+fs.sandbox = true

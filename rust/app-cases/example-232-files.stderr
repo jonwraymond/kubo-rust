@@ -1,0 +1,24 @@
+Error: expected 1 argument(s), got 2
+
+USAGE
+  ipfs files mkdir <path> - Make directories.
+
+  ipfs files mkdir [--parents | -p] [--cid-version=<cid-version> | --cid-ver]
+                   [--hash=<hash>] [--] <path>
+
+  Create the directory if it does not already exist.
+  
+  The directory will have the same CID version and hash function of the
+  parent directory unless the --cid-version and --hash options are used.
+  
+  NOTE: All paths must be absolute.
+  
+  Examples:
+  
+      $ ipfs files mkdir /test/newdir
+      $ ipfs files mkdir -p /test/does/not/exist/yet
+
+  For more information about each command, use:
+  'ipfs files mkdir <subcmd> --help'
+
+

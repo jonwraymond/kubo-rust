@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "--json", "Experimental.UrlstoreEnabled", "true"]
+status.code = 0
+fs.sandbox = true

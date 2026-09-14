@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "AutoTLS.RegistrationDelay", "a b"]
+status.code = 1
+fs.sandbox = true

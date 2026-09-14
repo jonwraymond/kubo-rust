@@ -1,0 +1,12 @@
+Error: invalid path '[CWD]', argument 'encoded_file' does not support directories
+
+USAGE
+  ipfs multibase transcode <encoded_file> - Transcode multibase string between
+                                            bases
+
+  ipfs multibase transcode [-b=<b>] [--] <encoded_file>
+
+  For more information about each command, use:
+  'ipfs multibase transcode <subcmd> --help'
+
+

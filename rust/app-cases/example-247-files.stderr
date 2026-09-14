@@ -1,0 +1,18 @@
+Error: expected 2 argument(s), got 3
+
+USAGE
+  ipfs files write <path> <data> - Append to (modify) a file in MFS.
+
+  ipfs files write [--offset=<offset> | -o] [--create | -e] [--parents | -p]
+                   [--truncate | -t] [--count=<count> | -n] [--raw-leaves]
+                   [--cid-version=<cid-version> | --cid-ver] [--hash=<hash>]
+                   [--] <path> <data>
+
+  A low-level MFS command that allows you to append data to a file. If you want
+  to add a file without modifying an existing one, use 'ipfs add --to-files'
+  instead.
+
+  For more information about each command, use:
+  'ipfs files write <subcmd> --help'
+
+

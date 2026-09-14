@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "--json", "AutoTLS.Enabled", "true"]
+status.code = 1
+fs.sandbox = true

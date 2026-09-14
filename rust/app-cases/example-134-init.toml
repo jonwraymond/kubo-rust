@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["init", "--empty-repo=false", "--profile=$profile"]
+status.code = 1
+fs.sandbox = true

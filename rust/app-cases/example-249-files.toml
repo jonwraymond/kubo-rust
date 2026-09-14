@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["files", "mv", "/cats/this/is", "/cats/"]
+status.code = 1
+fs.sandbox = true

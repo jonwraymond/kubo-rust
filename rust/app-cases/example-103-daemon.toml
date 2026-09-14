@@ -1,0 +1,5 @@
+bin.name = "kubo"
+args = ["daemon", "--mount"]
+env.add.IPFS_FUSE_DEBUG = "1"
+status.code = 1
+fs.sandbox = true

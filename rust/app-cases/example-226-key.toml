@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["key", "rename", "generated_ed25519_key", "fooed"]
+status.code = 1
+fs.sandbox = true

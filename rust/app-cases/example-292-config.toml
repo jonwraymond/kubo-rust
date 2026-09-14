@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "--json", "API.HTTPHeaders.Access-Control-Allow-Headers", '[\"X-Requested-With\"]']
+status.code = 1
+fs.sandbox = true

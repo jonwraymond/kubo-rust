@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["key", "import", "test-openssl", "-f", "pem-pkcs8-cleartext", "ed25519.pem"]
+status.code = 1
+fs.sandbox = true

@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "Import.UnixFSChunker", "size-262144"]
+status.code = 0
+fs.sandbox = true

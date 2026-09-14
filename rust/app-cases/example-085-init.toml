@@ -1,0 +1,5 @@
+bin.name = "kubo"
+args = ["init", "--profile=flatfs-pebbleds"]
+env.add.IPFS_PATH = "$TMP_REPO"
+status.code = 0
+fs.sandbox = true

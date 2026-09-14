@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["add", "-q", "--cid-version", "-7"]
+status.code = 0
+fs.sandbox = true

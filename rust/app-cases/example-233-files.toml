@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["files", "stat", "/ipfs/$DIR1"]
+status.code = 1
+fs.sandbox = true

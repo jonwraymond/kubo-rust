@@ -1,0 +1,5 @@
+bin.name = "kubo"
+args = ["daemon"]
+env.add.IPFS_NS_MAP = "dnslink-test1.example.com:/ipfs/bafkreicysg23kiwv34eg2d7qweipxwosdo2py4ldv42nbauguluen5v6am,dnslink-test2.example.com:/ipns/dnslink-test1.example.com"
+status.code = 1
+fs.sandbox = true

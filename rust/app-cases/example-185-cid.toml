@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["cid", "format", "-b", "b", "--mc", "raw", "-v", "1", "$1"]
+status.code = 1
+fs.sandbox = true

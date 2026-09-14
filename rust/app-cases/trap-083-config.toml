@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "日本語", "5s"]
+status.code = 1
+fs.sandbox = true

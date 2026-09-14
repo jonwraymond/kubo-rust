@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["dag", "get", "$DIR_CID"]
+status.code = 1
+fs.sandbox = true

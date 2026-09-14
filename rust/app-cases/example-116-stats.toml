@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["stats", "provide"]
+status.code = 1
+fs.sandbox = true

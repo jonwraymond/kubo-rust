@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "Bootstrap", "--expand-auto"]
+status.code = 1
+fs.sandbox = true

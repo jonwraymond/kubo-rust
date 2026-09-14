@@ -1,0 +1,1219 @@
+{"args":["a..b","Hello World"],"error":"unsupported multibase encoding: a..b","fn":"Format"}
+{"args":["emoji 👍🏽 mix./x/**/*.json","é"],"error":"unsupported multibase encoding: emoji 👍🏽 mix./x/**/*.json","fn":"Format"}
+{"args":["a:b:cns:key.path","line1\nline2"],"error":"unsupported multibase encoding: a:b:cns:key.path","fn":"Format"}
+{"args":["a.b.c","a:b:c"],"error":"unsupported multibase encoding: a.b.c","fn":"Format"}
+{"args":["abc","abc"],"error":"unsupported multibase encoding: abc","fn":"Format"}
+{"args":["  padded  line1\nline2","İstanbul"],"error":"unsupported multibase encoding:   padded  line1\nline2","fn":"Format"}
+{"args":["a.b.c","abc"],"error":"unsupported multibase encoding: a.b.c","fn":"Format"}
+{"args":["ns:key.pathHello World","tab\tseparated"],"error":"unsupported multibase encoding: ns:key.pathHello World","fn":"Format"}
+{"args":["key_name-1","a😀b😀cab"],"error":"unsupported multibase encoding: key_name-1","fn":"Format"}
+{"args":["trailing.","hello world"],"error":"unsupported multibase encoding: trailing.","fn":"Format"}
+{"args":["hello world","﻿bom日本語のテキスト"],"error":"unsupported multibase encoding: hello world","fn":"Format"}
+{"args":[":","emoji 👍🏽 mix"],"error":"unsupported multibase encoding: :","fn":"Format"}
+{"args":["hello world","ΣΊΣΥΦΟΣ"],"error":"unsupported multibase encoding: hello world","fn":"Format"}
+{"args":["{name} has {count} items","a.b.cns:key.path"],"error":"unsupported multibase encoding: {name} has {count} items","fn":"Format"}
+{"args":["./x/**/*.json","ünïcödé"],"error":"unsupported multibase encoding: ./x/**/*.json","fn":"Format"}
+{"args":[":","tab\tseparated"],"error":"unsupported multibase encoding: :","fn":"Format"}
+{"args":[":","straße"],"error":"unsupported multibase encoding: :","fn":"Format"}
+{"args":["é","hello"],"error":"unsupported multibase encoding: é","fn":"Format"}
+{"args":["src/a/b.tsline1\nline2",""],"error":"unsupported multibase encoding: src/a/b.tsline1\nline2","fn":"Format"}
+{"args":["emoji 👍🏽 mix","ns:key.path:"],"error":"unsupported multibase encoding: emoji 👍🏽 mix","fn":"Format"}
+{"args":["hello","ns:key.path"],"error":"unsupported multibase encoding: hello","fn":"Format"}
+{"args":["ab","AB"],"error":"unsupported multibase encoding: ab","fn":"Format"}
+{"args":["hello worldHello World","{name} has {count} items"],"error":"unsupported multibase encoding: hello worldHello World","fn":"Format"}
+{"args":["a:b:c","emoji 👍🏽 mix日本語のテキスト"],"error":"unsupported multibase encoding: a:b:c","fn":"Format"}
+{"args":["Hello World","ünïcödé"],"error":"unsupported multibase encoding: Hello World","fn":"Format"}
+{"args":["line1\nline2","ns:key.path"],"error":"unsupported multibase encoding: line1\nline2","fn":"Format"}
+{"args":["  padded  ","trailing."],"error":"unsupported multibase encoding:   padded  ","fn":"Format"}
+{"args":["b","abc"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"Format"}
+{"args":["HELLO","Hello World"],"error":"unsupported multibase encoding: HELLO","fn":"Format"}
+{"args":["trailing.","İstanbul"],"error":"unsupported multibase encoding: trailing.","fn":"Format"}
+{"args":["hello world","trailing."],"error":"unsupported multibase encoding: hello world","fn":"Format"}
+{"args":[":a:b:c","straße日本語のテキスト"],"error":"unsupported multibase encoding: :a:b:c","fn":"Format"}
+{"args":["a.b.c","ab"],"error":"unsupported multibase encoding: a.b.c","fn":"Format"}
+{"args":["ns:key.path","ab"],"error":"unsupported multibase encoding: ns:key.path","fn":"Format"}
+{"args":[".leadingHELLO","tab\tseparated"],"error":"unsupported multibase encoding: .leadingHELLO","fn":"Format"}
+{"args":["key_name-1","ΣΊΣΥΦΟΣ"],"error":"unsupported multibase encoding: key_name-1","fn":"Format"}
+{"args":["a..bHELLO","hello"],"error":"unsupported multibase encoding: a..bHELLO","fn":"Format"}
+{"args":["1","key_name-1"],"error":"unsupported multibase encoding: 1","fn":"Format"}
+{"args":["ab","😀  padded  "],"error":"unsupported multibase encoding: ab","fn":"Format"}
+{"args":["a","ΣΊΣΥΦΟΣ"],"error":"unsupported multibase encoding: a","fn":"Format"}
+{"args":["ns:key.path","at"],"error":"unsupported multibase encoding: ns:key.path","fn":"Format"}
+{"args":[":","ünïcödé"],"error":"unsupported multibase encoding: :","fn":"Format"}
+{"args":[":a😀b😀c","line1\nline2src/a/b.ts"],"error":"unsupported multibase encoding: :a😀b😀c","fn":"Format"}
+{"args":["hello world","a.b.c"],"error":"unsupported multibase encoding: hello world","fn":"Format"}
+{"args":["","a😀b😀c"],"error":"empty multibase encoding","fn":"Format"}
+{"args":["﻿bom","bom"],"error":"unsupported multibase encoding: ﻿bom","fn":"Format"}
+{"args":["./x/**/*.json","ab"],"error":"unsupported multibase encoding: ./x/**/*.json","fn":"Format"}
+{"args":["B","ab"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"Format"}
+{"args":["ns:key.path","  padded  "],"error":"unsupported multibase encoding: ns:key.path","fn":"Format"}
+{"args":["AB","ab"],"error":"unsupported multibase encoding: AB","fn":"Format"}
+{"args":["a😀b😀c","{name} has {count} items"],"error":"unsupported multibase encoding: a😀b😀c","fn":"Format"}
+{"args":["  padded  ",".leading"],"error":"unsupported multibase encoding:   padded  ","fn":"Format"}
+{"args":["﻿bom","😀"],"error":"unsupported multibase encoding: ﻿bom","fn":"Format"}
+{"args":["","ns:key.path"],"error":"empty multibase encoding","fn":"Format"}
+{"args":["ahello world","😀"],"error":"unsupported multibase encoding: ahello world","fn":"Format"}
+{"args":["abc","key_name-1"],"error":"unsupported multibase encoding: abc","fn":"Format"}
+{"args":[":","key_name-1"],"error":"unsupported multibase encoding: :","fn":"Format"}
+{"args":["","straße"],"error":"empty multibase encoding","fn":"Format"}
+{"args":["line1\nline2","a..b"],"error":"unsupported multibase encoding: line1\nline2","fn":"Format"}
+{"args":["abchello","abc"],"error":"unsupported multibase encoding: abchello","fn":"Format"}
+{"args":["abhello world","😀"],"error":"unsupported multibase encoding: abhello world","fn":"Format"}
+{"args":["emoji 👍🏽 mixkey_name-1","éa:b:c"],"error":"unsupported multibase encoding: emoji 👍🏽 mixkey_name-1","fn":"Format"}
+{"args":["a😀b😀c","İstanbul"],"error":"unsupported multibase encoding: a😀b😀c","fn":"Format"}
+{"args":["ünïcödéab","aline1\nline2"],"error":"unsupported multibase encoding: ünïcödéab","fn":"Format"}
+{"args":["","hello world"],"error":"empty multibase encoding","fn":"Format"}
+{"args":["﻿bomtrailing.","éa😀b😀c"],"error":"unsupported multibase encoding: ﻿bomtrailing.","fn":"Format"}
+{"args":["hello","straße"],"error":"unsupported multibase encoding: hello","fn":"Format"}
+{"args":["é","İstanbulline1\nline2"],"error":"unsupported multibase encoding: é","fn":"Format"}
+{"args":["HELLO",":"],"error":"unsupported multibase encoding: HELLO","fn":"Format"}
+{"args":["HELLO{name} has {count} items","ünïcödé"],"error":"unsupported multibase encoding: HELLO{name} has {count} items","fn":"Format"}
+{"args":["﻿bom","{name} has {count} items"],"error":"unsupported multibase encoding: ﻿bom","fn":"Format"}
+{"args":["a..b  padded  ","a..b"],"error":"unsupported multibase encoding: a..b  padded  ","fn":"Format"}
+{"args":["trailing.","in"],"error":"unsupported multibase encoding: trailing.","fn":"Format"}
+{"args":["日本語のテキスト","abc"],"error":"unsupported multibase encoding: 日本語のテキスト","fn":"Format"}
+{"args":["ΣΊΣΥΦΟΣ","ΊΣΥΦΟ"],"error":"unsupported multibase encoding: ΣΊΣΥΦΟΣ","fn":"Format"}
+{"args":["﻿bom","a.b.c"],"error":"unsupported multibase encoding: ﻿bom","fn":"Format"}
+{"args":["abc","hello"],"error":"unsupported multibase encoding: abc","fn":"Format"}
+{"args":["a:b:c","a😀b😀c"],"error":"unsupported multibase encoding: a:b:c","fn":"Format"}
+{"args":["😀straße","aß"],"error":"unsupported multibase encoding: 😀straße","fn":"Format"}
+{"args":["src/a/b.ts","line1\nline2"],"error":"unsupported multibase encoding: src/a/b.ts","fn":"Format"}
+{"args":["a:b:c","İstanbul"],"error":"unsupported multibase encoding: a:b:c","fn":"Format"}
+{"args":["abc","a..b"],"error":"unsupported multibase encoding: abc","fn":"Format"}
+{"args":[".leadingns:key.path","tab\tseparated"],"error":"unsupported multibase encoding: .leadingns:key.path","fn":"Format"}
+{"args":["straße","ns:key.path"],"error":"unsupported multibase encoding: straße","fn":"Format"}
+{"args":[":",":"],"error":"unsupported multibase encoding: :","fn":"Format"}
+{"args":["tab\tseparated","ARATED"],"error":"unsupported multibase encoding: tab\tseparated","fn":"Format"}
+{"args":["İstanbul","😀"],"error":"unsupported multibase encoding: İstanbul","fn":"Format"}
+{"args":["src/a/b.ts","a.b.c"],"error":"unsupported multibase encoding: src/a/b.ts","fn":"Format"}
+{"args":["y_na","key_name-1"],"error":"unsupported multibase encoding: y_na","fn":"Format"}
+{"args":["a",""],"error":"unsupported multibase encoding: a","fn":"Format"}
+{"args":["é","a.b.cabc"],"error":"unsupported multibase encoding: é","fn":"Format"}
+{"args":[".leading","line1\nline2"],"error":"unsupported multibase encoding: .leading","fn":"Format"}
+{"args":["Hello World","a😀b😀c"],"error":"unsupported multibase encoding: Hello World","fn":"Format"}
+{"args":["src/a/b.ts","a😀b😀c"],"error":"unsupported multibase encoding: src/a/b.ts","fn":"Format"}
+{"args":["./x/**/*.json","line1\nline2"],"error":"unsupported multibase encoding: ./x/**/*.json","fn":"Format"}
+{"args":["trailing.ab",".A"],"error":"unsupported multibase encoding: trailing.ab","fn":"Format"}
+{"args":["line1\nline2","\n"],"error":"unsupported multibase encoding: line1\nline2","fn":"Format"}
+{"args":["","ab"],"error":"empty multibase encoding","fn":"Format"}
+{"args":["straße","a😀b😀c"],"error":"unsupported multibase encoding: straße","fn":"Format"}
+{"args":["a😀b😀c","a😀b😀c"],"error":"unsupported multibase encoding: a😀b😀c","fn":"Format"}
+{"args":["tab\tseparated","日本語のテキスト"],"error":"unsupported multibase encoding: tab\tseparated","fn":"Format"}
+{"args":["emoji 👍🏽 mixns:key.path","ke"],"error":"unsupported multibase encoding: emoji 👍🏽 mixns:key.path","fn":"Format"}
+{"args":["hello world","ns:key.patha..b"],"error":"unsupported multibase encoding: hello world","fn":"Format"}
+{"args":["trailing.","{name} has {count} itemskey_name-1"],"error":"unsupported multibase encoding: trailing.","fn":"Format"}
+{"args":["hello",""],"error":"unsupported multibase encoding: hello","fn":"Format"}
+{"args":["E2","HELLOline1\nline2"],"error":"unsupported multibase encoding: E2","fn":"Format"}
+{"args":["","ünïcödé"],"error":"empty multibase encoding","fn":"Format"}
+{"args":["a😀b😀c","emoji 👍🏽 mix"],"error":"unsupported multibase encoding: a😀b😀c","fn":"Format"}
+{"args":["é",".leading"],"error":"unsupported multibase encoding: é","fn":"Format"}
+{"args":["a{name} has {count} items","ns:key.path"],"error":"unsupported multibase encoding: a{name} has {count} items","fn":"Format"}
+{"args":["İstanbul","trailing."],"error":"unsupported multibase encoding: İstanbul","fn":"Format"}
+{"args":["ns:key.path","日本語のテキスト"],"error":"unsupported multibase encoding: ns:key.path","fn":"Format"}
+{"args":["DÉ","a..bünïcödé"],"error":"unsupported multibase encoding: DÉ","fn":"Format"}
+{"args":["a..b","trailing."],"error":"unsupported multibase encoding: a..b","fn":"Format"}
+{"args":["src/a/b.ts","日本語のテキスト"],"error":"unsupported multibase encoding: src/a/b.ts","fn":"Format"}
+{"args":["tab\tseparated","ab\t"],"error":"unsupported multibase encoding: tab\tseparated","fn":"Format"}
+{"args":["a:b:c","abcline1\nline2"],"error":"unsupported multibase encoding: a:b:c","fn":"Format"}
+{"args":["SS","straße"],"error":"unsupported multibase encoding: SS","fn":"Format"}
+{"args":["trailing.","hello world﻿bom"],"error":"unsupported multibase encoding: trailing.","fn":"Format"}
+{"args":["key_name-1","a..b"],"error":"unsupported multibase encoding: key_name-1","fn":"Format"}
+{"args":["src/a/b.ts:","a😀b😀c"],"error":"unsupported multibase encoding: src/a/b.ts:","fn":"Format"}
+{"args":["﻿bom","é"],"error":"unsupported multibase encoding: ﻿bom","fn":"Format"}
+{"args":["hello","日本語のテキスト"],"error":"unsupported multibase encoding: hello","fn":"Format"}
+{"args":["  padded  ","日本語のテキスト"],"error":"unsupported multibase encoding:   padded  ","fn":"Format"}
+{"args":["a.b.c","a﻿bom"],"error":"unsupported multibase encoding: a.b.c","fn":"Format"}
+{"args":["ΣΊΣΥΦΟΣHELLO","hello"],"error":"unsupported multibase encoding: ΣΊΣΥΦΟΣHELLO","fn":"Format"}
+{"args":["{name} has {count} items","o"],"error":"unsupported multibase encoding: {name} has {count} items","fn":"Format"}
+{"args":["İstanbul",""],"error":"unsupported multibase encoding: İstanbul","fn":"Format"}
+{"args":["straßeemoji 👍🏽 mix","./x/**/*.json"],"error":"unsupported multibase encoding: straßeemoji 👍🏽 mix","fn":"Format"}
+{"args":["ünïcödé","line1\nline2"],"error":"unsupported multibase encoding: ünïcödé","fn":"Format"}
+{"args":["😀","😀"],"error":"unsupported multibase encoding: 😀","fn":"Format"}
+{"args":["hello","a.b.c"],"error":"unsupported multibase encoding: hello","fn":"Format"}
+{"args":["😀",".leading"],"error":"unsupported multibase encoding: 😀","fn":"Format"}
+{"args":["tab\tseparated","straße"],"error":"unsupported multibase encoding: tab\tseparated","fn":"Format"}
+{"args":["İstanbul","a..b"],"error":"unsupported multibase encoding: İstanbul","fn":"Format"}
+{"args":["hello","a😀b😀cstraße"],"error":"unsupported multibase encoding: hello","fn":"Format"}
+{"args":["b.ts","src/a/b.ts"],"error":"unsupported multibase encoding: b.ts","fn":"Format"}
+{"args":["Hello World","hello"],"error":"unsupported multibase encoding: Hello World","fn":"Format"}
+{"args":["./x/**/*.json","İstanbul"],"error":"unsupported multibase encoding: ./x/**/*.json","fn":"Format"}
+{"args":["","./x/**/*.json"],"error":"empty multibase encoding","fn":"Format"}
+{"args":["trailing.Hello World","ns:key.path"],"error":"unsupported multibase encoding: trailing.Hello World","fn":"Format"}
+{"args":["abab","éΣΊΣΥΦΟΣ"],"error":"unsupported multibase encoding: abab","fn":"Format"}
+{"args":["line1\nline2","  padded  "],"error":"unsupported multibase encoding: line1\nline2","fn":"Format"}
+{"args":["😀","é"],"error":"unsupported multibase encoding: 😀","fn":"Format"}
+{"args":["HEL","hello"],"error":"unsupported multibase encoding: HEL","fn":"Format"}
+{"args":["helloa😀b😀c","hello worlda:b:c"],"error":"unsupported multibase encoding: helloa😀b😀c","fn":"Format"}
+{"args":["hello","a"],"error":"unsupported multibase encoding: hello","fn":"Format"}
+{"args":["B😀","a😀b😀c"],"error":"unsupported multibase encoding: B😀","fn":"Format"}
+{"args":["key_name-1","ns:key.pathab"],"error":"unsupported multibase encoding: key_name-1","fn":"Format"}
+{"args":["a😀b😀c","HELLO"],"error":"unsupported multibase encoding: a😀b😀c","fn":"Format"}
+{"args":["","line1\nline2"],"error":"empty multibase encoding","fn":"Format"}
+{"args":["ΣΊΣΥΦΟΣhello","a..b"],"error":"unsupported multibase encoding: ΣΊΣΥΦΟΣhello","fn":"Format"}
+{"args":["emoji 👍🏽 mix","HELLOab"],"error":"unsupported multibase encoding: emoji 👍🏽 mix","fn":"Format"}
+{"args":[":","a😀b😀c"],"error":"unsupported multibase encoding: :","fn":"Format"}
+{"args":["ns:key.path","emoji 👍🏽 mix"],"error":"unsupported multibase encoding: ns:key.path","fn":"Format"}
+{"args":["O","HELLO"],"error":"unsupported multibase encoding: O","fn":"Format"}
+{"args":["hello","emoji 👍🏽 mix"],"error":"unsupported multibase encoding: hello","fn":"Format"}
+{"args":["hello world","{name} has {count} items"],"error":"unsupported multibase encoding: hello world","fn":"Format"}
+{"args":["{name} has {count} itemsstraße",":"],"error":"unsupported multibase encoding: {name} has {count} itemsstraße","fn":"Format"}
+{"args":["src/a/b.ts",".leading"],"error":"unsupported multibase encoding: src/a/b.ts","fn":"Format"}
+{"args":["a..b",":"],"error":"unsupported multibase encoding: a..b","fn":"Format"}
+{"args":[".PAT","ns:key.path"],"error":"unsupported multibase encoding: .PAT","fn":"Format"}
+{"args":["tab\tseparated","Hello World"],"error":"unsupported multibase encoding: tab\tseparated","fn":"Format"}
+{"args":["﻿bom","  padded  emoji 👍🏽 mix"],"error":"unsupported multibase encoding: ﻿bom","fn":"Format"}
+{"args":["﻿bomtab\tseparated","trailing.hello world"],"error":"unsupported multibase encoding: ﻿bomtab\tseparated","fn":"Format"}
+{"args":["a😀b😀c","ΣΊΣΥΦΟΣ"],"error":"unsupported multibase encoding: a😀b😀c","fn":"Format"}
+{"args":["tab\tseparated","a"],"error":"unsupported multibase encoding: tab\tseparated","fn":"Format"}
+{"args":["straße","S"],"error":"unsupported multibase encoding: straße","fn":"Format"}
+{"args":["a😀b😀c","a:b:c"],"error":"unsupported multibase encoding: a😀b😀c","fn":"Format"}
+{"args":["  padded  ","hello./x/**/*.json"],"error":"unsupported multibase encoding:   padded  ","fn":"Format"}
+{"args":["emoji 👍🏽 mix","a..b"],"error":"unsupported multibase encoding: emoji 👍🏽 mix","fn":"Format"}
+{"args":["src/a/b.ts","Hello World"],"error":"unsupported multibase encoding: src/a/b.ts","fn":"Format"}
+{"args":["g",".leading"],"error":"unsupported multibase encoding: g","fn":"Format"}
+{"args":["﻿bom","ünïcödé"],"error":"unsupported multibase encoding: ﻿bom","fn":"Format"}
+{"args":["tab\tseparated","﻿bom"],"error":"unsupported multibase encoding: tab\tseparated","fn":"Format"}
+{"args":["{coun","{name} has {count} items"],"error":"unsupported multibase encoding: {coun","fn":"Format"}
+{"args":["trailing.","a.b.c"],"error":"unsupported multibase encoding: trailing.","fn":"Format"}
+{"args":["  padded  ","a..b"],"error":"unsupported multibase encoding:   padded  ","fn":"Format"}
+{"args":["é","a😀b😀cé"],"error":"unsupported multibase encoding: é","fn":"Format"}
+{"args":["ASSEH","straßehello"],"error":"unsupported multibase encoding: ASSEH","fn":"Format"}
+{"args":["hello world","rld"],"error":"unsupported multibase encoding: hello world","fn":"Format"}
+{"args":["abc","😀"],"error":"unsupported multibase encoding: abc","fn":"Format"}
+{"args":["a:b:c","key_name-1"],"error":"unsupported multibase encoding: a:b:c","fn":"Format"}
+{"args":["emoji 👍🏽 mix","ünïcödé"],"error":"unsupported multibase encoding: emoji 👍🏽 mix","fn":"Format"}
+{"args":[" worl","hello world"],"error":"unsupported multibase encoding:  worl","fn":"Format"}
+{"args":["X/*","./x/**/*.json"],"error":"unsupported multibase encoding: X/*","fn":"Format"}
+{"args":["has {count} items","{name} has {count} items"],"error":"unsupported multibase encoding: has {count} items","fn":"Format"}
+{"args":["line1\nline2","日本語のテキスト"],"error":"unsupported multibase encoding: line1\nline2","fn":"Format"}
+{"args":[".leading","日本語のテキスト"],"error":"unsupported multibase encoding: .leading","fn":"Format"}
+{"args":["ns:key.path","😀a:b:c"],"error":"unsupported multibase encoding: ns:key.path","fn":"Format"}
+{"args":["hello world./x/**/*.json","src/a/b.ts"],"error":"unsupported multibase encoding: hello world./x/**/*.json","fn":"Format"}
+{"args":["a","abc"],"error":"unsupported multibase encoding: a","fn":"Format"}
+{"args":["İstanbula:b:c","ns:key.patha.b.c"],"error":"unsupported multibase encoding: İstanbula:b:c","fn":"Format"}
+{"args":["é﻿bom",".leading"],"error":"unsupported multibase encoding: é﻿bom","fn":"Format"}
+{"args":["{name} has {count} items","ab"],"error":"unsupported multibase encoding: {name} has {count} items","fn":"Format"}
+{"args":["{name} has {count} items","src/a/b.ts"],"error":"unsupported multibase encoding: {name} has {count} items","fn":"Format"}
+{"args":["a:b:c","ab"],"error":"unsupported multibase encoding: a:b:c","fn":"Format"}
+{"args":["{name} has {count} items","{name} has {count} items"],"error":"unsupported multibase encoding: {name} has {count} items","fn":"Format"}
+{"args":[".TS","src/a/b.ts"],"error":"unsupported multibase encoding: .TS","fn":"Format"}
+{"args":["hello world","ns:key.path"],"error":"unsupported multibase encoding: hello world","fn":"Format"}
+{"args":["héllo wörld","Hello World"],"error":"unsupported multibase encoding: héllo wörld","fn":"Format"}
+{"args":["👍🏽 thumbs","Hello World"],"error":"unsupported multibase encoding: 👍🏽 thumbs","fn":"Format"}
+{"args":["日本語","Hello World"],"error":"unsupported multibase encoding: 日本語","fn":"Format"}
+{"args":["","Hello World"],"error":"empty multibase encoding","fn":"Format"}
+{"args":["é","Hello World"],"error":"unsupported multibase encoding: é","fn":"Format"}
+{"args":["İstanbul","Hello World"],"error":"unsupported multibase encoding: İstanbul","fn":"Format"}
+{"args":["straße","Hello World"],"error":"unsupported multibase encoding: straße","fn":"Format"}
+{"args":["ılık ırmak","Hello World"],"error":"unsupported multibase encoding: ılık ırmak","fn":"Format"}
+{"args":["👨‍👩‍👧 family","Hello World"],"error":"unsupported multibase encoding: 👨‍👩‍👧 family","fn":"Format"}
+{"args":["a b","Hello World"],"error":"unsupported multibase encoding: a b","fn":"Format"}
+{"args":["ΣΊΣΥΦΟΣ","Hello World"],"error":"unsupported multibase encoding: ΣΊΣΥΦΟΣ","fn":"Format"}
+{"args":["a😀b","Hello World"],"error":"unsupported multibase encoding: a😀b","fn":"Format"}
+{"args":["﻿bom","Hello World"],"error":"unsupported multibase encoding: ﻿bom","fn":"Format"}
+{"args":["a²b x½ y①","Hello World"],"error":"unsupported multibase encoding: a²b x½ y①","fn":"Format"}
+{"args":["aⅠb Ⅻ","Hello World"],"error":"unsupported multibase encoding: aⅠb Ⅻ","fn":"Format"}
+{"args":["a𐐀b 𝐀bc","Hello World"],"error":"unsupported multibase encoding: a𐐀b 𝐀bc","fn":"Format"}
+{"args":["कि ٣٤","Hello World"],"error":"unsupported multibase encoding: कि ٣٤","fn":"Format"}
+{"args":["a..b","héllo wörld"],"error":"unsupported multibase encoding: a..b","fn":"Format"}
+{"args":["a..b","👍🏽 thumbs"],"error":"unsupported multibase encoding: a..b","fn":"Format"}
+{"args":["a..b","日本語"],"error":"unsupported multibase encoding: a..b","fn":"Format"}
+{"args":["a..b",""],"error":"unsupported multibase encoding: a..b","fn":"Format"}
+{"args":["a..b","é"],"error":"unsupported multibase encoding: a..b","fn":"Format"}
+{"args":["a..b","İstanbul"],"error":"unsupported multibase encoding: a..b","fn":"Format"}
+{"args":["a..b","straße"],"error":"unsupported multibase encoding: a..b","fn":"Format"}
+{"args":["a..b","ılık ırmak"],"error":"unsupported multibase encoding: a..b","fn":"Format"}
+{"args":["a..b","👨‍👩‍👧 family"],"error":"unsupported multibase encoding: a..b","fn":"Format"}
+{"args":["a..b","a b"],"error":"unsupported multibase encoding: a..b","fn":"Format"}
+{"args":["a..b","ΣΊΣΥΦΟΣ"],"error":"unsupported multibase encoding: a..b","fn":"Format"}
+{"args":["a..b","a😀b"],"error":"unsupported multibase encoding: a..b","fn":"Format"}
+{"args":["a..b","﻿bom"],"error":"unsupported multibase encoding: a..b","fn":"Format"}
+{"args":["a..b","a²b x½ y①"],"error":"unsupported multibase encoding: a..b","fn":"Format"}
+{"args":["a..b","aⅠb Ⅻ"],"error":"unsupported multibase encoding: a..b","fn":"Format"}
+{"args":["a..b","a𐐀b 𝐀bc"],"error":"unsupported multibase encoding: a..b","fn":"Format"}
+{"args":["a..b","कि ٣٤"],"error":"unsupported multibase encoding: a..b","fn":"Format"}
+{"args":["b58mh","12D3KooWJUWx3yLgxqCyiQv7vwC3S3bPvgjmHBN1qvBsYFtPp8Z2"],"fn":"Format","ok":"12D3KooWJUWx3yLgxqCyiQv7vwC3S3bPvgjmHBN1qvBsYFtPp8Z2"}
+{"args":["v0","12D3KooWJUWx3yLgxqCyiQv7vwC3S3bPvgjmHBN1qvBsYFtPp8Z2"],"fn":"Format","ok":"12D3KooWJUWx3yLgxqCyiQv7vwC3S3bPvgjmHBN1qvBsYFtPp8Z2"}
+{"args":["base36","12D3KooWJUWx3yLgxqCyiQv7vwC3S3bPvgjmHBN1qvBsYFtPp8Z2"],"fn":"Format","ok":"k51qzi5uqu5dje0fba9si5n6ena020fzsvuk2l7si0v72v8kupwck31xu72rbp"}
+{"args":["k","12D3KooWJUWx3yLgxqCyiQv7vwC3S3bPvgjmHBN1qvBsYFtPp8Z2"],"fn":"Format","ok":"k51qzi5uqu5dje0fba9si5n6ena020fzsvuk2l7si0v72v8kupwck31xu72rbp"}
+{"args":["base32","12D3KooWJUWx3yLgxqCyiQv7vwC3S3bPvgjmHBN1qvBsYFtPp8Z2"],"fn":"Format","ok":"bafzaajaiaejcbafdp252xmvpzr3xxyxmvyyigkgibdf4p5knts7w43llsi32nzov"}
+{"args":["b","12D3KooWJUWx3yLgxqCyiQv7vwC3S3bPvgjmHBN1qvBsYFtPp8Z2"],"fn":"Format","ok":"bafzaajaiaejcbafdp252xmvpzr3xxyxmvyyigkgibdf4p5knts7w43llsi32nzov"}
+{"args":["base16","12D3KooWJUWx3yLgxqCyiQv7vwC3S3bPvgjmHBN1qvBsYFtPp8Z2"],"fn":"Format","ok":"f017200240801122080a37ebbabb2afcc777be2ecae308328c808cbc7f54d9cbf6e6d6b9237a6e5d5"}
+{"args":["f","12D3KooWJUWx3yLgxqCyiQv7vwC3S3bPvgjmHBN1qvBsYFtPp8Z2"],"fn":"Format","ok":"f017200240801122080a37ebbabb2afcc777be2ecae308328c808cbc7f54d9cbf6e6d6b9237a6e5d5"}
+{"args":["base58btc","12D3KooWJUWx3yLgxqCyiQv7vwC3S3bPvgjmHBN1qvBsYFtPp8Z2"],"fn":"Format","ok":"z5AanNVJCxnPVY2vhpQ1quNhwqSxceBoMKbKbKJRg3QCVzwn5TFCpkc"}
+{"args":["z","12D3KooWJUWx3yLgxqCyiQv7vwC3S3bPvgjmHBN1qvBsYFtPp8Z2"],"fn":"Format","ok":"z5AanNVJCxnPVY2vhpQ1quNhwqSxceBoMKbKbKJRg3QCVzwn5TFCpkc"}
+{"args":["base64url","12D3KooWJUWx3yLgxqCyiQv7vwC3S3bPvgjmHBN1qvBsYFtPp8Z2"],"fn":"Format","ok":"uAXIAJAgBEiCAo367q7KvzHd74uyuMIMoyAjLx_VNnL9ubWuSN6bl1Q"}
+{"args":["base64","12D3KooWJUWx3yLgxqCyiQv7vwC3S3bPvgjmHBN1qvBsYFtPp8Z2"],"fn":"Format","ok":"mAXIAJAgBEiCAo367q7KvzHd74uyuMIMoyAjLx/VNnL9ubWuSN6bl1Q"}
+{"args":["base32pad","12D3KooWJUWx3yLgxqCyiQv7vwC3S3bPvgjmHBN1qvBsYFtPp8Z2"],"fn":"Format","ok":"cafzaajaiaejcbafdp252xmvpzr3xxyxmvyyigkgibdf4p5knts7w43llsi32nzov"}
+{"args":["base32hex","12D3KooWJUWx3yLgxqCyiQv7vwC3S3bPvgjmHBN1qvBsYFtPp8Z2"],"fn":"Format","ok":"v05p0090804921053fqtqnclfphrnnoncloo86a68135sftadjivmsrbbi8rqdpel"}
+{"args":["identity","12D3KooWJUWx3yLgxqCyiQv7vwC3S3bPvgjmHBN1qvBsYFtPp8Z2"],"fn":"Format","ok":"\u0000\u0001r\u0000$\b\u0001\u0012 \ufffd\ufffd~\ufffd\ufffd\ufffd\ufffd\ufffdw{\ufffd\ufffd\ufffd0\ufffd(\ufffd\b\ufffd\ufffd\ufffdM\ufffd\ufffdnmk\ufffd7\ufffd\ufffd\ufffd"}
+{"args":["b58mh","QmWATWQ7fVPP2EFGu71UkfnqhYXDYH566qy47CnJDgvs8u"],"fn":"Format","ok":"QmWATWQ7fVPP2EFGu71UkfnqhYXDYH566qy47CnJDgvs8u"}
+{"args":["v0","QmWATWQ7fVPP2EFGu71UkfnqhYXDYH566qy47CnJDgvs8u"],"fn":"Format","ok":"QmWATWQ7fVPP2EFGu71UkfnqhYXDYH566qy47CnJDgvs8u"}
+{"args":["base36","QmWATWQ7fVPP2EFGu71UkfnqhYXDYH566qy47CnJDgvs8u"],"fn":"Format","ok":"k2k4r8mbbp35lvyh0wfluu9xr8vu23bq4ghrj9k2h237jymskba9jf0q"}
+{"args":["k","QmWATWQ7fVPP2EFGu71UkfnqhYXDYH566qy47CnJDgvs8u"],"fn":"Format","ok":"k2k4r8mbbp35lvyh0wfluu9xr8vu23bq4ghrj9k2h237jymskba9jf0q"}
+{"args":["base32","QmWATWQ7fVPP2EFGu71UkfnqhYXDYH566qy47CnJDgvs8u"],"fn":"Format","ok":"bafzbeiduiecxoeiqs3gyc6r7v3lymmhserldnpw62qjnhmqsulqjxjmtzi"}
+{"args":["b","QmWATWQ7fVPP2EFGu71UkfnqhYXDYH566qy47CnJDgvs8u"],"fn":"Format","ok":"bafzbeiduiecxoeiqs3gyc6r7v3lymmhserldnpw62qjnhmqsulqjxjmtzi"}
+{"args":["base16","QmWATWQ7fVPP2EFGu71UkfnqhYXDYH566qy47CnJDgvs8u"],"fn":"Format","ok":"f0172122074410577111096cd817a3faed78630f2245636beded412d3b212a2e09ba593ca"}
+{"args":["f","QmWATWQ7fVPP2EFGu71UkfnqhYXDYH566qy47CnJDgvs8u"],"fn":"Format","ok":"f0172122074410577111096cd817a3faed78630f2245636beded412d3b212a2e09ba593ca"}
+{"args":["base58btc","QmWATWQ7fVPP2EFGu71UkfnqhYXDYH566qy47CnJDgvs8u"],"fn":"Format","ok":"zdvgq9EngbmGRB6hsNGPtiu9tvNcLq2Wrs75Rbx4c6gE74Qnd"}
+{"args":["z","QmWATWQ7fVPP2EFGu71UkfnqhYXDYH566qy47CnJDgvs8u"],"fn":"Format","ok":"zdvgq9EngbmGRB6hsNGPtiu9tvNcLq2Wrs75Rbx4c6gE74Qnd"}
+{"args":["base64url","QmWATWQ7fVPP2EFGu71UkfnqhYXDYH566qy47CnJDgvs8u"],"fn":"Format","ok":"uAXISIHRBBXcREJbNgXo_rteGMPIkVja-3tQS07ISouCbpZPK"}
+{"args":["base64","QmWATWQ7fVPP2EFGu71UkfnqhYXDYH566qy47CnJDgvs8u"],"fn":"Format","ok":"mAXISIHRBBXcREJbNgXo/rteGMPIkVja+3tQS07ISouCbpZPK"}
+{"args":["base32pad","QmWATWQ7fVPP2EFGu71UkfnqhYXDYH566qy47CnJDgvs8u"],"fn":"Format","ok":"cafzbeiduiecxoeiqs3gyc6r7v3lymmhserldnpw62qjnhmqsulqjxjmtzi======"}
+{"args":["base32hex","QmWATWQ7fVPP2EFGu71UkfnqhYXDYH566qy47CnJDgvs8u"],"fn":"Format","ok":"v05p1483k842ne48gir6o2uhvlrbocc7i4hb3dfmuqg9d7cgikbg9n9cjp8"}
+{"args":["identity","QmWATWQ7fVPP2EFGu71UkfnqhYXDYH566qy47CnJDgvs8u"],"fn":"Format","ok":"\u0000\u0001r\u0012 tA\u0005w\u0011\u0010\ufffd́z?\ufffd׆0\ufffd$V6\ufffd\ufffd\ufffd\u0012Ӳ\u0012\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd"}
+{"args":["b58mh","QmbWqxBEKC3P8tqsKc98xmWNzrzDtRLMiMPL8wBuTGsMnR"],"fn":"Format","ok":"QmbWqxBEKC3P8tqsKc98xmWNzrzDtRLMiMPL8wBuTGsMnR"}
+{"args":["base36","QmbWqxBEKC3P8tqsKc98xmWNzrzDtRLMiMPL8wBuTGsMnR"],"fn":"Format","ok":"k2k4r8oao3a13ig746677ovbb1s6hnvgksy42n2u8vo0o0m3xogyxhju"}
+{"args":["base32","QmbWqxBEKC3P8tqsKc98xmWNzrzDtRLMiMPL8wBuTGsMnR"],"fn":"Format","ok":"bafzbeigdyrzt5sfp7udm7hu76uh7y26nf3efuylqabf3oclgtqy55fbzdi"}
+{"args":["base58btc","QmbWqxBEKC3P8tqsKc98xmWNzrzDtRLMiMPL8wBuTGsMnR"],"fn":"Format","ok":"zdvgqEbB8Nsv7q6pXxrpPrZMzduufJ2s18Ngw2E6LWHTgzuS9"}
+{"args":["base64url","QmbWqxBEKC3P8tqsKc98xmWNzrzDtRLMiMPL8wBuTGsMnR"],"fn":"Format","ok":"uAXISIMPEcz7Ir_0Gz56f9Q_8a80uyFphcABLtwlmnDHelDka"}
+{"args":["b58mh","not-a-peer-id"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"Format"}
+{"args":["base36","not-a-peer-id"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"Format"}
+{"args":["badlabel","12D3KooWJUWx3yLgxqCyiQv7vwC3S3bPvgjmHBN1qvBsYFtPp8Z2"],"error":"unsupported multibase encoding: badlabel","fn":"Format"}
+{"args":["badlabel","QmWATWQ7fVPP2EFGu71UkfnqhYXDYH566qy47CnJDgvs8u"],"error":"unsupported multibase encoding: badlabel","fn":"Format"}
+{"args":["b58mh",""],"error":"failed to parse peer ID: invalid cid: cid too short","fn":"Format"}
+{"args":["","12D3KooWJUWx3yLgxqCyiQv7vwC3S3bPvgjmHBN1qvBsYFtPp8Z2"],"error":"empty multibase encoding","fn":"Format"}
+{"args":["base2","12D3KooWJUWx3yLgxqCyiQv7vwC3S3bPvgjmHBN1qvBsYFtPp8Z2"],"fn":"Format","ok":"000000001011100100000000000100100000010000000000100010010001000001000000010100011011111101011101110101011101100101010111111001100011101110111101111100010111011001010111000110000100000110010100011001000000010001100101111000111111101010100110110011100101111110110111001101101011010111001001000110111101001101110010111010101"}
+{"args":["base256emoji","12D3KooWJUWx3yLgxqCyiQv7vwC3S3bPvgjmHBN1qvBsYFtPp8Z2"],"fn":"Format","ok":"🚀🪐🥺🚀🥰🌔🪐💻😅😕🎁😠😙🤨🤟💰⚠✔☹💆📍🚶🤗🌻😢🌚🌔🕺😨🤐🙈🍻👶😻🌷🙃🌼🎉🎈🙇🔵"}
+{"args":["base256emoji","QmWATWQ7fVPP2EFGu71UkfnqhYXDYH566qy47CnJDgvs8u"],"fn":"Format","ok":"🚀🪐🥺💻😅😈💗🌑✔☀🐉☕🙅🌺💐🙌🚶🧐💝🤗👐🥰😪🤦😖🐷📌💻🤧🤟💻🧡💧🙆🌞😫😷"}
+{"args":["base36upper","12D3KooWJUWx3yLgxqCyiQv7vwC3S3bPvgjmHBN1qvBsYFtPp8Z2"],"fn":"Format","ok":"K51QZI5UQU5DJE0FBA9SI5N6ENA020FZSVUK2L7SI0V72V8KUPWCK31XU72RBP"}
+{"args":["base32upper","QmWATWQ7fVPP2EFGu71UkfnqhYXDYH566qy47CnJDgvs8u"],"fn":"Format","ok":"BAFZBEIDUIECXOEIQS3GYC6R7V3LYMMHSERLDNPW62QJNHMQSULQJXJMTZI"}
+{"args":["straße","trailing."],"error":"unsupported multibase encoding: straße","fn":"Format"}
+{"args":[".leading","İstanbul"],"error":"unsupported multibase encoding: .leading","fn":"Format"}
+{"args":["ns:key.path",".leadingkey_name-1"],"error":"unsupported multibase encoding: ns:key.path","fn":"Format"}
+{"args":["key_name-1","  padded  "],"error":"unsupported multibase encoding: key_name-1","fn":"Format"}
+{"args":["a..b","ns:key.path"],"error":"unsupported multibase encoding: a..b","fn":"Format"}
+{"args":["emoji 👍🏽 mix./x/**/*.json","a😀b😀c"],"error":"unsupported multibase encoding: emoji 👍🏽 mix./x/**/*.json","fn":"Format"}
+{"args":["İstanbul","src/a/b.ts"],"error":"unsupported multibase encoding: İstanbul","fn":"Format"}
+{"args":["{name} has {count} items","key_name-1"],"error":"unsupported multibase encoding: {name} has {count} items","fn":"Format"}
+{"args":["a.b.c","ΣΊΣΥΦΟΣ"],"error":"unsupported multibase encoding: a.b.c","fn":"Format"}
+{"args":["a","İstanbula:b:c"],"error":"unsupported multibase encoding: a","fn":"Format"}
+{"args":["emoji 👍🏽 mix","line1\nline2"],"error":"unsupported multibase encoding: emoji 👍🏽 mix","fn":"Format"}
+{"args":["ünïcödé","Hello World"],"error":"unsupported multibase encoding: ünïcödé","fn":"Format"}
+{"args":["ne","line1\nline2"],"error":"unsupported multibase encoding: ne","fn":"Format"}
+{"args":["İstanbulkey_name-1","a:b:c"],"error":"unsupported multibase encoding: İstanbulkey_name-1","fn":"Format"}
+{"args":["\tseparat","tab\tseparated"],"error":"unsupported multibase encoding: \tseparat","fn":"Format"}
+{"args":["**/*.j","./x/**/*.json"],"error":"unsupported multibase encoding: **/*.j","fn":"Format"}
+{"args":["ΣΊΣΥΦΟΣ","{name} has {count} items"],"error":"unsupported multibase encoding: ΣΊΣΥΦΟΣ","fn":"Format"}
+{"args":["ünïcödé","  padded  emoji 👍🏽 mix"],"error":"unsupported multibase encoding: ünïcödé","fn":"Format"}
+{"args":["straße","./x/**/*.json"],"error":"unsupported multibase encoding: straße","fn":"Format"}
+{"args":["日本語のテキストa:b:c",""],"error":"unsupported multibase encoding: 日本語のテキストa:b:c","fn":"Format"}
+{"args":["HELLOkey_name-1","-"],"error":"unsupported multibase encoding: HELLOkey_name-1","fn":"Format"}
+{"args":["é","﻿bomtrailing."],"error":"unsupported multibase encoding: é","fn":"Format"}
+{"args":["a:b:c日本語のテキスト","  padded  "],"error":"unsupported multibase encoding: a:b:c日本語のテキスト","fn":"Format"}
+{"args":["é","  padded  "],"error":"unsupported multibase encoding: é","fn":"Format"}
+{"args":["o","﻿bom"],"error":"unsupported multibase encoding: o","fn":"Format"}
+{"args":["é","İstanbul"],"error":"unsupported multibase encoding: é","fn":"Format"}
+{"args":["ΣΊΣΥΦΟΣé",".leading"],"error":"unsupported multibase encoding: ΣΊΣΥΦΟΣé","fn":"Format"}
+{"args":["src/a/b.tsİstanbul",".leading"],"error":"unsupported multibase encoding: src/a/b.tsİstanbul","fn":"Format"}
+{"args":["ab","key_name-1"],"error":"unsupported multibase encoding: ab","fn":"Format"}
+{"args":["emoji 👍🏽 mix","é"],"error":"unsupported multibase encoding: emoji 👍🏽 mix","fn":"Format"}
+{"args":["{name} has {count} items","ünïcödékey_name-1"],"error":"unsupported multibase encoding: {name} has {count} items","fn":"Format"}
+{"args":[".leading","a"],"error":"unsupported multibase encoding: .leading","fn":"Format"}
+{"args":[".leading","ad"],"error":"unsupported multibase encoding: .leading","fn":"Format"}
+{"args":["é","日本語のテキスト"],"error":"unsupported multibase encoding: é","fn":"Format"}
+{"args":[":","line1\nline2"],"error":"unsupported multibase encoding: :","fn":"Format"}
+{"args":["emoji 👍🏽 mix","aba.b.c"],"error":"unsupported multibase encoding: emoji 👍🏽 mix","fn":"Format"}
+{"args":["abc","ab"],"error":"unsupported multibase encoding: abc","fn":"Format"}
+{"args":["ünïcödé","hello world"],"error":"unsupported multibase encoding: ünïcödé","fn":"Format"}
+{"args":["src/a/b.ts","HELLO"],"error":"unsupported multibase encoding: src/a/b.ts","fn":"Format"}
+{"args":["İstanbul","straße"],"error":"unsupported multibase encoding: İstanbul","fn":"Format"}
+{"args":["日本語のテキスト","tab\tseparated"],"error":"unsupported multibase encoding: 日本語のテキスト","fn":"Format"}
+{"args":["İstanbul","ΣΊΣΥΦΟΣ"],"error":"unsupported multibase encoding: İstanbul","fn":"Format"}
+{"args":["a","a"],"error":"unsupported multibase encoding: a","fn":"Format"}
+{"args":["ünïcödé","😀"],"error":"unsupported multibase encoding: ünïcödé","fn":"Format"}
+{"args":[":src/a/b.ts","abc"],"error":"unsupported multibase encoding: :src/a/b.ts","fn":"Format"}
+{"args":["straße","a"],"error":"unsupported multibase encoding: straße","fn":"Format"}
+{"args":["日本語のテキスト","のテキス"],"error":"unsupported multibase encoding: 日本語のテキスト","fn":"Format"}
+{"args":["a😀b😀c","İstanbulabc"],"error":"unsupported multibase encoding: a😀b😀c","fn":"Format"}
+{"args":["l","İstanbul"],"error":"unsupported multibase encoding: l","fn":"Format"}
+{"args":["trailing.","emoji 👍🏽 mix"],"error":"unsupported multibase encoding: trailing.","fn":"Format"}
+{"args":["é","é"],"error":"unsupported multibase encoding: é","fn":"Format"}
+{"args":["tab\tseparated","a..b.leading"],"error":"unsupported multibase encoding: tab\tseparated","fn":"Format"}
+{"args":[".leading","Hello World"],"error":"unsupported multibase encoding: .leading","fn":"Format"}
+{"args":["a😀b😀c","{name} has {count} itemshello"],"error":"unsupported multibase encoding: a😀b😀c","fn":"Format"}
+{"args":["","ΣΊΣΥΦΟΣ"],"error":"empty multibase encoding","fn":"Format"}
+{"args":["hello","a😀b😀c"],"error":"unsupported multibase encoding: hello","fn":"Format"}
+{"args":["O","﻿bom"],"error":"unsupported multibase encoding: O","fn":"Format"}
+{"args":["ΣΊΣΥΦΟΣhello world","astraße"],"error":"unsupported multibase encoding: ΣΊΣΥΦΟΣhello world","fn":"Format"}
+{"args":["  padded  ","HELLO"],"error":"unsupported multibase encoding:   padded  ","fn":"Format"}
+{"args":["KE","ns:key.path"],"error":"unsupported multibase encoding: KE","fn":"Format"}
+{"args":["ünïcödéHELLO","é"],"error":"unsupported multibase encoding: ünïcödéHELLO","fn":"Format"}
+{"args":["﻿bom","b"],"error":"unsupported multibase encoding: ﻿bom","fn":"Format"}
+{"args":["﻿bom","hello world"],"error":"unsupported multibase encoding: ﻿bom","fn":"Format"}
+{"args":["abc","Hello World"],"error":"unsupported multibase encoding: abc","fn":"Format"}
+{"args":["a{name} has {count} items","İstanbultrailing."],"error":"unsupported multibase encoding: a{name} has {count} items","fn":"Format"}
+{"args":["HELLO","E"],"error":"unsupported multibase encoding: HELLO","fn":"Format"}
+{"args":["é","ünïcödé"],"error":"unsupported multibase encoding: é","fn":"Format"}
+{"args":["",".leading"],"error":"empty multibase encoding","fn":"Format"}
+{"args":["ns:key.path","abc"],"error":"unsupported multibase encoding: ns:key.path","fn":"Format"}
+{"args":["ΣΊΣΥΦΟΣİstanbul","ab😀"],"error":"unsupported multibase encoding: ΣΊΣΥΦΟΣİstanbul","fn":"Format"}
+{"args":["éa","key_name-1"],"error":"unsupported multibase encoding: éa","fn":"Format"}
+{"args":["日本語のテキスト","キスト"],"error":"unsupported multibase encoding: 日本語のテキスト","fn":"Format"}
+{"args":["😀","./x/**/*.json😀"],"error":"unsupported multibase encoding: 😀","fn":"Format"}
+{"args":[":é","é"],"error":"unsupported multibase encoding: :é","fn":"Format"}
+{"args":["{name} has {count} items","s"],"error":"unsupported multibase encoding: {name} has {count} items","fn":"Format"}
+{"args":["C","abc"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"Format"}
+{"args":["a:b:csrc/a/b.ts","a:b:c"],"error":"unsupported multibase encoding: a:b:csrc/a/b.ts","fn":"Format"}
+{"args":[".leadingtab\tseparated","é"],"error":"unsupported multibase encoding: .leadingtab\tseparated","fn":"Format"}
+{"args":["","İstanbul"],"error":"empty multibase encoding","fn":"Format"}
+{"args":["key_name-1","ns:key.path"],"error":"unsupported multibase encoding: key_name-1","fn":"Format"}
+{"args":["a😀b😀csrc/a/b.ts","{name} has {count} items"],"error":"unsupported multibase encoding: a😀b😀csrc/a/b.ts","fn":"Format"}
+{"args":["nïcöd","ünïcödé"],"error":"unsupported multibase encoding: nïcöd","fn":"Format"}
+{"args":["straße:","Hello World"],"error":"unsupported multibase encoding: straße:","fn":"Format"}
+{"args":["﻿bom","./x/**/*.jsontrailing."],"error":"unsupported multibase encoding: ﻿bom","fn":"Format"}
+{"args":["a.b.c","./x/**/*.json"],"error":"unsupported multibase encoding: a.b.c","fn":"Format"}
+{"args":[".leading","  padded  "],"error":"unsupported multibase encoding: .leading","fn":"Format"}
+{"args":["a😀b😀c","abc"],"error":"unsupported multibase encoding: a😀b😀c","fn":"Format"}
+{"args":["g","trailing."],"error":"unsupported multibase encoding: g","fn":"Format"}
+{"args":["key_name-1","é😀"],"error":"unsupported multibase encoding: key_name-1","fn":"Format"}
+{"args":["tab\tseparated","ünïcödé"],"error":"unsupported multibase encoding: tab\tseparated","fn":"Format"}
+{"args":["HELLO","ab"],"error":"unsupported multibase encoding: HELLO","fn":"Format"}
+{"args":["emoji 👍🏽 mix","日本語のテキスト"],"error":"unsupported multibase encoding: emoji 👍🏽 mix","fn":"Format"}
+{"args":["😀","a.b.cns:key.path"],"error":"unsupported multibase encoding: 😀","fn":"Format"}
+{"args":["Hello World","HELLO"],"error":"unsupported multibase encoding: Hello World","fn":"Format"}
+{"args":["el","hello"],"error":"unsupported multibase encoding: el","fn":"Format"}
+{"args":["tab\tseparated","  padded  "],"error":"unsupported multibase encoding: tab\tseparated","fn":"Format"}
+{"args":["A:B:C","a:b:c"],"error":"unsupported multibase encoding: A:B:C","fn":"Format"}
+{"args":["abc﻿bom","{name} has {count} items"],"error":"unsupported multibase encoding: abc﻿bom","fn":"Format"}
+{"args":["Hello World","ab"],"error":"unsupported multibase encoding: Hello World","fn":"Format"}
+{"args":[".c","a.b.c"],"error":"unsupported multibase encoding: .c","fn":"Format"}
+{"args":["a.b.c","a..b"],"error":"unsupported multibase encoding: a.b.c","fn":"Format"}
+{"args":["😀","ünïcödé"],"error":"unsupported multibase encoding: 😀","fn":"Format"}
+{"args":["a.b.c","Hello Worldkey_name-1"],"error":"unsupported multibase encoding: a.b.c","fn":"Format"}
+{"args":["İstanbula:b:c","a..b"],"error":"unsupported multibase encoding: İstanbula:b:c","fn":"Format"}
+{"args":["😀",""],"error":"unsupported multibase encoding: 😀","fn":"Format"}
+{"args":[".leading",":"],"error":"unsupported multibase encoding: .leading","fn":"Format"}
+{"args":["tanb","İstanbul"],"error":"unsupported multibase encoding: tanb","fn":"Format"}
+{"args":["İstanbul","İstanbul{name} has {count} items"],"error":"unsupported multibase encoding: İstanbul","fn":"Format"}
+{"args":["src/a/b.ts","line1\nline2﻿bom"],"error":"unsupported multibase encoding: src/a/b.ts","fn":"Format"}
+{"args":["./x/**/*.jsonhello",""],"error":"unsupported multibase encoding: ./x/**/*.jsonhello","fn":"Format"}
+{"args":["trailing.","abc"],"error":"unsupported multibase encoding: trailing.","fn":"Format"}
+{"args":["😀","a😀b😀c"],"error":"unsupported multibase encoding: 😀","fn":"Format"}
+{"args":["ns:key.path","Hello Worldtrailing."],"error":"unsupported multibase encoding: ns:key.path","fn":"Format"}
+{"args":["tab\tseparated","d"],"error":"unsupported multibase encoding: tab\tseparated","fn":"Format"}
+{"args":["abc","ünïcödé"],"error":"unsupported multibase encoding: abc","fn":"Format"}
+{"args":["src/a/b.ts","straße"],"error":"unsupported multibase encoding: src/a/b.ts","fn":"Format"}
+{"args":["HELLO","./x/**/*.json"],"error":"unsupported multibase encoding: HELLO","fn":"Format"}
+{"args":["日本語のテキストns:key.path","﻿bom"],"error":"unsupported multibase encoding: 日本語のテキストns:key.path","fn":"Format"}
+{"args":[".leading","a..b"],"error":"unsupported multibase encoding: .leading","fn":"Format"}
+{"args":["u","İstanbul"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"Format"}
+{"args":["M","﻿bom"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"Format"}
+{"args":["ns:key.path","é"],"error":"unsupported multibase encoding: ns:key.path","fn":"Format"}
+{"args":["日本","日本語のテキスト"],"error":"unsupported multibase encoding: 日本","fn":"Format"}
+{"args":["src/a/b.ts","./x/**/*.json"],"error":"unsupported multibase encoding: src/a/b.ts","fn":"Format"}
+{"args":["straßehello world","line1\nline2"],"error":"unsupported multibase encoding: straßehello world","fn":"Format"}
+{"args":["ünïcödé","trailing.a.b.c"],"error":"unsupported multibase encoding: ünïcödé","fn":"Format"}
+{"args":["src/a/b.ts","abc"],"error":"unsupported multibase encoding: src/a/b.ts","fn":"Format"}
+{"args":["abc","ns:key.path"],"error":"unsupported multibase encoding: abc","fn":"Format"}
+{"args":["",""],"error":"empty multibase encoding","fn":"Format"}
+{"args":["emoji 👍🏽 mix","{name} has {count} itemskey_name-1"],"error":"unsupported multibase encoding: emoji 👍🏽 mix","fn":"Format"}
+{"args":["日本語のテキスト","{name} has {count} items"],"error":"unsupported multibase encoding: 日本語のテキスト","fn":"Format"}
+{"args":["abc","İstanbul"],"error":"unsupported multibase encoding: abc","fn":"Format"}
+{"args":["key_name-1","ünïcödé"],"error":"unsupported multibase encoding: key_name-1","fn":"Format"}
+{"args":["ab","﻿bom"],"error":"unsupported multibase encoding: ab","fn":"Format"}
+{"args":[".leading","﻿bom"],"error":"unsupported multibase encoding: .leading","fn":"Format"}
+{"args":["line1\nline2","ab"],"error":"unsupported multibase encoding: line1\nline2","fn":"Format"}
+{"args":["hello world","hello"],"error":"unsupported multibase encoding: hello world","fn":"Format"}
+{"args":["a😀b😀ca..b","İstanbul"],"error":"unsupported multibase encoding: a😀b😀ca..b","fn":"Format"}
+{"args":["abc","日本語のテキスト"],"error":"unsupported multibase encoding: abc","fn":"Format"}
+{"args":[".leading","./x/**/*.json"],"error":"unsupported multibase encoding: .leading","fn":"Format"}
+{"args":["hello worldline1\nline2","﻿bomkey_name-1"],"error":"unsupported multibase encoding: hello worldline1\nline2","fn":"Format"}
+{"args":["HEL","HELLO"],"error":"unsupported multibase encoding: HEL","fn":"Format"}
+{"args":["a:b:c",":b"],"error":"unsupported multibase encoding: a:b:c","fn":"Format"}
+{"args":["./x/**/*.json","/x/**/*.json"],"error":"unsupported multibase encoding: ./x/**/*.json","fn":"Format"}
+{"args":["{name} has {count} itemsns:key.path","a:b:cHELLO"],"error":"unsupported multibase encoding: {name} has {count} itemsns:key.path","fn":"Format"}
+{"args":["key_name-1",":"],"error":"unsupported multibase encoding: key_name-1","fn":"Format"}
+{"args":["emoji 👍🏽 mix","HELLO"],"error":"unsupported multibase encoding: emoji 👍🏽 mix","fn":"Format"}
+{"args":["a..b","straßeHello World"],"error":"unsupported multibase encoding: a..b","fn":"Format"}
+{"args":["HELLOé","a:b:c"],"error":"unsupported multibase encoding: HELLOé","fn":"Format"}
+{"args":["a..b","a..b"],"error":"unsupported multibase encoding: a..b","fn":"Format"}
+{"args":["hello world","straße"],"error":"unsupported multibase encoding: hello world","fn":"Format"}
+{"args":["tab\tseparated","ab"],"error":"unsupported multibase encoding: tab\tseparated","fn":"Format"}
+{"args":["a😀b😀c","ns:key.path"],"error":"unsupported multibase encoding: a😀b😀c","fn":"Format"}
+{"args":["abcns:key.path",":"],"error":"unsupported multibase encoding: abcns:key.path","fn":"Format"}
+{"args":["src/a/b.ts","😀"],"error":"unsupported multibase encoding: src/a/b.ts","fn":"Format"}
+{"args":["Hello World:","trailing."],"error":"unsupported multibase encoding: Hello World:","fn":"Format"}
+{"args":["a..b","a."],"error":"unsupported multibase encoding: a..b","fn":"Format"}
+{"args":["hello world","﻿bom"],"error":"unsupported multibase encoding: hello world","fn":"Format"}
+{"args":["a","İstanbul"],"error":"unsupported multibase encoding: a","fn":"Format"}
+{"args":["a😀b😀cΣΊΣΥΦΟΣ","trailing."],"error":"unsupported multibase encoding: a😀b😀cΣΊΣΥΦΟΣ","fn":"Format"}
+{"args":["日本語のテキストhello world","ünïcödé"],"error":"unsupported multibase encoding: 日本語のテキストhello world","fn":"Format"}
+{"args":["emoji 👍🏽 mix","ji 👍"],"error":"unsupported multibase encoding: emoji 👍🏽 mix","fn":"Format"}
+{"args":["ahello world","trailing.abc"],"error":"unsupported multibase encoding: ahello world","fn":"Format"}
+{"args":["abc","C"],"error":"unsupported multibase encoding: abc","fn":"Format"}
+{"args":["hello worldünïcödé","./x/**/*.json"],"error":"unsupported multibase encoding: hello worldünïcödé","fn":"Format"}
+{"args":[":","ΣΊΣΥΦΟΣ"],"error":"unsupported multibase encoding: :","fn":"Format"}
+{"args":["b","a.b.c"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"Format"}
+{"args":["a.b.c","A."],"error":"unsupported multibase encoding: a.b.c","fn":"Format"}
+{"args":["hello world","a:b:c"],"error":"unsupported multibase encoding: hello world","fn":"Format"}
+{"args":["İstanbul","a:b:ca😀b😀c"],"error":"unsupported multibase encoding: İstanbul","fn":"Format"}
+{"args":[":",""],"error":"unsupported multibase encoding: :","fn":"Format"}
+{"args":["ünïcödé",":"],"error":"unsupported multibase encoding: ünïcödé","fn":"Format"}
+{"args":["src/a/b.ts","a"],"error":"unsupported multibase encoding: src/a/b.ts","fn":"Format"}
+{"args":["","日本語のテキスト"],"error":"empty multibase encoding","fn":"Format"}
+{"args":["İstanbul","Hello Worldtab\tseparated"],"error":"unsupported multibase encoding: İstanbul","fn":"Format"}
+{"args":["b","a:b:c"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"Format"}
+{"args":["1\nLINE2","line1\nline2"],"error":"unsupported multibase encoding: 1\nLINE2","fn":"Format"}
+{"args":["ünïcödéa","ÏC"],"error":"unsupported multibase encoding: ünïcödéa","fn":"Format"}
+{"args":["日本語のテキ","日本語のテキスト"],"error":"unsupported multibase encoding: 日本語のテキ","fn":"Format"}
+{"args":["ünïcödé","key_name-1"],"error":"unsupported multibase encoding: ünïcödé","fn":"Format"}
+{"args":["Σ","ΣΊΣΥΦΟΣ:"],"error":"unsupported multibase encoding: Σ","fn":"Format"}
+{"args":["key_name-1",""],"error":"unsupported multibase encoding: key_name-1","fn":"Format"}
+{"args":["ns:key.patha","ey."],"error":"unsupported multibase encoding: ns:key.patha","fn":"Format"}
+{"args":["a.b.c","{name} has {count} items"],"error":"unsupported multibase encoding: a.b.c","fn":"Format"}
+{"args":["﻿bom日本語のテキスト","src/a/b.tsé"],"error":"unsupported multibase encoding: ﻿bom日本語のテキスト","fn":"Format"}
+{"args":["a:b:c","ünïcödé"],"error":"unsupported multibase encoding: a:b:c","fn":"Format"}
+{"args":["a.b.c.leading","😀"],"error":"unsupported multibase encoding: a.b.c.leading","fn":"Format"}
+{"args":["b","﻿bom"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"Format"}
+{"args":["日本語のテキスト","ns:key.path"],"error":"unsupported multibase encoding: 日本語のテキスト","fn":"Format"}
+{"args":["line1\nline2","{name} has {count} items"],"error":"unsupported multibase encoding: line1\nline2","fn":"Format"}
+{"args":["key_name-1日本語のテキスト","hello worldabc"],"error":"unsupported multibase encoding: key_name-1日本語のテキスト","fn":"Format"}
+{"args":["😀","İstanbul"],"error":"unsupported multibase encoding: 😀","fn":"Format"}
+{"args":["abİstanbul","tanb"],"error":"unsupported multibase encoding: abİstanbul","fn":"Format"}
+{"args":["trailing.","ns:key.path"],"error":"unsupported multibase encoding: trailing.","fn":"Format"}
+{"args":["./x/**/*.json","src/a/b.ts"],"error":"unsupported multibase encoding: ./x/**/*.json","fn":"Format"}
+{"args":["B","src/a/b.ts"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"Format"}
+{"args":["a","ab"],"error":"unsupported multibase encoding: a","fn":"Format"}
+{"args":["日本語のテキスト","😀"],"error":"unsupported multibase encoding: 日本語のテキスト","fn":"Format"}
+{"args":["é",""],"error":"unsupported multibase encoding: é","fn":"Format"}
+{"args":["ΣΊΣΥΦΟΣtrailing.","a..b"],"error":"unsupported multibase encoding: ΣΊΣΥΦΟΣtrailing.","fn":"Format"}
+{"args":["abc","./x/**/*.json"],"error":"unsupported multibase encoding: abc","fn":"Format"}
+{"args":["straße","﻿bom"],"error":"unsupported multibase encoding: straße","fn":"Format"}
+{"args":["emoji 👍🏽 mix:","a.b.c"],"error":"unsupported multibase encoding: emoji 👍🏽 mix:","fn":"Format"}
+{"args":["é","straßetab\tseparated"],"error":"unsupported multibase encoding: é","fn":"Format"}
+{"args":["trailing.","😀"],"error":"unsupported multibase encoding: trailing.","fn":"Format"}
+{"args":["abc./x/**/*.json","JSO"],"error":"unsupported multibase encoding: abc./x/**/*.json","fn":"Format"}
+{"args":["ΣΊΣΥΦΟΣ","日本語のテキスト"],"error":"unsupported multibase encoding: ΣΊΣΥΦΟΣ","fn":"Format"}
+{"args":["OUNT}","{name} has {count} items"],"error":"unsupported multibase encoding: OUNT}","fn":"Format"}
+{"args":["key_name-1","HELLO"],"error":"unsupported multibase encoding: key_name-1","fn":"Format"}
+{"args":["hello world",""],"error":"unsupported multibase encoding: hello world","fn":"Format"}
+{"args":["{name} has {count} itemstab\tseparated","ünïcödéİstanbul"],"error":"unsupported multibase encoding: {name} has {count} itemstab\tseparated","fn":"Format"}
+{"args":["﻿bomsrc/a/b.ts","key_name-1"],"error":"unsupported multibase encoding: ﻿bomsrc/a/b.ts","fn":"Format"}
+{"args":["Hello World","hello worldünïcödé"],"error":"unsupported multibase encoding: Hello World","fn":"Format"}
+{"args":["  padded  ","a.b.c"],"error":"unsupported multibase encoding:   padded  ","fn":"Format"}
+{"args":["﻿bom","emoji 👍🏽 mix"],"error":"unsupported multibase encoding: ﻿bom","fn":"Format"}
+{"args":["日本語のテキスト{name} has {count} items","key_name-1"],"error":"unsupported multibase encoding: 日本語のテキスト{name} has {count} items","fn":"Format"}
+{"args":[".leading","a.b.c"],"error":"unsupported multibase encoding: .leading","fn":"Format"}
+{"args":["ab","Hello World"],"error":"unsupported multibase encoding: ab","fn":"Format"}
+{"args":["i","line1\nline2"],"error":"unsupported multibase encoding: i","fn":"Format"}
+{"args":["ab","ns:key.path"],"error":"unsupported multibase encoding: ab","fn":"Format"}
+{"args":["key_name-1ns:key.path","a😀b😀c"],"error":"unsupported multibase encoding: key_name-1ns:key.path","fn":"Format"}
+{"args":["./x/**/*.jsonns:key.path","hello"],"error":"unsupported multibase encoding: ./x/**/*.jsonns:key.path","fn":"Format"}
+{"args":["t","src/a/b.tsabc"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"Format"}
+{"args":[":trailing.","Hello World"],"error":"unsupported multibase encoding: :trailing.","fn":"Format"}
+{"args":["hello","abc"],"error":"unsupported multibase encoding: hello","fn":"Format"}
+{"args":["{name} has {count} items","line1\nline2"],"error":"unsupported multibase encoding: {name} has {count} items","fn":"Format"}
+{"args":["a","﻿bom"],"error":"unsupported multibase encoding: a","fn":"Format"}
+{"args":["tab\tseparated","a..b"],"error":"unsupported multibase encoding: tab\tseparated","fn":"Format"}
+{"args":["emoji 👍🏽 mix","emoji 👍🏽 mix"],"error":"unsupported multibase encoding: emoji 👍🏽 mix","fn":"Format"}
+{"args":["ünïcödé","./x/**/*.jsontrailing."],"error":"unsupported multibase encoding: ünïcödé","fn":"Format"}
+{"args":["a..b","abc"],"error":"unsupported multibase encoding: a..b","fn":"Format"}
+{"args":["trailing.","é"],"error":"unsupported multibase encoding: trailing.","fn":"Format"}
+{"args":["line1\nline2","asrc/a/b.ts"],"error":"unsupported multibase encoding: line1\nline2","fn":"Format"}
+{"args":["1","line1\nline2"],"error":"unsupported multibase encoding: 1","fn":"Format"}
+{"args":["hello world","key_name-1"],"error":"unsupported multibase encoding: hello world","fn":"Format"}
+{"args":["a:b:c","ns:key.pathhello world"],"error":"unsupported multibase encoding: a:b:c","fn":"Format"}
+{"args":["./x/**/*.json","son"],"error":"unsupported multibase encoding: ./x/**/*.json","fn":"Format"}
+{"args":["a:b:c","tab\tseparated"],"error":"unsupported multibase encoding: a:b:c","fn":"Format"}
+{"args":["a.b.c","HELLO"],"error":"unsupported multibase encoding: a.b.c","fn":"Format"}
+{"args":["ns:key.path","a😀b😀cabc"],"error":"unsupported multibase encoding: ns:key.path","fn":"Format"}
+{"args":["line1\nline2","straße"],"error":"unsupported multibase encoding: line1\nline2","fn":"Format"}
+{"args":["ab","é  padded  "],"error":"unsupported multibase encoding: ab","fn":"Format"}
+{"args":["  padded  ","a😀b😀cünïcödé"],"error":"unsupported multibase encoding:   padded  ","fn":"Format"}
+{"args":["Hello Worldsrc/a/b.ts","😀"],"error":"unsupported multibase encoding: Hello Worldsrc/a/b.ts","fn":"Format"}
+{"args":["HELLO","ünïcödé{name} has {count} items"],"error":"unsupported multibase encoding: HELLO","fn":"Format"}
+{"args":["emoji 👍🏽 mix  padded  ","emoji 👍🏽 mix"],"error":"unsupported multibase encoding: emoji 👍🏽 mix  padded  ","fn":"Format"}
+{"args":["ΣΊΣΥΦΟΣ",":"],"error":"unsupported multibase encoding: ΣΊΣΥΦΟΣ","fn":"Format"}
+{"args":["a:b:c","c"],"error":"unsupported multibase encoding: a:b:c","fn":"Format"}
+{"args":["ns:key.path","line1\nline2"],"error":"unsupported multibase encoding: ns:key.path","fn":"Format"}
+{"args":["son","﻿bom./x/**/*.json"],"error":"unsupported multibase encoding: son","fn":"Format"}
+{"args":["ababc",".leading"],"error":"unsupported multibase encoding: ababc","fn":"Format"}
+{"args":["ünïcödé","NÏC"],"error":"unsupported multibase encoding: ünïcödé","fn":"Format"}
+{"args":["😀","emoji 👍🏽 mix"],"error":"unsupported multibase encoding: 😀","fn":"Format"}
+{"args":["INE1\n",":line1\nline2"],"error":"unsupported multibase encoding: INE1\n","fn":"Format"}
+{"args":["key_name-1","./x/**/*.json"],"error":"unsupported multibase encoding: key_name-1","fn":"Format"}
+{"args":["😀","{name} has {count} items"],"error":"unsupported multibase encoding: 😀","fn":"Format"}
+{"args":["é","😀"],"error":"unsupported multibase encoding: é","fn":"Format"}
+{"args":["ns:key.path","key_name-1"],"error":"unsupported multibase encoding: ns:key.path","fn":"Format"}
+{"args":["add","  padded  "],"error":"unsupported multibase encoding: add","fn":"Format"}
+{"args":["ab","ΣΊΣΥΦΟΣ"],"error":"unsupported multibase encoding: ab","fn":"Format"}
+{"args":["  padded  ","padded  "],"error":"unsupported multibase encoding:   padded  ","fn":"Format"}
+{"args":["me} has {co","﻿bom{name} has {count} items"],"error":"unsupported multibase encoding: me} has {co","fn":"Format"}
+{"args":["İstanbul.leading","key_name-1"],"error":"unsupported multibase encoding: İstanbul.leading","fn":"Format"}
+{"args":["./x/**/*.jsona:b:c","line1\nline2"],"error":"unsupported multibase encoding: ./x/**/*.jsona:b:c","fn":"Format"}
+{"args":["ling.","trailing."],"error":"unsupported multibase encoding: ling.","fn":"Format"}
+{"args":["{name} has {count} items","trailing."],"error":"unsupported multibase encoding: {name} has {count} items","fn":"Format"}
+{"args":["ab","b"],"error":"unsupported multibase encoding: ab","fn":"Format"}
+{"args":["é","́"],"error":"unsupported multibase encoding: é","fn":"Format"}
+{"args":["é","a..b"],"error":"unsupported multibase encoding: é","fn":"Format"}
+{"args":["emoji 👍🏽 mixtab\tseparated","./x/**/*.json{name} has {count} items"],"error":"unsupported multibase encoding: emoji 👍🏽 mixtab\tseparated","fn":"Format"}
+{"args":["hello world","a😀b😀c"],"error":"unsupported multibase encoding: hello world","fn":"Format"}
+{"args":["key_name-1","abc"],"error":"unsupported multibase encoding: key_name-1","fn":"Format"}
+{"args":["😀a..b","a..b"],"error":"unsupported multibase encoding: 😀a..b","fn":"Format"}
+{"args":["src/a/b.ts","ab"],"error":"unsupported multibase encoding: src/a/b.ts","fn":"Format"}
+{"args":["😀","tab\tseparatedns:key.path"],"error":"unsupported multibase encoding: 😀","fn":"Format"}
+{"args":["key_name-1","key_name-"],"error":"unsupported multibase encoding: key_name-1","fn":"Format"}
+{"args":["trailing.a..b","ailin"],"error":"unsupported multibase encoding: trailing.a..b","fn":"Format"}
+{"args":["trailing.","﻿bomhello"],"error":"unsupported multibase encoding: trailing.","fn":"Format"}
+{"args":["a😀b😀","a😀b😀c"],"error":"unsupported multibase encoding: a😀b😀","fn":"Format"}
+{"args":["👍🏽 ","emoji 👍🏽 mix"],"error":"unsupported multibase encoding: 👍🏽 ","fn":"Format"}
+{"args":["straßeé","HELLO"],"error":"unsupported multibase encoding: straßeé","fn":"Format"}
+{"args":["./x/**/*.json","Hello World"],"error":"unsupported multibase encoding: ./x/**/*.json","fn":"Format"}
+{"args":["ns:key.pathab","hello"],"error":"unsupported multibase encoding: ns:key.pathab","fn":"Format"}
+{"args":[":é","e"],"error":"unsupported multibase encoding: :é","fn":"Format"}
+{"args":["a😀b😀c","ünïcödéemoji 👍🏽 mix"],"error":"unsupported multibase encoding: a😀b😀c","fn":"Format"}
+{"args":["line1\nline2line1\nline2","﻿bom"],"error":"unsupported multibase encoding: line1\nline2line1\nline2","fn":"Format"}
+{"args":["/b.","src/a/b.ts"],"error":"unsupported multibase encoding: /b.","fn":"Format"}
+{"args":["hello","hello"],"error":"unsupported multibase encoding: hello","fn":"Format"}
+{"args":["é","straßehello"],"error":"unsupported multibase encoding: é","fn":"Format"}
+{"args":["a😀b😀cline1\nline2","2"],"error":"unsupported multibase encoding: a😀b😀cline1\nline2","fn":"Format"}
+{"args":["ns:key.path","ns:key.path"],"error":"unsupported multibase encoding: ns:key.path","fn":"Format"}
+{"args":["./x/**/*.json","trailing.{name} has {count} items"],"error":"unsupported multibase encoding: ./x/**/*.json","fn":"Format"}
+{"args":["as {count","{name} has {count} items"],"error":"unsupported multibase encoding: as {count","fn":"Format"}
+{"args":["a:b:c","﻿bom"],"error":"unsupported multibase encoding: a:b:c","fn":"Format"}
+{"args":["src/a/b.ts",".leadingab"],"error":"unsupported multibase encoding: src/a/b.ts","fn":"Format"}
+{"args":["src/a/b.ts","/b."],"error":"unsupported multibase encoding: src/a/b.ts","fn":"Format"}
+{"args":[":","日本語のテキスト"],"error":"unsupported multibase encoding: :","fn":"Format"}
+{"args":["straßea.b.c","traßea.b.c"],"error":"unsupported multibase encoding: straßea.b.c","fn":"Format"}
+{"args":[":","HELLO"],"error":"unsupported multibase encoding: :","fn":"Format"}
+{"args":["a","hello world"],"error":"unsupported multibase encoding: a","fn":"Format"}
+{"args":["é日本語のテキスト","src/a/b.ts"],"error":"unsupported multibase encoding: é日本語のテキスト","fn":"Format"}
+{"args":["a:b:c","😀"],"error":"unsupported multibase encoding: a:b:c","fn":"Format"}
+{"args":["hel","hello"],"error":"unsupported multibase encoding: hel","fn":"Format"}
+{"args":["a..b:","hello world"],"error":"unsupported multibase encoding: a..b:","fn":"Format"}
+{"args":["ns:key.path","tab\tseparated"],"error":"unsupported multibase encoding: ns:key.path","fn":"Format"}
+{"args":["hello",":"],"error":"unsupported multibase encoding: hello","fn":"Format"}
+{"args":["straße","HELLOsrc/a/b.ts"],"error":"unsupported multibase encoding: straße","fn":"Format"}
+{"args":["st","ΣΊΣΥΦΟΣİstanbul"],"error":"unsupported multibase encoding: st","fn":"Format"}
+{"args":["tab\tseparated","separate"],"error":"unsupported multibase encoding: tab\tseparated","fn":"Format"}
+{"args":["","a.b.c"],"error":"empty multibase encoding","fn":"Format"}
+{"args":["é","helloa"],"error":"unsupported multibase encoding: é","fn":"Format"}
+{"args":["ünïcödé","hello"],"error":"unsupported multibase encoding: ünïcödé","fn":"Format"}
+{"args":["line1\nline2","emoji 👍🏽 mix"],"error":"unsupported multibase encoding: line1\nline2","fn":"Format"}
+{"args":["HELLO","ΣΊΣΥΦΟΣ"],"error":"unsupported multibase encoding: HELLO","fn":"Format"}
+{"args":["İstanbul","a.b.c"],"error":"unsupported multibase encoding: İstanbul","fn":"Format"}
+{"args":["key_name-1","e"],"error":"unsupported multibase encoding: key_name-1","fn":"Format"}
+{"args":["e","é"],"error":"unsupported multibase encoding: e","fn":"Format"}
+{"args":["ΣΊΣΥΦΟΣ","straße"],"error":"unsupported multibase encoding: ΣΊΣΥΦΟΣ","fn":"Format"}
+{"args":["tab\tseparated","İstanbulline1\nline2"],"error":"unsupported multibase encoding: tab\tseparated","fn":"Format"}
+{"args":["ΣΊΣΥΦΟΣ","./x/**/*.json"],"error":"unsupported multibase encoding: ΣΊΣΥΦΟΣ","fn":"Format"}
+{"args":["日本語のテキスト","日本語のテキスト"],"error":"unsupported multibase encoding: 日本語のテキスト","fn":"Format"}
+{"args":["Hello World","line1\nline2"],"error":"unsupported multibase encoding: Hello World","fn":"Format"}
+{"args":["Hello World","WORLD"],"error":"unsupported multibase encoding: Hello World","fn":"Format"}
+{"args":["abca..b","  padded  "],"error":"unsupported multibase encoding: abca..b","fn":"Format"}
+{"args":["{name} has {count} itemsline1\nline2","ns:key.path"],"error":"unsupported multibase encoding: {name} has {count} itemsline1\nline2","fn":"Format"}
+{"args":[":","ns:key.path"],"error":"unsupported multibase encoding: :","fn":"Format"}
+{"args":["straße","a..b"],"error":"unsupported multibase encoding: straße","fn":"Format"}
+{"args":["a:b:c","abc"],"error":"unsupported multibase encoding: a:b:c","fn":"Format"}
+{"args":["ΣΊΣΥΦΟΣ","ab"],"error":"unsupported multibase encoding: ΣΊΣΥΦΟΣ","fn":"Format"}
+{"args":["キスト","日本語のテキスト"],"error":"unsupported multibase encoding: キスト","fn":"Format"}
+{"args":["trailing.","ab"],"error":"unsupported multibase encoding: trailing.","fn":"Format"}
+{"args":["hello{name} has {count} items","ab"],"error":"unsupported multibase encoding: hello{name} has {count} items","fn":"Format"}
+{"args":["Hello World","é"],"error":"unsupported multibase encoding: Hello World","fn":"Format"}
+{"args":["日本語のテキスト","a:b:c"],"error":"unsupported multibase encoding: 日本語のテキスト","fn":"Format"}
+{"args":["a:b:c","straße"],"error":"unsupported multibase encoding: a:b:c","fn":"Format"}
+{"args":["{name} has {count} items","ünïcödéemoji 👍🏽 mix"],"error":"unsupported multibase encoding: {name} has {count} items","fn":"Format"}
+{"args":["emoji 👍🏽 mix","Hello World"],"error":"unsupported multibase encoding: emoji 👍🏽 mix","fn":"Format"}
+{"args":["llo w","hello world"],"error":"unsupported multibase encoding: llo w","fn":"Format"}
+{"args":["","a..b"],"error":"empty multibase encoding","fn":"Format"}
+{"args":["a..b","  padded  ./x/**/*.json"],"error":"unsupported multibase encoding: a..b","fn":"Format"}
+{"args":["ns:key.path","﻿bomünïcödé"],"error":"unsupported multibase encoding: ns:key.path","fn":"Format"}
+{"args":[" ","Hello World"],"error":"unsupported multibase encoding:  ","fn":"Format"}
+{"args":["ns:key.pathünïcödé",""],"error":"unsupported multibase encoding: ns:key.pathünïcödé","fn":"Format"}
+{"args":["abcünïcödé","😀"],"error":"unsupported multibase encoding: abcünïcödé","fn":"Format"}
+{"args":["Hello WorldΣΊΣΥΦΟΣ","a..b"],"error":"unsupported multibase encoding: Hello WorldΣΊΣΥΦΟΣ","fn":"Format"}
+{"args":["./x/**/*.jsonstraße","tab\tseparated"],"error":"unsupported multibase encoding: ./x/**/*.jsonstraße","fn":"Format"}
+{"args":["﻿bom","trailing."],"error":"unsupported multibase encoding: ﻿bom","fn":"Format"}
+{"args":["hello","éİstanbul"],"error":"unsupported multibase encoding: hello","fn":"Format"}
+{"args":["straße","hello worldΣΊΣΥΦΟΣ"],"error":"unsupported multibase encoding: straße","fn":"Format"}
+{"args":["a..b","key_name-1"],"error":"unsupported multibase encoding: a..b","fn":"Format"}
+{"args":["ns:key.path.leading","a.b.c:"],"error":"unsupported multibase encoding: ns:key.path.leading","fn":"Format"}
+{"args":["HELLO","a..b"],"error":"unsupported multibase encoding: HELLO","fn":"Format"}
+{"args":["emoji 👍🏽 mix",".leading"],"error":"unsupported multibase encoding: emoji 👍🏽 mix","fn":"Format"}
+{"args":["ab","a:b:c"],"error":"unsupported multibase encoding: ab","fn":"Format"}
+{"args":["trailing.","a😀b😀c"],"error":"unsupported multibase encoding: trailing.","fn":"Format"}
+{"args":["straße","ST"],"error":"unsupported multibase encoding: straße","fn":"Format"}
+{"args":["hello","a..b"],"error":"unsupported multibase encoding: hello","fn":"Format"}
+{"args":["İstanbul","./x/**/*.json"],"error":"unsupported multibase encoding: İstanbul","fn":"Format"}
+{"args":["HELLO","a😀b😀c"],"error":"unsupported multibase encoding: HELLO","fn":"Format"}
+{"args":["日本語のテキストHELLO","L"],"error":"unsupported multibase encoding: 日本語のテキストHELLO","fn":"Format"}
+{"args":["emoji 👍🏽 mix"," 👍🏽 m"],"error":"unsupported multibase encoding: emoji 👍🏽 mix","fn":"Format"}
+{"args":[":","emoji 👍🏽 mixsrc/a/b.ts"],"error":"unsupported multibase encoding: :","fn":"Format"}
+{"args":["ΣΊΣΥΦΟΣ  padded  ","a"],"error":"unsupported multibase encoding: ΣΊΣΥΦΟΣ  padded  ","fn":"Format"}
+{"args":["a..b😀",".leading"],"error":"unsupported multibase encoding: a..b😀","fn":"Format"}
+{"args":["src/a/b.ts","İstanbul"],"error":"unsupported multibase encoding: src/a/b.ts","fn":"Format"}
+{"args":["ΣΊΣΥΦΟΣ","abΣΊΣΥΦΟΣ"],"error":"unsupported multibase encoding: ΣΊΣΥΦΟΣ","fn":"Format"}
+{"args":["a😀b😀c","a.b.c"],"error":"unsupported multibase encoding: a😀b😀c","fn":"Format"}
+{"args":["😀","a..b"],"error":"unsupported multibase encoding: 😀","fn":"Format"}
+{"args":["ab","HELLO"],"error":"unsupported multibase encoding: ab","fn":"Format"}
+{"args":["İstanbul","ab"],"error":"unsupported multibase encoding: İstanbul","fn":"Format"}
+{"args":["😀","abc"],"error":"unsupported multibase encoding: 😀","fn":"Format"}
+{"args":["﻿bom","HELLO﻿bom"],"error":"unsupported multibase encoding: ﻿bom","fn":"Format"}
+{"args":["HELLOkey_name-1","m"],"error":"unsupported multibase encoding: HELLOkey_name-1","fn":"Format"}
+{"args":["ate","tab\tseparatedabc"],"error":"unsupported multibase encoding: ate","fn":"Format"}
+{"args":["﻿bom","m"],"error":"unsupported multibase encoding: ﻿bom","fn":"Format"}
+{"args":["key_name-1","EY_"],"error":"unsupported multibase encoding: key_name-1","fn":"Format"}
+{"args":["trailing.","ng"],"error":"unsupported multibase encoding: trailing.","fn":"Format"}
+{"args":["a","straße"],"error":"unsupported multibase encoding: a","fn":"Format"}
+{"args":["ta","tab\tseparated"],"error":"unsupported multibase encoding: ta","fn":"Format"}
+{"args":["hello world","tab\tseparated"],"error":"unsupported multibase encoding: hello world","fn":"Format"}
+{"args":["trailing.","./x/**/*.json﻿bom"],"error":"unsupported multibase encoding: trailing.","fn":"Format"}
+{"args":["abc","a.b.c"],"error":"unsupported multibase encoding: abc","fn":"Format"}
+{"args":["日本語のテキスト","emoji 👍🏽 mix"],"error":"unsupported multibase encoding: 日本語のテキスト","fn":"Format"}
+{"args":[".leading","straße"],"error":"unsupported multibase encoding: .leading","fn":"Format"}
+{"args":["b.c","a.b.ca..b"],"error":"unsupported multibase encoding: b.c","fn":"Format"}
+{"args":["./x/**/*.json",".leading"],"error":"unsupported multibase encoding: ./x/**/*.json","fn":"Format"}
+{"args":["EMOJI","emoji 👍🏽 mix"],"error":"unsupported multibase encoding: EMOJI","fn":"Format"}
+{"args":["a",":hello world"],"error":"unsupported multibase encoding: a","fn":"Format"}
+{"args":["in","line1\nline2"],"error":"unsupported multibase encoding: in","fn":"Format"}
+{"args":["a","a.b.c"],"error":"unsupported multibase encoding: a","fn":"Format"}
+{"args":["x","emoji 👍🏽 mix"],"error":"unsupported multibase encoding: x","fn":"Format"}
+{"args":["é","helloé"],"error":"unsupported multibase encoding: é","fn":"Format"}
+{"args":["a.b.c","a..b  padded  "],"error":"unsupported multibase encoding: a.b.c","fn":"Format"}
+{"args":["ΣΊΣΥΦΟΣ","a😀b😀c"],"error":"unsupported multibase encoding: ΣΊΣΥΦΟΣ","fn":"Format"}
+{"args":["trailing.é","traili"],"error":"unsupported multibase encoding: trailing.é","fn":"Format"}
+{"args":["İstanbul","a"],"error":"unsupported multibase encoding: İstanbul","fn":"Format"}
+{"args":["ΣΊΣΥΦΟΣ","key_name-1"],"error":"unsupported multibase encoding: ΣΊΣΥΦΟΣ","fn":"Format"}
+{"args":["omHello Worl","﻿bomHello World"],"error":"unsupported multibase encoding: omHello Worl","fn":"Format"}
+{"args":["ΣΊΣΥΦΟΣ","tab\tseparated"],"error":"unsupported multibase encoding: ΣΊΣΥΦΟΣ","fn":"Format"}
+{"args":["ns:key.path.leading","asrc/a/b.ts"],"error":"unsupported multibase encoding: ns:key.path.leading","fn":"Format"}
+{"args":["abc","hello world"],"error":"unsupported multibase encoding: abc","fn":"Format"}
+{"args":["Hello World","Hello W"],"error":"unsupported multibase encoding: Hello World","fn":"Format"}
+{"args":["Hello Worldemoji 👍🏽 mix",""],"error":"unsupported multibase encoding: Hello Worldemoji 👍🏽 mix","fn":"Format"}
+{"args":["line1\nline2","İstanbulünïcödé"],"error":"unsupported multibase encoding: line1\nline2","fn":"Format"}
+{"args":["a.b.c","B.C"],"error":"unsupported multibase encoding: a.b.c","fn":"Format"}
+{"args":["a:b:c","﻿boma:b:c"],"error":"unsupported multibase encoding: a:b:c","fn":"Format"}
+{"args":["Worl","Hello World"],"error":"unsupported multibase encoding: Worl","fn":"Format"}
+{"args":["./x/**/*.jsonİstanbul","abc"],"error":"unsupported multibase encoding: ./x/**/*.jsonİstanbul","fn":"Format"}
+{"args":["ΣΊΣΥΦΟΣ","a"],"error":"unsupported multibase encoding: ΣΊΣΥΦΟΣ","fn":"Format"}
+{"args":["hello","  padded  "],"error":"unsupported multibase encoding: hello","fn":"Format"}
+{"args":["./x/**/*.json","ab日本語のテキスト"],"error":"unsupported multibase encoding: ./x/**/*.json","fn":"Format"}
+{"args":["{name} has {count} items","hello"],"error":"unsupported multibase encoding: {name} has {count} items","fn":"Format"}
+{"args":["a.b.c","hello worldİstanbul"],"error":"unsupported multibase encoding: a.b.c","fn":"Format"}
+{"args":["straße","raß"],"error":"unsupported multibase encoding: straße","fn":"Format"}
+{"args":["a:b:c","hello world﻿bom"],"error":"unsupported multibase encoding: a:b:c","fn":"Format"}
+{"args":["-1","key_name-1"],"error":"unsupported multibase encoding: -1","fn":"Format"}
+{"args":["tab\tseparated","{name} has {count} items"],"error":"unsupported multibase encoding: tab\tseparated","fn":"Format"}
+{"args":["HELLO","HELLO"],"error":"unsupported multibase encoding: HELLO","fn":"Format"}
+{"args":["a","hello worlda.b.c"],"error":"unsupported multibase encoding: a","fn":"Format"}
+{"args":["","﻿bom"],"error":"empty multibase encoding","fn":"Format"}
+{"args":["src/a/b.ts😀","HELLO"],"error":"unsupported multibase encoding: src/a/b.ts😀","fn":"Format"}
+{"args":["hello","😀"],"error":"unsupported multibase encoding: hello","fn":"Format"}
+{"args":["src/a/b.ts","emoji 👍🏽 mix{name} has {count} items"],"error":"unsupported multibase encoding: src/a/b.ts","fn":"Format"}
+{"args":["hellostraße","trailing."],"error":"unsupported multibase encoding: hellostraße","fn":"Format"}
+{"args":["key_name-1","key_name-1"],"error":"unsupported multibase encoding: key_name-1","fn":"Format"}
+{"args":["src/a/b.ts","key_name-1ns:key.path"],"error":"unsupported multibase encoding: src/a/b.ts","fn":"Format"}
+{"args":["Υ","ΣΊΣΥΦΟΣ"],"error":"unsupported multibase encoding: Υ","fn":"Format"}
+{"args":["trailing.","."],"error":"unsupported multibase encoding: trailing.","fn":"Format"}
+{"args":["trailing.","{name} has {count} items"],"error":"unsupported multibase encoding: trailing.","fn":"Format"}
+{"args":["line1\nline2","line1\nline2"],"error":"unsupported multibase encoding: line1\nline2","fn":"Format"}
+{"args":["ünïcöd","ünïcödé"],"error":"unsupported multibase encoding: ünïcöd","fn":"Format"}
+{"args":["tab\tseparated","hello world"],"error":"unsupported multibase encoding: tab\tseparated","fn":"Format"}
+{"args":["ns:key.path","line1\nline2tab\tseparated"],"error":"unsupported multibase encoding: ns:key.path","fn":"Format"}
+{"args":["a😀b😀chello world"," wor"],"error":"unsupported multibase encoding: a😀b😀chello world","fn":"Format"}
+{"args":["ünïcödé","HELLO"],"error":"unsupported multibase encoding: ünïcödé","fn":"Format"}
+{"args":["hello","﻿bom"],"error":"unsupported multibase encoding: hello","fn":"Format"}
+{"args":["name-","key_name-1"],"error":"unsupported multibase encoding: name-","fn":"Format"}
+{"args":["src/a/b.ts","😀abc"],"error":"unsupported multibase encoding: src/a/b.ts","fn":"Format"}
+{"args":["tab\tseparated","hello worldtab\tseparated"],"error":"unsupported multibase encoding: tab\tseparated","fn":"Format"}
+{"args":["./x/**/*.jsoné","straße"],"error":"unsupported multibase encoding: ./x/**/*.jsoné","fn":"Format"}
+{"args":["./x/**/*.json","**/*.JSON"],"error":"unsupported multibase encoding: ./x/**/*.json","fn":"Format"}
+{"args":["a..b","a.."],"error":"unsupported multibase encoding: a..b","fn":"Format"}
+{"args":["abc","ΣΊΣΥΦΟΣ"],"error":"unsupported multibase encoding: abc","fn":"Format"}
+{"args":["emoji 👍🏽 mix"," "],"error":"unsupported multibase encoding: emoji 👍🏽 mix","fn":"Format"}
+{"args":["EA",".leading"],"error":"unsupported multibase encoding: EA","fn":"Format"}
+{"args":[".leading","trailing."],"error":"unsupported multibase encoding: .leading","fn":"Format"}
+{"args":["src/a/b.ts😀",".leadinga.b.c"],"error":"unsupported multibase encoding: src/a/b.ts😀","fn":"Format"}
+{"args":["😀","İstanbul😀"],"error":"unsupported multibase encoding: 😀","fn":"Format"}
+{"args":["{name} has {count} items","has {count} items"],"error":"unsupported multibase encoding: {name} has {count} items","fn":"Format"}
+{"args":["a..b","ns:key.pathns:key.path"],"error":"unsupported multibase encoding: a..b","fn":"Format"}
+{"args":["ΣΊΣΥΦΟΣ","é"],"error":"unsupported multibase encoding: ΣΊΣΥΦΟΣ","fn":"Format"}
+{"args":["﻿bom","ab"],"error":"unsupported multibase encoding: ﻿bom","fn":"Format"}
+{"args":["Hello World:","Hello World"],"error":"unsupported multibase encoding: Hello World:","fn":"Format"}
+{"args":["key_name-1tab\tseparated",""],"error":"unsupported multibase encoding: key_name-1tab\tseparated","fn":"Format"}
+{"args":["trailing.a..b","emoji 👍🏽 mixHello World"],"error":"unsupported multibase encoding: trailing.a..b","fn":"Format"}
+{"args":["emoji 👍🏽 mixa","é"],"error":"unsupported multibase encoding: emoji 👍🏽 mixa","fn":"Format"}
+{"args":["key_name-1","me-"],"error":"unsupported multibase encoding: key_name-1","fn":"Format"}
+{"args":["straße",":"],"error":"unsupported multibase encoding: straße","fn":"Format"}
+{"args":["src/a/b.ts","a/b.ts"],"error":"unsupported multibase encoding: src/a/b.ts","fn":"Format"}
+{"args":["hello worldé","a😀b😀c"],"error":"unsupported multibase encoding: hello worldé","fn":"Format"}
+{"args":["a:b:cline1\nline2",""],"error":"unsupported multibase encoding: a:b:cline1\nline2","fn":"Format"}
+{"args":["{name} has {count} items","a😀b😀c"],"error":"unsupported multibase encoding: {name} has {count} items","fn":"Format"}
+{"args":["trailing.","line1\nline2"],"error":"unsupported multibase encoding: trailing.","fn":"Format"}
+{"args":["ab","emoji 👍🏽 mix:"],"error":"unsupported multibase encoding: ab","fn":"Format"}
+{"args":["key_name-1","é"],"error":"unsupported multibase encoding: key_name-1","fn":"Format"}
+{"args":[":","ünïcödékey_name-1"],"error":"unsupported multibase encoding: :","fn":"Format"}
+{"args":["a.b.c","b"],"error":"unsupported multibase encoding: a.b.c","fn":"Format"}
+{"args":["./x/**/*.jsonns:key.path","日本語のテキスト"],"error":"unsupported multibase encoding: ./x/**/*.jsonns:key.path","fn":"Format"}
+{"args":["key_name-1","日本語のテキスト﻿bom"],"error":"unsupported multibase encoding: key_name-1","fn":"Format"}
+{"args":[".A","trailing.ab"],"error":"unsupported multibase encoding: .A","fn":"Format"}
+{"args":["xa","emoji 👍🏽 mixa.b.c"],"error":"unsupported multibase encoding: xa","fn":"Format"}
+{"args":["trailing.","ΣΊΣΥΦΟΣ{name} has {count} items"],"error":"unsupported multibase encoding: trailing.","fn":"Format"}
+{"args":["emoji 👍🏽 mixİstanbul","t"],"error":"unsupported multibase encoding: emoji 👍🏽 mixİstanbul","fn":"Format"}
+{"args":["  padded  ","straße"],"error":"unsupported multibase encoding:   padded  ","fn":"Format"}
+{"args":["HELLO","trailing."],"error":"unsupported multibase encoding: HELLO","fn":"Format"}
+{"args":["hello world","abc"],"error":"unsupported multibase encoding: hello world","fn":"Format"}
+{"args":["a.b.c","tab\tseparatedHELLO"],"error":"unsupported multibase encoding: a.b.c","fn":"Format"}
+{"args":["ünïcödé","emoji 👍🏽 mix"],"error":"unsupported multibase encoding: ünïcödé","fn":"Format"}
+{"args":["{name} has {count} items","NAME} HAS {C"],"error":"unsupported multibase encoding: {name} has {count} items","fn":"Format"}
+{"args":[".leading","a:b:c"],"error":"unsupported multibase encoding: .leading","fn":"Format"}
+{"args":["{name} has {count} items",""],"error":"unsupported multibase encoding: {name} has {count} items","fn":"Format"}
+{"args":["a:b:c",".leading"],"error":"unsupported multibase encoding: a:b:c","fn":"Format"}
+{"args":["﻿bom","ab﻿bom"],"error":"unsupported multibase encoding: ﻿bom","fn":"Format"}
+{"args":[".leading","😀"],"error":"unsupported multibase encoding: .leading","fn":"Format"}
+{"args":["a😀b😀c","b😀c"],"error":"unsupported multibase encoding: a😀b😀c","fn":"Format"}
+{"args":["é","key_name-1"],"error":"unsupported multibase encoding: é","fn":"Format"}
+{"args":["﻿boma😀b😀c","bo"],"error":"unsupported multibase encoding: ﻿boma😀b😀c","fn":"Format"}
+{"args":["ünïcödé","abcΣΊΣΥΦΟΣ"],"error":"unsupported multibase encoding: ünïcödé","fn":"Format"}
+{"args":["","line1\nline2日本語のテキスト"],"error":"empty multibase encoding","fn":"Format"}
+{"args":["hello","ab"],"error":"unsupported multibase encoding: hello","fn":"Format"}
+{"args":[":","./x/**/*.json"],"error":"unsupported multibase encoding: :","fn":"Format"}
+{"args":["src/a/b.ts","İstanbulünïcödé"],"error":"unsupported multibase encoding: src/a/b.ts","fn":"Format"}
+{"args":["ΣΥΦ","ΣΊΣΥΦΟΣ"],"error":"unsupported multibase encoding: ΣΥΦ","fn":"Format"}
+{"args":["emoji 👍🏽 mix","a.b.c"],"error":"unsupported multibase encoding: emoji 👍🏽 mix","fn":"Format"}
+{"args":["trailing.a.b.c",":"],"error":"unsupported multibase encoding: trailing.a.b.c","fn":"Format"}
+{"args":["ns:key.path","hello world"],"error":"unsupported multibase encoding: ns:key.path","fn":"Format"}
+{"args":[".leading","hello"],"error":"unsupported multibase encoding: .leading","fn":"Format"}
+{"args":[":","hello"],"error":"unsupported multibase encoding: :","fn":"Format"}
+{"args":["src/a/b.tsé","{name} has {count} items"],"error":"unsupported multibase encoding: src/a/b.tsé","fn":"Format"}
+{"args":["aé","İstanbul"],"error":"unsupported multibase encoding: aé","fn":"Format"}
+{"args":["hello","ünïcödéns:key.path"],"error":"unsupported multibase encoding: hello","fn":"Format"}
+{"args":["a..ba.b.c","é"],"error":"unsupported multibase encoding: a..ba.b.c","fn":"Format"}
+{"args":["﻿bom","a:b:c"],"error":"unsupported multibase encoding: ﻿bom","fn":"Format"}
+{"args":["W","Hello World"],"error":"unsupported multibase encoding: W","fn":"Format"}
+{"args":["BC","abc"],"error":"unsupported multibase encoding: BC","fn":"Format"}
+{"args":["HELLO","İstanbul"],"error":"unsupported multibase encoding: HELLO","fn":"Format"}
+{"args":["abc","é"],"error":"unsupported multibase encoding: abc","fn":"Format"}
+{"args":["Hello World","straßetab\tseparated"],"error":"unsupported multibase encoding: Hello World","fn":"Format"}
+{"args":["a.b.c","😀"],"error":"unsupported multibase encoding: a.b.c","fn":"Format"}
+{"args":["key_name-1","a.b.c"],"error":"unsupported multibase encoding: key_name-1","fn":"Format"}
+{"args":["{name} has {count} items","ms"],"error":"unsupported multibase encoding: {name} has {count} items","fn":"Format"}
+{"args":["straße","a:b:cHELLO"],"error":"unsupported multibase encoding: straße","fn":"Format"}
+{"args":["asrc/a/b.ts","a:b:c"],"error":"unsupported multibase encoding: asrc/a/b.ts","fn":"Format"}
+{"args":["  padded  ","{name} has {count} itemsa.b.c"],"error":"unsupported multibase encoding:   padded  ","fn":"Format"}
+{"args":["a..b","hello"],"error":"unsupported multibase encoding: a..b","fn":"Format"}
+{"args":["emoji 👍🏽 mix","./x/**/*.json"],"error":"unsupported multibase encoding: emoji 👍🏽 mix","fn":"Format"}
+{"args":["key_name-1","hello"],"error":"unsupported multibase encoding: key_name-1","fn":"Format"}
+{"args":["emoji 👍🏽 mix","x"],"error":"unsupported multibase encoding: emoji 👍🏽 mix","fn":"Format"}
+{"args":["hello world","D"],"error":"unsupported multibase encoding: hello world","fn":"Format"}
+{"args":["trailing.straße","hello"],"error":"unsupported multibase encoding: trailing.straße","fn":"Format"}
+{"args":["İstanbul","key_name-1"],"error":"unsupported multibase encoding: İstanbul","fn":"Format"}
+{"args":["  padded  ",""],"error":"unsupported multibase encoding:   padded  ","fn":"Format"}
+{"args":["ünïcödé","﻿boma"],"error":"unsupported multibase encoding: ünïcödé","fn":"Format"}
+{"args":["trailing.","a"],"error":"unsupported multibase encoding: trailing.","fn":"Format"}
+{"args":["ünïcödé","straße"],"error":"unsupported multibase encoding: ünïcödé","fn":"Format"}
+{"args":[".leading","G"],"error":"unsupported multibase encoding: .leading","fn":"Format"}
+{"args":["a.b.cline1\nline2","aabc"],"error":"unsupported multibase encoding: a.b.cline1\nline2","fn":"Format"}
+{"args":["{name} has {count} items","😀"],"error":"unsupported multibase encoding: {name} has {count} items","fn":"Format"}
+{"args":["a😀b😀cline1\nline2","ΣΊΣΥΦΟΣ./x/**/*.json"],"error":"unsupported multibase encoding: a😀b😀cline1\nline2","fn":"Format"}
+{"args":["c","ünïcödé:"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"Format"}
+{"args":["a😀b😀c  padded  ","😀"],"error":"unsupported multibase encoding: a😀b😀c  padded  ","fn":"Format"}
+{"args":[" ha","a:b:c{name} has {count} items"],"error":"unsupported multibase encoding:  ha","fn":"Format"}
+{"args":["HELLO","LO"],"error":"unsupported multibase encoding: HELLO","fn":"Format"}
+{"args":["key_name-1","abtab\tseparated"],"error":"unsupported multibase encoding: key_name-1","fn":"Format"}
+{"args":["tab\tseparated","a.b.cemoji 👍🏽 mix"],"error":"unsupported multibase encoding: tab\tseparated","fn":"Format"}
+{"args":["İstanbul","HELLO"],"error":"unsupported multibase encoding: İstanbul","fn":"Format"}
+{"args":["hello world","l"],"error":"unsupported multibase encoding: hello world","fn":"Format"}
+{"args":["src/a/b.tskey_name-1",""],"error":"unsupported multibase encoding: src/a/b.tskey_name-1","fn":"Format"}
+{"args":["emoji 👍🏽 mix","{name} has {count} items"],"error":"unsupported multibase encoding: emoji 👍🏽 mix","fn":"Format"}
+{"args":["﻿bom","日本語のテキスト"],"error":"unsupported multibase encoding: ﻿bom","fn":"Format"}
+{"args":["hello world﻿bom","é"],"error":"unsupported multibase encoding: hello world﻿bom","fn":"Format"}
+{"args":["﻿bom","﻿bom"],"error":"unsupported multibase encoding: ﻿bom","fn":"Format"}
+{"args":["日本語のテキスト","キ"],"error":"unsupported multibase encoding: 日本語のテキスト","fn":"Format"}
+{"args":["ng",".leading"],"error":"unsupported multibase encoding: ng","fn":"Format"}
+{"args":[":Hello World","Hello World"],"error":"unsupported multibase encoding: :Hello World","fn":"Format"}
+{"args":[".leading","src/a/b.tsstraße"],"error":"unsupported multibase encoding: .leading","fn":"Format"}
+{"args":["日本語のテキストabc","key_name-1"],"error":"unsupported multibase encoding: 日本語のテキストabc","fn":"Format"}
+{"args":["ΣΊΣΥΦΟΣ","a..b"],"error":"unsupported multibase encoding: ΣΊΣΥΦΟΣ","fn":"Format"}
+{"args":["abc","﻿bom"],"error":"unsupported multibase encoding: abc","fn":"Format"}
+{"args":["a..b","ΣΊΣΥΦΟΣtrailing."],"error":"unsupported multibase encoding: a..b","fn":"Format"}
+{"args":["Hello World","😀"],"error":"unsupported multibase encoding: Hello World","fn":"Format"}
+{"args":["hello","{name} has {count} items"],"error":"unsupported multibase encoding: hello","fn":"Format"}
+{"args":["","{name} has {count} items"],"error":"empty multibase encoding","fn":"Format"}
+{"args":["trail","trailing."],"error":"unsupported multibase encoding: trail","fn":"Format"}
+{"args":["key_name-1","y_"],"error":"unsupported multibase encoding: key_name-1","fn":"Format"}
+{"args":["mt","﻿bomtab\tseparated"],"error":"unsupported multibase encoding: mt","fn":"Format"}
+{"args":["﻿bomab","om"],"error":"unsupported multibase encoding: ﻿bomab","fn":"Format"}
+{"args":["😀","straße"],"error":"unsupported multibase encoding: 😀","fn":"Format"}
+{"args":["ame} has {","{name} has {count} itemskey_name-1"],"error":"unsupported multibase encoding: ame} has {","fn":"Format"}
+{"args":["trailing.","ΣΊΣΥΦΟΣ"],"error":"unsupported multibase encoding: trailing.","fn":"Format"}
+{"args":[".leadingline1\nline2","HELLO"],"error":"unsupported multibase encoding: .leadingline1\nline2","fn":"Format"}
+{"args":[":ΣΊΣΥΦΟΣ","é"],"error":"unsupported multibase encoding: :ΣΊΣΥΦΟΣ","fn":"Format"}
+{"args":["","a..ba.b.c"],"error":"empty multibase encoding","fn":"Format"}
+{"args":["line1\nline2","é"],"error":"unsupported multibase encoding: line1\nline2","fn":"Format"}
+{"args":["HELLO","﻿bom"],"error":"unsupported multibase encoding: HELLO","fn":"Format"}
+{"args":["src/a/b.ts",":Hello World"],"error":"unsupported multibase encoding: src/a/b.ts","fn":"Format"}
+{"args":["a:b:cHELLO","a"],"error":"unsupported multibase encoding: a:b:cHELLO","fn":"Format"}
+{"args":["ΣΊΣΥΦΟΣ","a:b:c"],"error":"unsupported multibase encoding: ΣΊΣΥΦΟΣ","fn":"Format"}
+{"args":["ns:key.patha:b:c","a😀b😀c"],"error":"unsupported multibase encoding: ns:key.patha:b:c","fn":"Format"}
+{"args":["./x/**/*.json","a"],"error":"unsupported multibase encoding: ./x/**/*.json","fn":"Format"}
+{"args":["line1\nline2","ünïcödéabc"],"error":"unsupported multibase encoding: line1\nline2","fn":"Format"}
+{"args":["ll","hello"],"error":"unsupported multibase encoding: ll","fn":"Format"}
+{"args":["a.b.c","hello"],"error":"unsupported multibase encoding: a.b.c","fn":"Format"}
+{"args":["hello world","line1\nline2"],"error":"unsupported multibase encoding: hello world","fn":"Format"}
+{"args":["./x/**/*.json","a😀b😀cHELLO"],"error":"unsupported multibase encoding: ./x/**/*.json","fn":"Format"}
+{"args":["{name} has {count} items","日本語のテキスト"],"error":"unsupported multibase encoding: {name} has {count} items","fn":"Format"}
+{"args":["Worl","trailing.Hello World"],"error":"unsupported multibase encoding: Worl","fn":"Format"}
+{"args":["a😀b😀c😀","a:b:c"],"error":"unsupported multibase encoding: a😀b😀c😀","fn":"Format"}
+{"args":["  padded  src/a/b.ts","ns:key.path"],"error":"unsupported multibase encoding:   padded  src/a/b.ts","fn":"Format"}
+{"args":["日本語のテキストstraße","straße"],"error":"unsupported multibase encoding: 日本語のテキストstraße","fn":"Format"}
+{"args":["key_name-1","a😀b😀c"],"error":"unsupported multibase encoding: key_name-1","fn":"Format"}
+{"args":["ünïcödé","trailing."],"error":"unsupported multibase encoding: ünïcödé","fn":"Format"}
+{"args":[":a.b.c","emoji 👍🏽 mix"],"error":"unsupported multibase encoding: :a.b.c","fn":"Format"}
+{"args":["ünïcödé  padded  ","a😀b😀c"],"error":"unsupported multibase encoding: ünïcödé  padded  ","fn":"Format"}
+{"args":["😀","Hello World"],"error":"unsupported multibase encoding: 😀","fn":"Format"}
+{"args":["./x/**/*.json./x/**/*.json","HELLOΣΊΣΥΦΟΣ"],"error":"unsupported multibase encoding: ./x/**/*.json./x/**/*.json","fn":"Format"}
+{"args":["﻿bomns:key.path","é"],"error":"unsupported multibase encoding: ﻿bomns:key.path","fn":"Format"}
+{"args":["{name} has {count} items","İstanbul"],"error":"unsupported multibase encoding: {name} has {count} items","fn":"Format"}
+{"args":["line1\nline2","src/a/b.ts"],"error":"unsupported multibase encoding: line1\nline2","fn":"Format"}
+{"args":[":a:b:c","a"],"error":"unsupported multibase encoding: :a:b:c","fn":"Format"}
+{"args":["line1\nline2",".leadingemoji 👍🏽 mix"],"error":"unsupported multibase encoding: line1\nline2","fn":"Format"}
+{"args":["src/a/b.ts",""],"error":"unsupported multibase encoding: src/a/b.ts","fn":"Format"}
+{"args":["src/a/b.ts","rc/a/b."],"error":"unsupported multibase encoding: src/a/b.ts","fn":"Format"}
+{"args":["src/a/b.tsΣΊΣΥΦΟΣ","a😀b😀c"],"error":"unsupported multibase encoding: src/a/b.tsΣΊΣΥΦΟΣ","fn":"Format"}
+{"args":["a😀b😀chello world","./x/**/*.json"],"error":"unsupported multibase encoding: a😀b😀chello world","fn":"Format"}
+{"args":["é","HELLO"],"error":"unsupported multibase encoding: é","fn":"Format"}
+{"args":["emoji 👍🏽 mix","hello worldhello world"],"error":"unsupported multibase encoding: emoji 👍🏽 mix","fn":"Format"}
+{"args":["emoji 👍🏽 mix","mi"],"error":"unsupported multibase encoding: emoji 👍🏽 mix","fn":"Format"}
+{"args":["helloΣΊΣΥΦΟΣ","﻿bom"],"error":"unsupported multibase encoding: helloΣΊΣΥΦΟΣ","fn":"Format"}
+{"args":["ΣΊΣΥΦΟΣ","hello worlda"],"error":"unsupported multibase encoding: ΣΊΣΥΦΟΣ","fn":"Format"}
+{"args":["a:b:c.leading","hello world"],"error":"unsupported multibase encoding: a:b:c.leading","fn":"Format"}
+{"args":["a.b.c","a"],"error":"unsupported multibase encoding: a.b.c","fn":"Format"}
+{"args":["hello world","{name} has {count} items./x/**/*.json"],"error":"unsupported multibase encoding: hello world","fn":"Format"}
+{"args":["abc","HELLO"],"error":"unsupported multibase encoding: abc","fn":"Format"}
+{"args":[":","hello world"],"error":"unsupported multibase encoding: :","fn":"Format"}
+{"args":["key_name-1","日本語のテキスト"],"error":"unsupported multibase encoding: key_name-1","fn":"Format"}
+{"args":["a﻿bom","ab"],"error":"unsupported multibase encoding: a﻿bom","fn":"Format"}
+{"args":["HELLO","a.b.cHELLO"],"error":"unsupported multibase encoding: HELLO","fn":"Format"}
+{"args":["a.b.c","emoji 👍🏽 mix"],"error":"unsupported multibase encoding: a.b.c","fn":"Format"}
+{"args":["ünïcödé","  padded  "],"error":"unsupported multibase encoding: ünïcödé","fn":"Format"}
+{"args":["hello","ΣΊΣΥΦΟΣ"],"error":"unsupported multibase encoding: hello","fn":"Format"}
+{"args":["./x/**/*.json",":ünïcödé"],"error":"unsupported multibase encoding: ./x/**/*.json","fn":"Format"}
+{"args":["hello","key_name-1"],"error":"unsupported multibase encoding: hello","fn":"Format"}
+{"args":["straße","HELLO"],"error":"unsupported multibase encoding: straße","fn":"Format"}
+{"args":["﻿bom","a😀b😀c"],"error":"unsupported multibase encoding: ﻿bom","fn":"Format"}
+{"args":["hello","a:b:c"],"error":"unsupported multibase encoding: hello","fn":"Format"}
+{"args":["abcab","日本語のテキスト"],"error":"unsupported multibase encoding: abcab","fn":"Format"}
+{"args":["line1\nline2","2"],"error":"unsupported multibase encoding: line1\nline2","fn":"Format"}
+{"args":["key_name-1","ey_n"],"error":"unsupported multibase encoding: key_name-1","fn":"Format"}
+{"args":["İstanbul./x/**/*.json","İstanbul./x/**/*.js"],"error":"unsupported multibase encoding: İstanbul./x/**/*.json","fn":"Format"}
+{"args":["src/a/b.ts","a..b"],"error":"unsupported multibase encoding: src/a/b.ts","fn":"Format"}
+{"args":["straße","İstanbul"],"error":"unsupported multibase encoding: straße","fn":"Format"}
+{"args":["key_name-1HELLO","ns:key.path"],"error":"unsupported multibase encoding: key_name-1HELLO","fn":"Format"}
+{"args":["HELLO","O"],"error":"unsupported multibase encoding: HELLO","fn":"Format"}
+{"args":["tab\tseparatedİstanbul","Hello Worldstraße"],"error":"unsupported multibase encoding: tab\tseparatedİstanbul","fn":"Format"}
+{"args":["src/a/b.ts","ünïcödékey_name-1"],"error":"unsupported multibase encoding: src/a/b.ts","fn":"Format"}
+{"args":["hello world","w"],"error":"unsupported multibase encoding: hello world","fn":"Format"}
+{"args":["abc","trailing.HELLO"],"error":"unsupported multibase encoding: abc","fn":"Format"}
+{"args":["ΣΊΣΥΦΟΣ","line1\nline2abc"],"error":"unsupported multibase encoding: ΣΊΣΥΦΟΣ","fn":"Format"}
+{"args":["Hello Worldhello","a..b"],"error":"unsupported multibase encoding: Hello Worldhello","fn":"Format"}
+{"args":["tab\tseparated","line1\nline2"],"error":"unsupported multibase encoding: tab\tseparated","fn":"Format"}
+{"args":[".leading","a😀b😀c"],"error":"unsupported multibase encoding: .leading","fn":"Format"}
+{"args":["Hello World","src/a/b.ts"],"error":"unsupported multibase encoding: Hello World","fn":"Format"}
+{"args":["hello","key_name-1日本語のテキスト"],"error":"unsupported multibase encoding: hello","fn":"Format"}
+{"args":["tab\tseparatedabc","  padded  "],"error":"unsupported multibase encoding: tab\tseparatedabc","fn":"Format"}
+{"args":["ünïcödé","日本語のテキスト"],"error":"unsupported multibase encoding: ünïcödé","fn":"Format"}
+{"args":["ns:key.path","trailing."],"error":"unsupported multibase encoding: ns:key.path","fn":"Format"}
+{"args":["{name} has {count} items",":"],"error":"unsupported multibase encoding: {name} has {count} items","fn":"Format"}
+{"args":["﻿bom","  padded  "],"error":"unsupported multibase encoding: ﻿bom","fn":"Format"}
+{"args":["x/**/*.js","ab./x/**/*.json"],"error":"unsupported multibase encoding: x/**/*.js","fn":"Format"}
+{"args":[".leading","key_name-1"],"error":"unsupported multibase encoding: .leading","fn":"Format"}
+{"args":["Hello World",""],"error":"unsupported multibase encoding: Hello World","fn":"Format"}
+{"args":["﻿bom","key_name-1"],"error":"unsupported multibase encoding: ﻿bom","fn":"Format"}
+{"args":["hell","hello"],"error":"unsupported multibase encoding: hell","fn":"Format"}
+{"args":[":","src/a/b.ts"],"error":"unsupported multibase encoding: :","fn":"Format"}
+{"args":["a:b:c","  padded  "],"error":"unsupported multibase encoding: a:b:c","fn":"Format"}
+{"args":["m","﻿bom"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"Format"}
+{"args":["key_name-1HELLO","a😀b😀c"],"error":"unsupported multibase encoding: key_name-1HELLO","fn":"Format"}
+{"args":["hello world","emoji 👍🏽 mix"],"error":"unsupported multibase encoding: hello world","fn":"Format"}
+{"args":["HELLO","tab\tseparated"],"error":"unsupported multibase encoding: HELLO","fn":"Format"}
+{"args":["Hello World",":"],"error":"unsupported multibase encoding: Hello World","fn":"Format"}
+{"args":["日本語のテキスト",":"],"error":"unsupported multibase encoding: 日本語のテキスト","fn":"Format"}
+{"args":["😀","日本語のテキスト./x/**/*.json"],"error":"unsupported multibase encoding: 😀","fn":"Format"}
+{"args":["hello world","Hello World"],"error":"unsupported multibase encoding: hello world","fn":"Format"}
+{"args":["./x/**/*.jsona:b:c","日本語のテキスト"],"error":"unsupported multibase encoding: ./x/**/*.jsona:b:c","fn":"Format"}
+{"args":["{name} has {count} items﻿bom",""],"error":"unsupported multibase encoding: {name} has {count} items﻿bom","fn":"Format"}
+{"args":["🏽 ","emoji 👍🏽 mix"],"error":"unsupported multibase encoding: 🏽 ","fn":"Format"}
+{"args":["a:b:c","{name} has {count} items﻿bom"],"error":"unsupported multibase encoding: a:b:c","fn":"Format"}
+{"args":[".leading  padded  ","ns:key.path"],"error":"unsupported multibase encoding: .leading  padded  ","fn":"Format"}
+{"args":["a.b.c","Hello World"],"error":"unsupported multibase encoding: a.b.c","fn":"Format"}
+{"args":["trailing.","日本語のテキスト"],"error":"unsupported multibase encoding: trailing.","fn":"Format"}
+{"args":["ahello world","a:b:c"],"error":"unsupported multibase encoding: ahello world","fn":"Format"}
+{"args":["İstanbul","  padded  "],"error":"unsupported multibase encoding: İstanbul","fn":"Format"}
+{"args":["{name} has {count} items"," {COU"],"error":"unsupported multibase encoding: {name} has {count} items","fn":"Format"}
+{"args":["trailing.","日本語のテキストa"],"error":"unsupported multibase encoding: trailing.","fn":"Format"}
+{"args":["ΣΊΣΥΦΟΣ","ΣΊΣΥΦΟΣ"],"error":"unsupported multibase encoding: ΣΊΣΥΦΟΣ","fn":"Format"}
+{"args":["H","HELLO"],"error":"unsupported multibase encoding: H","fn":"Format"}
+{"args":["é","a:b:c"],"error":"unsupported multibase encoding: é","fn":"Format"}
+{"args":["ab","ab"],"error":"unsupported multibase encoding: ab","fn":"Format"}
+{"args":["straße","éHELLO"],"error":"unsupported multibase encoding: straße","fn":"Format"}
+{"args":["😀","tab\tseparated"],"error":"unsupported multibase encoding: 😀","fn":"Format"}
+{"args":["line1\nline2","a"],"error":"unsupported multibase encoding: line1\nline2","fn":"Format"}
+{"args":["a😀b😀ctrailing.","é"],"error":"unsupported multibase encoding: a😀b😀ctrailing.","fn":"Format"}
+{"args":[":","a😀b😀cHello World"],"error":"unsupported multibase encoding: :","fn":"Format"}
+{"args":["a.b.c","hello world"],"error":"unsupported multibase encoding: a.b.c","fn":"Format"}
+{"args":["src/a/b.ts","key_name-1a"],"error":"unsupported multibase encoding: src/a/b.ts","fn":"Format"}
+{"args":["ns:key.path",":key_name-1"],"error":"unsupported multibase encoding: ns:key.path","fn":"Format"}
+{"args":["{name} has {count} items","NAME} HA"],"error":"unsupported multibase encoding: {name} has {count} items","fn":"Format"}
+{"args":[":","{name} has {count} items"],"error":"unsupported multibase encoding: :","fn":"Format"}
+{"args":["hello","LL"],"error":"unsupported multibase encoding: hello","fn":"Format"}
+{"args":[".","./x/**/*.json"],"error":"unsupported multibase encoding: .","fn":"Format"}
+{"args":["key_name-1","src/a/b.ts"],"error":"unsupported multibase encoding: key_name-1","fn":"Format"}
+{"args":["ünïcödé","./x/**/*.json"],"error":"unsupported multibase encoding: ünïcödé","fn":"Format"}
+{"args":["helloHello World","é"],"error":"unsupported multibase encoding: helloHello World","fn":"Format"}
+{"args":["./x/**/*.json","a😀b😀ca😀b😀c"],"error":"unsupported multibase encoding: ./x/**/*.json","fn":"Format"}
+{"args":["trailing.","  padded  "],"error":"unsupported multibase encoding: trailing.","fn":"Format"}
+{"args":["Hello World","src/a/b.tsa:b:c"],"error":"unsupported multibase encoding: Hello World","fn":"Format"}
+{"args":["a.b.c","İstanbul"],"error":"unsupported multibase encoding: a.b.c","fn":"Format"}
+{"args":["ΣΊΣΥΦΟΣhello","abc"],"error":"unsupported multibase encoding: ΣΊΣΥΦΟΣhello","fn":"Format"}
+{"args":["emoji 👍🏽 mix","abc"],"error":"unsupported multibase encoding: emoji 👍🏽 mix","fn":"Format"}
+{"args":["a:","a:b:c"],"error":"unsupported multibase encoding: a:","fn":"Format"}
+{"args":["abc","c"],"error":"unsupported multibase encoding: abc","fn":"Format"}
+{"args":["ns:key.path","İstanbulline1\nline2"],"error":"unsupported multibase encoding: ns:key.path","fn":"Format"}
+{"args":["İstanbul","L"],"error":"unsupported multibase encoding: İstanbul","fn":"Format"}
+{"args":["a:b:cab","src/a/b.ts{name} has {count} items"],"error":"unsupported multibase encoding: a:b:cab","fn":"Format"}
+{"args":["😀","HELLO"],"error":"unsupported multibase encoding: 😀","fn":"Format"}
+{"args":["{name} has {count} items","a.b.c"],"error":"unsupported multibase encoding: {name} has {count} items","fn":"Format"}
+{"args":["İstanbul","hello"],"error":"unsupported multibase encoding: İstanbul","fn":"Format"}
+{"args":["emoji 👍🏽 mix","a..b  padded  "],"error":"unsupported multibase encoding: emoji 👍🏽 mix","fn":"Format"}
+{"args":["HELLO","straße"],"error":"unsupported multibase encoding: HELLO","fn":"Format"}
+{"args":["B","a..b"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"Format"}
+{"args":["./x/**/*.json","ünïcödé  padded  "],"error":"unsupported multibase encoding: ./x/**/*.json","fn":"Format"}
+{"args":[":straße","Hello World"],"error":"unsupported multibase encoding: :straße","fn":"Format"}
+{"args":["has {co","{name} has {count} itemsa..b"],"error":"unsupported multibase encoding: has {co","fn":"Format"}
+{"args":["😀","日本語のテキストHELLO"],"error":"unsupported multibase encoding: 😀","fn":"Format"}
+{"args":[":.leading","éa"],"error":"unsupported multibase encoding: :.leading","fn":"Format"}
+{"args":["ΣΊΣΥΦΟΣ","Ο"],"error":"unsupported multibase encoding: ΣΊΣΥΦΟΣ","fn":"Format"}
+{"args":["tab\tseparated","par"],"error":"unsupported multibase encoding: tab\tseparated","fn":"Format"}
+{"args":["ns:key.path","a.b.c"],"error":"unsupported multibase encoding: ns:key.path","fn":"Format"}
+{"args":["emoji 👍🏽 mix",":"],"error":"unsupported multibase encoding: emoji 👍🏽 mix","fn":"Format"}
+{"args":["  padded  ","ΣΊΣΥΦΟΣ"],"error":"unsupported multibase encoding:   padded  ","fn":"Format"}
+{"args":["İstanbul","é"],"error":"unsupported multibase encoding: İstanbul","fn":"Format"}
+{"args":["N","ünïcödé"],"error":"unsupported multibase encoding: N","fn":"Format"}
+{"args":["ASSE","straße"],"error":"unsupported multibase encoding: ASSE","fn":"Format"}
+{"args":["﻿bom","straße"],"error":"unsupported multibase encoding: ﻿bom","fn":"Format"}
+{"args":["helloΣΊΣΥΦΟΣ","a.leading"],"error":"unsupported multibase encoding: helloΣΊΣΥΦΟΣ","fn":"Format"}
+{"args":[" ","  padded  "],"error":"unsupported multibase encoding:  ","fn":"Format"}
+{"args":["./x/**/*.json","a:b:c"],"error":"unsupported multibase encoding: ./x/**/*.json","fn":"Format"}
+{"args":["HELLO","emoji 👍🏽 mix﻿bom"],"error":"unsupported multibase encoding: HELLO","fn":"Format"}
+{"args":["line1\nline2","1\n"],"error":"unsupported multibase encoding: line1\nline2","fn":"Format"}
+{"args":["hello worldHello World","ab"],"error":"unsupported multibase encoding: hello worldHello World","fn":"Format"}
+{"args":["キ","日本語のテキスト"],"error":"unsupported multibase encoding: キ","fn":"Format"}
+{"args":["﻿bom","a:b:cΣΊΣΥΦΟΣ"],"error":"unsupported multibase encoding: ﻿bom","fn":"Format"}
+{"args":["trailing.","n"],"error":"unsupported multibase encoding: trailing.","fn":"Format"}
+{"args":["a..ba.b.c","tab\tseparated"],"error":"unsupported multibase encoding: a..ba.b.c","fn":"Format"}
+{"args":["日本語のテキスト","日本語のテキスト.leading"],"error":"unsupported multibase encoding: 日本語のテキスト","fn":"Format"}
+{"args":["aa😀b😀c","a..b"],"error":"unsupported multibase encoding: aa😀b😀c","fn":"Format"}
+{"args":["hello worldab","abc"],"error":"unsupported multibase encoding: hello worldab","fn":"Format"}
+{"args":["日本語のテキストa..b","HELLO"],"error":"unsupported multibase encoding: 日本語のテキストa..b","fn":"Format"}
+{"args":["éa..b","İstanbul"],"error":"unsupported multibase encoding: éa..b","fn":"Format"}
+{"args":["a:b:ca.b.c","a😀b😀cHello World"],"error":"unsupported multibase encoding: a:b:ca.b.c","fn":"Format"}
+{"args":["",":ns:key.path"],"error":"empty multibase encoding","fn":"Format"}
+{"args":["key_name-1","a😀b😀cemoji 👍🏽 mix"],"error":"unsupported multibase encoding: key_name-1","fn":"Format"}
+{"args":["a..b","a.b.ctab\tseparated"],"error":"unsupported multibase encoding: a..b","fn":"Format"}
+{"args":["ïcö","ünïcödé"],"error":"unsupported multibase encoding: ïcö","fn":"Format"}
+{"args":["line1\nline2.leading","😀straße"],"error":"unsupported multibase encoding: line1\nline2.leading","fn":"Format"}
+{"args":["e","HELLOhello"],"error":"unsupported multibase encoding: e","fn":"Format"}
+{"args":["é","straße"],"error":"unsupported multibase encoding: é","fn":"Format"}
+{"args":["ab","a..b"],"error":"unsupported multibase encoding: ab","fn":"Format"}
+{"args":["  padded  HELLO","DDED  HEL"],"error":"unsupported multibase encoding:   padded  HELLO","fn":"Format"}
+{"args":["","﻿boma"],"error":"empty multibase encoding","fn":"Format"}
+{"args":["ΣΊΣΥΦΟΣ","Σ"],"error":"unsupported multibase encoding: ΣΊΣΥΦΟΣ","fn":"Format"}
+{"args":["日本語のテキスト",".leading:"],"error":"unsupported multibase encoding: 日本語のテキスト","fn":"Format"}
+{"args":["line1\nline2","{name} has {count} itemsİstanbul"],"error":"unsupported multibase encoding: line1\nline2","fn":"Format"}
+{"args":["ab","A"],"error":"unsupported multibase encoding: ab","fn":"Format"}
+{"args":["HELLO","emoji 👍🏽 mix"],"error":"unsupported multibase encoding: HELLO","fn":"Format"}
+{"args":["tab\tseparated","aHELLO"],"error":"unsupported multibase encoding: tab\tseparated","fn":"Format"}
+{"args":["  padded  ","ns:key.path"],"error":"unsupported multibase encoding:   padded  ","fn":"Format"}
+{"args":["{name} has {count} items","ünïcödé😀"],"error":"unsupported multibase encoding: {name} has {count} items","fn":"Format"}
+{"args":["éstraße","./x/**/*.jsonHello World"],"error":"unsupported multibase encoding: éstraße","fn":"Format"}
+{"args":["HELLO","key_name-1"],"error":"unsupported multibase encoding: HELLO","fn":"Format"}
+{"args":["emoji 👍🏽 mix","ΣΊΣΥΦΟΣ"],"error":"unsupported multibase encoding: emoji 👍🏽 mix","fn":"Format"}
+{"args":["tab\tseparated","trailing."],"error":"unsupported multibase encoding: tab\tseparated","fn":"Format"}
+{"args":["emoji 👍🏽 mixline1\nline2","日本語のテキスト"],"error":"unsupported multibase encoding: emoji 👍🏽 mixline1\nline2","fn":"Format"}
+{"args":["D","ünïcödé"],"error":"unsupported multibase encoding: D","fn":"Format"}
+{"args":["hello wor","hello world"],"error":"unsupported multibase encoding: hello wor","fn":"Format"}
+{"args":[":ns:key.path","th"],"error":"unsupported multibase encoding: :ns:key.path","fn":"Format"}
+{"args":["a..b","{name} has {count} items"],"error":"unsupported multibase encoding: a..b","fn":"Format"}
+{"args":["a😀b😀c",".leading"],"error":"unsupported multibase encoding: a😀b😀c","fn":"Format"}
+{"args":["hello world","  padded  "],"error":"unsupported multibase encoding: hello world","fn":"Format"}
+{"args":["hello","😀:"],"error":"unsupported multibase encoding: hello","fn":"Format"}
+{"args":["HELLOΣΊΣΥΦΟΣ","ns:key.path:"],"error":"unsupported multibase encoding: HELLOΣΊΣΥΦΟΣ","fn":"Format"}
+{"args":["tab\tseparated","a  padded  "],"error":"unsupported multibase encoding: tab\tseparated","fn":"Format"}
+{"args":["😀","ab"],"error":"unsupported multibase encoding: 😀","fn":"Format"}
+{"args":["ca","a😀b😀cab"],"error":"unsupported multibase encoding: ca","fn":"Format"}
+{"args":["😀","a.b.c"],"error":"unsupported multibase encoding: 😀","fn":"Format"}
+{"args":["﻿bom","hello"],"error":"unsupported multibase encoding: ﻿bom","fn":"Format"}
+{"args":["src/a/b.ts","{name} has {count} items"],"error":"unsupported multibase encoding: src/a/b.ts","fn":"Format"}
+{"args":["{name} has {count} items","ΣΊΣΥΦΟΣé"],"error":"unsupported multibase encoding: {name} has {count} items","fn":"Format"}
+{"args":["ünïcödé","nïc"],"error":"unsupported multibase encoding: ünïcödé","fn":"Format"}
+{"args":["a😀b😀c","C"],"error":"unsupported multibase encoding: a😀b😀c","fn":"Format"}
+{"args":["  padded  ","é"],"error":"unsupported multibase encoding:   padded  ","fn":"Format"}
+{"args":["日本語のテキスト","key_name-1Hello World"],"error":"unsupported multibase encoding: 日本語のテキスト","fn":"Format"}
+{"args":["line1\nline2","a..bİstanbul"],"error":"unsupported multibase encoding: line1\nline2","fn":"Format"}
+{"args":["emoji 👍🏽 mix","src/a/b.ts"],"error":"unsupported multibase encoding: emoji 👍🏽 mix","fn":"Format"}
+{"args":["a😀b😀c{name} has {count} items","﻿bom"],"error":"unsupported multibase encoding: a😀b😀c{name} has {count} items","fn":"Format"}
+{"args":["abc","emoji 👍🏽 mix"],"error":"unsupported multibase encoding: abc","fn":"Format"}
+{"args":["","a..b😀"],"error":"empty multibase encoding","fn":"Format"}
+{"args":[":","﻿bom"],"error":"unsupported multibase encoding: :","fn":"Format"}
+{"args":["  padded  ","hello world"],"error":"unsupported multibase encoding:   padded  ","fn":"Format"}
+{"args":["a..ba:b:c","./x/**/*.json"],"error":"unsupported multibase encoding: a..ba:b:c","fn":"Format"}
+{"args":["日本語のテキスト","straße"],"error":"unsupported multibase encoding: 日本語のテキスト","fn":"Format"}
+{"args":["tab\tseparated","\tsepar"],"error":"unsupported multibase encoding: tab\tseparated","fn":"Format"}
+{"args":["trailing.",":"],"error":"unsupported multibase encoding: trailing.","fn":"Format"}
+{"args":["hello","tab\tseparatedkey_name-1"],"error":"unsupported multibase encoding: hello","fn":"Format"}
+{"args":["key_name-1","ab"],"error":"unsupported multibase encoding: key_name-1","fn":"Format"}
+{"args":["日本語のテキスト","hello world"],"error":"unsupported multibase encoding: 日本語のテキスト","fn":"Format"}
+{"args":["Hello World","{name} has {count} items"],"error":"unsupported multibase encoding: Hello World","fn":"Format"}
+{"args":["a😀b😀c","tab\tseparated"],"error":"unsupported multibase encoding: a😀b😀c","fn":"Format"}
+{"args":["ab","HELLOhello world"],"error":"unsupported multibase encoding: ab","fn":"Format"}
+{"args":["ünïcödéabc","ΣΊΣΥΦΟΣ"],"error":"unsupported multibase encoding: ünïcödéabc","fn":"Format"}
+{"args":["ΣΊΣΥΦΟΣ","ünïcödé"],"error":"unsupported multibase encoding: ΣΊΣΥΦΟΣ","fn":"Format"}
+{"args":["TA","İstanbul"],"error":"unsupported multibase encoding: TA","fn":"Format"}
+{"args":["line1\nline2hello",".leading"],"error":"unsupported multibase encoding: line1\nline2hello","fn":"Format"}
+{"args":["ünïcödé","İstanbul"],"error":"unsupported multibase encoding: ünïcödé","fn":"Format"}
+{"args":["hello world./x/**/*.json","a😀b😀c"],"error":"unsupported multibase encoding: hello world./x/**/*.json","fn":"Format"}
+{"args":["a.b.c",".C"],"error":"unsupported multibase encoding: a.b.c","fn":"Format"}
+{"args":["  padded  ","😀"],"error":"unsupported multibase encoding:   padded  ","fn":"Format"}
+{"args":["cöd","ünïcödé"],"error":"unsupported multibase encoding: cöd","fn":"Format"}
+{"args":["  padded  ","a"],"error":"unsupported multibase encoding:   padded  ","fn":"Format"}
+{"args":["","abc"],"error":"empty multibase encoding","fn":"Format"}
+{"args":["ünïcödéHELLO","HELLO😀"],"error":"unsupported multibase encoding: ünïcödéHELLO","fn":"Format"}
+{"args":["ns:key.path","aba.b.c"],"error":"unsupported multibase encoding: ns:key.path","fn":"Format"}
+{"args":["",":"],"error":"empty multibase encoding","fn":"Format"}
+{"args":["TRA","trailing."],"error":"unsupported multibase encoding: TRA","fn":"Format"}
+{"args":["a..b","a😀b😀c"],"error":"unsupported multibase encoding: a..b","fn":"Format"}
+{"args":["é","trailing."],"error":"unsupported multibase encoding: é","fn":"Format"}
+{"args":["aHELLO","😀"],"error":"unsupported multibase encoding: aHELLO","fn":"Format"}
+{"args":["a..bİstanbul","emoji 👍🏽 mix"],"error":"unsupported multibase encoding: a..bİstanbul","fn":"Format"}
+{"args":["E","hello"],"error":"unsupported multibase encoding: E","fn":"Format"}
+{"args":["Hello World","ns:key.patha"],"error":"unsupported multibase encoding: Hello World","fn":"Format"}
+{"args":["abc","a"],"error":"unsupported multibase encoding: abc","fn":"Format"}
+{"args":["A","a"],"error":"unsupported multibase encoding: A","fn":"Format"}
+{"args":["trailing.","HELLO"],"error":"unsupported multibase encoding: trailing.","fn":"Format"}
+{"args":["a.b.c","a.b.cemoji 👍🏽 mix"],"error":"unsupported multibase encoding: a.b.c","fn":"Format"}
+{"args":["1","ünïcödékey_name-1"],"error":"unsupported multibase encoding: 1","fn":"Format"}
+{"args":["a","😀ns:key.path"],"error":"unsupported multibase encoding: a","fn":"Format"}
+{"args":["y.pat","ns:key.path"],"error":"unsupported multibase encoding: y.pat","fn":"Format"}
+{"args":["aİstanbul","a:b:c"],"error":"unsupported multibase encoding: aİstanbul","fn":"Format"}
+{"args":["a😀b😀c","HELLOa:b:c"],"error":"unsupported multibase encoding: a😀b😀c","fn":"Format"}
+{"args":["a","  padded  "],"error":"unsupported multibase encoding: a","fn":"Format"}
+{"args":["a:b:c","a:"],"error":"unsupported multibase encoding: a:b:c","fn":"Format"}
+{"args":["ra","straße"],"error":"unsupported multibase encoding: ra","fn":"Format"}
+{"args":["Hello World","emoji 👍🏽 mixünïcödé"],"error":"unsupported multibase encoding: Hello World","fn":"Format"}
+{"args":["straße","a:b:c"],"error":"unsupported multibase encoding: straße","fn":"Format"}
+{"args":[":😀","{name} has {count} items"],"error":"unsupported multibase encoding: :😀","fn":"Format"}
+{"args":["a","a:b:c"],"error":"unsupported multibase encoding: a","fn":"Format"}
+{"args":["straße","straße"],"error":"unsupported multibase encoding: straße","fn":"Format"}
+{"args":["  padded  ","{name} has {count} itemsa😀b😀c"],"error":"unsupported multibase encoding:   padded  ","fn":"Format"}
+{"args":["","a"],"error":"empty multibase encoding","fn":"Format"}
+{"args":["a","emoji 👍🏽 mix"],"error":"unsupported multibase encoding: a","fn":"Format"}
+{"args":["straße","st"],"error":"unsupported multibase encoding: straße","fn":"Format"}
+{"args":["trailing.","  padded  日本語のテキスト"],"error":"unsupported multibase encoding: trailing.","fn":"Format"}
+{"args":["a😀b😀c","./x/**/*.json"],"error":"unsupported multibase encoding: a😀b😀c","fn":"Format"}
+{"args":["PAR","tab\tseparated"],"error":"unsupported multibase encoding: PAR","fn":"Format"}
+{"args":[" ",":  padded  "],"error":"unsupported multibase encoding:  ","fn":"Format"}
+{"args":["İstanbul","anbu"],"error":"unsupported multibase encoding: İstanbul","fn":"Format"}
+{"args":["é","tab\tseparated"],"error":"unsupported multibase encoding: é","fn":"Format"}
+{"args":["a","src/a/b.ts﻿bom"],"error":"unsupported multibase encoding: a","fn":"Format"}
+{"args":["key_name-1","﻿bom"],"error":"unsupported multibase encoding: key_name-1","fn":"Format"}
+{"args":["hello./x/**/*.json","key_name-1"],"error":"unsupported multibase encoding: hello./x/**/*.json","fn":"Format"}
+{"args":["b:c","a:b:c"],"error":"unsupported multibase encoding: b:c","fn":"Format"}
+{"args":["key_name-1","ünïcödéa..b"],"error":"unsupported multibase encoding: key_name-1","fn":"Format"}
+{"args":["src/a/b.ts","/a/b"],"error":"unsupported multibase encoding: src/a/b.ts","fn":"Format"}
+{"args":["tab\tseparatedünïcödé","hello"],"error":"unsupported multibase encoding: tab\tseparatedünïcödé","fn":"Format"}
+{"args":["  padded  ","emoji 👍🏽 mix😀"],"error":"unsupported multibase encoding:   padded  ","fn":"Format"}
+{"args":["trailing.","ünïcödé"],"error":"unsupported multibase encoding: trailing.","fn":"Format"}
+{"args":["日本語のテキスト","hello"],"error":"unsupported multibase encoding: 日本語のテキスト","fn":"Format"}
+{"args":["é","aba..b"],"error":"unsupported multibase encoding: é","fn":"Format"}
+{"args":["İstanbul","tab\tseparated"],"error":"unsupported multibase encoding: İstanbul","fn":"Format"}
+{"args":["  padded  ","hello"],"error":"unsupported multibase encoding:   padded  ","fn":"Format"}
+{"args":["./x/**/*.json","straße"],"error":"unsupported multibase encoding: ./x/**/*.json","fn":"Format"}
+{"args":["a","😀"],"error":"unsupported multibase encoding: a","fn":"Format"}
+{"args":["  padded  a.b.c","﻿bom"],"error":"unsupported multibase encoding:   padded  a.b.c","fn":"Format"}
+{"args":["c","ünïcödé"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"Format"}
+{"args":["Hello World",":日本語のテキスト"],"error":"unsupported multibase encoding: Hello World","fn":"Format"}
+{"args":["L","hello"],"error":"unsupported multibase encoding: L","fn":"Format"}
+{"args":["{name} has {count} items","./x/**/*.json"],"error":"unsupported multibase encoding: {name} has {count} items","fn":"Format"}
+{"args":["HELL","HELLO"],"error":"unsupported multibase encoding: HELL","fn":"Format"}
+{"args":["a","line1\nline2"],"error":"unsupported multibase encoding: a","fn":"Format"}
+{"args":["😀","ΣΊΣΥΦΟΣHELLO"],"error":"unsupported multibase encoding: 😀","fn":"Format"}
+{"args":["  padded  ","  padded  "],"error":"unsupported multibase encoding:   padded  ","fn":"Format"}
+{"args":["tab\tseparated","ΣΊΣΥΦΟΣ"],"error":"unsupported multibase encoding: tab\tseparated","fn":"Format"}
+{"args":["trailing.","﻿bomtab\tseparated"],"error":"unsupported multibase encoding: trailing.","fn":"Format"}
+{"args":["éns:key.path","ünïcödé"],"error":"unsupported multibase encoding: éns:key.path","fn":"Format"}
+{"args":["﻿bom","abc"],"error":"unsupported multibase encoding: ﻿bom","fn":"Format"}
+{"args":["  padded  ","ed"],"error":"unsupported multibase encoding:   padded  ","fn":"Format"}
+{"args":["./x/**/*.json","é"],"error":"unsupported multibase encoding: ./x/**/*.json","fn":"Format"}
+{"args":["src/a/b.ts",".ts"],"error":"unsupported multibase encoding: src/a/b.ts","fn":"Format"}
+{"args":["日本語のテキスト","a"],"error":"unsupported multibase encoding: 日本語のテキスト","fn":"Format"}
+{"args":["abc",".leadingİstanbul"],"error":"unsupported multibase encoding: abc","fn":"Format"}
+{"args":["src/a/b.ts","key_name-1a:b:c"],"error":"unsupported multibase encoding: src/a/b.ts","fn":"Format"}
+{"args":["key_name-1","tab\tseparated"],"error":"unsupported multibase encoding: key_name-1","fn":"Format"}
+{"args":["﻿bom","trailing.a"],"error":"unsupported multibase encoding: ﻿bom","fn":"Format"}
+{"args":["key_name-1ns:key.path","tab\tseparated"],"error":"unsupported multibase encoding: key_name-1ns:key.path","fn":"Format"}
+{"args":["straße","line1\nline2"],"error":"unsupported multibase encoding: straße","fn":"Format"}
+{"args":["./x/**/*.json","abc"],"error":"unsupported multibase encoding: ./x/**/*.json","fn":"Format"}
+{"args":["ns:key.path","😀"],"error":"unsupported multibase encoding: ns:key.path","fn":"Format"}
+{"args":["hello","ELL"],"error":"unsupported multibase encoding: hello","fn":"Format"}
+{"args":["hello world","a..b"],"error":"unsupported multibase encoding: hello world","fn":"Format"}
+{"args":["😀","  padded  "],"error":"unsupported multibase encoding: 😀","fn":"Format"}
+{"args":["é","{name} has {count} items"],"error":"unsupported multibase encoding: é","fn":"Format"}
+{"args":[" mi","emoji 👍🏽 mix"],"error":"unsupported multibase encoding:  mi","fn":"Format"}
+{"args":["ame} has {","{name} has {count} items"],"error":"unsupported multibase encoding: ame} has {","fn":"Format"}
+{"args":["emoji 👍🏽 mix","  padded  "],"error":"unsupported multibase encoding: emoji 👍🏽 mix","fn":"Format"}
+{"args":["İstanbul","ANBUL"],"error":"unsupported multibase encoding: İstanbul","fn":"Format"}
+{"args":["trailing.","src/a/b.ts"],"error":"unsupported multibase encoding: trailing.","fn":"Format"}
+{"args":["a","key_name-1ΣΊΣΥΦΟΣ"],"error":"unsupported multibase encoding: a","fn":"Format"}
+{"args":["Hello World","a😀b😀cé"],"error":"unsupported multibase encoding: Hello World","fn":"Format"}
+{"args":["src/a/b.ts","a/b.t"],"error":"unsupported multibase encoding: src/a/b.ts","fn":"Format"}
+{"args":["日本語のテキストstraße","{name} has {count} items"],"error":"unsupported multibase encoding: 日本語のテキストstraße","fn":"Format"}
+{"args":["a😀b😀c","﻿bom"],"error":"unsupported multibase encoding: a😀b😀c","fn":"Format"}
+{"args":["ME-","key_name-1"],"error":"unsupported multibase encoding: ME-","fn":"Format"}
+{"args":["ünïcödé","a..b"],"error":"unsupported multibase encoding: ünïcödé","fn":"Format"}
+{"args":["a","A"],"error":"unsupported multibase encoding: a","fn":"Format"}
+{"args":["./x/**/*.json","😀"],"error":"unsupported multibase encoding: ./x/**/*.json","fn":"Format"}
+{"args":["trailing.","trailing."],"error":"unsupported multibase encoding: trailing.","fn":"Format"}
+{"args":["{name} has {count} items"," has {count}"],"error":"unsupported multibase encoding: {name} has {count} items","fn":"Format"}
+{"args":["a..bemoji 👍🏽 mix",".bemoji "],"error":"unsupported multibase encoding: a..bemoji 👍🏽 mix","fn":"Format"}
+{"args":["hello worldstraße","ΣΊΣΥΦΟΣ"],"error":"unsupported multibase encoding: hello worldstraße","fn":"Format"}
+{"args":["th","ns:key.path"],"error":"unsupported multibase encoding: th","fn":"Format"}
+{"args":["hello","o"],"error":"unsupported multibase encoding: hello","fn":"Format"}
+{"args":["ünïcödé",""],"error":"unsupported multibase encoding: ünïcödé","fn":"Format"}
+{"args":["😀","﻿bomé"],"error":"unsupported multibase encoding: 😀","fn":"Format"}
+{"args":["ns:key.path","日本語のテキストns:key.path"],"error":"unsupported multibase encoding: ns:key.path","fn":"Format"}
+{"args":["{name} has {count} itemsünïcödé","unt} items"],"error":"unsupported multibase encoding: {name} has {count} itemsünïcödé","fn":"Format"}
+{"args":["a.b.c","tab\tseparatedünïcödé"],"error":"unsupported multibase encoding: a.b.c","fn":"Format"}
+{"args":["İstanbul","l"],"error":"unsupported multibase encoding: İstanbul","fn":"Format"}
+{"args":["hello world","HELLOé"],"error":"unsupported multibase encoding: hello world","fn":"Format"}
+{"args":["h","a.b.cns:key.path"],"error":"unsupported multibase encoding: h","fn":"Format"}
+{"args":["a:b:c","hello world"],"error":"unsupported multibase encoding: a:b:c","fn":"Format"}
+{"args":[".pat","ns:key.path"],"error":"unsupported multibase encoding: .pat","fn":"Format"}
+{"args":["./x/**/*.jsonkey_name-1","hello world"],"error":"unsupported multibase encoding: ./x/**/*.jsonkey_name-1","fn":"Format"}
+{"args":["HELLO","😀ns:key.path"],"error":"unsupported multibase encoding: HELLO","fn":"Format"}
+{"args":["key_name-1","m"],"error":"unsupported multibase encoding: key_name-1","fn":"Format"}
+{"args":["a:b:c","ΣΊΣΥΦΟΣemoji 👍🏽 mix"],"error":"unsupported multibase encoding: a:b:c","fn":"Format"}
+{"args":["./x/**/*.json","hello world"],"error":"unsupported multibase encoding: ./x/**/*.json","fn":"Format"}
+{"args":["a..b","."],"error":"unsupported multibase encoding: a..b","fn":"Format"}
+{"args":["HELLO","ünïcödé"],"error":"unsupported multibase encoding: HELLO","fn":"Format"}
+{"args":["src/a/b.ts","ΣΊΣΥΦΟΣ"],"error":"unsupported multibase encoding: src/a/b.ts","fn":"Format"}
+{"args":["straße","key_name-1"],"error":"unsupported multibase encoding: straße","fn":"Format"}
+{"args":["﻿bom","ns:key.path"],"error":"unsupported multibase encoding: ﻿bom","fn":"Format"}
+{"args":[":","a:b:c"],"error":"unsupported multibase encoding: :","fn":"Format"}
+{"args":["tab\tseparated","ated"],"error":"unsupported multibase encoding: tab\tseparated","fn":"Format"}
+{"args":["tab\tseparated","key_name-1"],"error":"unsupported multibase encoding: tab\tseparated","fn":"Format"}
+{"args":["İstanbulline1\nline2","./x/**/*.json"],"error":"unsupported multibase encoding: İstanbulline1\nline2","fn":"Format"}
+{"args":["a:b:c","日本語のテキスト"],"error":"unsupported multibase encoding: a:b:c","fn":"Format"}
+{"args":["ünïcödé./x/**/*.json","./x/**/*.jso"],"error":"unsupported multibase encoding: ünïcödé./x/**/*.json","fn":"Format"}
+{"args":["helloline1\nline2","line1\nli"],"error":"unsupported multibase encoding: helloline1\nline2","fn":"Format"}
+{"args":["tab\tseparated",":"],"error":"unsupported multibase encoding: tab\tseparated","fn":"Format"}
+{"args":[".leading","hello world"],"error":"unsupported multibase encoding: .leading","fn":"Format"}
+{"args":["straßea:b:c","İstanbula..b"],"error":"unsupported multibase encoding: straßea:b:c","fn":"Format"}
+{"args":["src/a/b.ts","abcΣΊΣΥΦΟΣ"],"error":"unsupported multibase encoding: src/a/b.ts","fn":"Format"}
+{"args":["a..b","B"],"error":"unsupported multibase encoding: a..b","fn":"Format"}
+{"args":["Hello World","src/a/b.tsünïcödé"],"error":"unsupported multibase encoding: Hello World","fn":"Format"}
+{"args":["tab\tseparated","😀"],"error":"unsupported multibase encoding: tab\tseparated","fn":"Format"}
+{"args":[".leading","İstanbul{name} has {count} items"],"error":"unsupported multibase encoding: .leading","fn":"Format"}
+{"args":["emoji 👍🏽 mix",""],"error":"unsupported multibase encoding: emoji 👍🏽 mix","fn":"Format"}
+{"args":["İstanbul","nbu"],"error":"unsupported multibase encoding: İstanbul","fn":"Format"}

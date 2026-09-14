@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "--json", "Import.HashFunction", "null"]
+status.code = 0
+fs.sandbox = true

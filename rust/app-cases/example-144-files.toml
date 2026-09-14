@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["files", "rm", "-r", "--force", "/mfsfile2"]
+status.code = 0
+fs.sandbox = true

@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "Routing.DelegatedRouters", "--expand-auto"]
+status.code = 1
+fs.sandbox = true

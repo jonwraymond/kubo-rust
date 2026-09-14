@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["diag", "profile", "--profile-time=1s", "-o", "test-profile.zip"]
+status.code = 0
+fs.sandbox = true

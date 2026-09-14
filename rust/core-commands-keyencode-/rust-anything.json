@@ -1,0 +1,33 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/work/kubo-upstream",
+  "unit": "core/commands/keyencode/",
+  "language": "go",
+  "kind": "napi",
+  "crate_name": "core-commands-keyencode-",
+  "exports": [
+    {
+      "name": "KeyEncoderFromString",
+      "file": "core/commands/keyencode/keyencode.go",
+      "line": 17,
+      "params": [
+        {
+          "name": "formatLabel",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "{  }",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(KeyEncoder, error)",
+      "prototype": "func KeyEncoderFromString(formatLabel string) (KeyEncoder, error)"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

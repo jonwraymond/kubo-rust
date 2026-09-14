@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "--json", "Addresses.NoAnnounce", '["/ip4/172.17.0.0/ipcidr/16"]']
+status.code = 1
+fs.sandbox = true

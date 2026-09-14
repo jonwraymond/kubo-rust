@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["dag", "import", "--pin-roots", "../t0116-gateway-cache/fixtures.car"]
+status.code = 1
+fs.sandbox = true

@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["routing", "put", "--allow-offline", "/ipns/${TEST_IPNS_ID}", "../t0116-gateway-cache/${TEST_IPNS_ID}.ipns-record"]
+status.code = 1
+fs.sandbox = true

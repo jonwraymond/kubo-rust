@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["name", "publish", "--key", "cache_test_key", "--allow-offline", "-Q", "--ttl=876600h", "--lifetime=876600h", "/ipfs/$ROOT1_CID"]
+status.code = 1
+fs.sandbox = true

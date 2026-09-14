@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["cid", "inspect", "bafybeigdyrzt5sfp7udm7hu76uh7y26nf3efuylqabf3oclgtqy55fbzdi"]
+status.code = 0
+fs.sandbox = true

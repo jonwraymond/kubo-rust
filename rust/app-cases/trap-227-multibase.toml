@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["multibase", "transcode", "-b", "é", "file-mbase16"]
+status.code = 1
+fs.sandbox = true

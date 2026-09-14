@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "profile", "apply", "test"]
+status.code = 0
+fs.sandbox = true

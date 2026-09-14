@@ -1,0 +1,45 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/work/kubo-upstream",
+  "unit": "core/shutdown/state.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "state-rs",
+  "exports": [
+    {
+      "name": "MarkStarted",
+      "file": "core/shutdown/state.go",
+      "line": 19,
+      "params": [],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func MarkStarted() bool"
+    },
+    {
+      "name": "InProgress",
+      "file": "core/shutdown/state.go",
+      "line": 33,
+      "params": [],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func InProgress() bool"
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "StartedAt",
+      "file": "core/shutdown/state.go",
+      "line": 24,
+      "reason": "uses `time.Time` from another package"
+    }
+  ]
+}

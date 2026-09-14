@@ -1,0 +1,23 @@
+Error: lstat record.bin: no such file or directory
+
+WARNING:   EXPERIMENTAL, command may change in future releases
+
+USAGE
+  ipfs name put <name> <record> - Store a pre-signed IPNS record in the routing
+                                  system.
+
+  ipfs name put [--force | -f] [--allow-offline] [--allow-delegated]
+                [--quiet | -q] [--] <name> <record>
+
+  Stores a pre-signed IPNS record in the routing system.
+  
+  This command accepts a raw IPNS record (protobuf) as defined in the IPNS spec:
+  https://specs.ipfs.tech/ipns/ipns-record/
+  
+  The record must be signed by the private key corresponding to the IPNS name.
+  Use 'ipfs name get' to retrieve records and 'ipfs name inspect' to examine.
+
+  For more information about each command, use:
+  'ipfs name put <subcmd> --help'
+
+

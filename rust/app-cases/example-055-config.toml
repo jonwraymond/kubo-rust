@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "show", "--expand-auto"]
+status.code = 0
+fs.sandbox = true

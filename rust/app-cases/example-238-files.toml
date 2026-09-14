@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["files", "cp", "-p", "/ipfs/$FILE3", "/cats/some/other/dir/file3"]
+status.code = 1
+fs.sandbox = true

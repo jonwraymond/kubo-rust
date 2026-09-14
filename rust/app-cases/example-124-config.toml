@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "$test_cfg_flags", "$test_cfg_key", "$test_cfg_val"]
+status.code = 1
+fs.sandbox = true

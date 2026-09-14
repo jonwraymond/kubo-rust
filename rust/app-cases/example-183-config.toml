@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "--bool", "Datastore.HashOnRead", "true"]
+status.code = 0
+fs.sandbox = true

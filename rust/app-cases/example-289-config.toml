@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "--json", "Plugins.Plugins.test-plugin.Disabled", "false"]
+status.code = 0
+fs.sandbox = true

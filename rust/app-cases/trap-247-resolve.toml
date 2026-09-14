@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["resolve", "-r", "é"]
+status.code = 1
+fs.sandbox = true

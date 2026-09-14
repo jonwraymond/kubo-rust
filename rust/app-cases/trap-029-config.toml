@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "👨‍👩‍👧 family", "/ip4/127.0.0.1/tcp/5101"]
+status.code = 1
+fs.sandbox = true

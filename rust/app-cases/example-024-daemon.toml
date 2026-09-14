@@ -1,0 +1,5 @@
+bin.name = "kubo"
+args = ["daemon"]
+env.add.OTEL_TRACES_EXPORTER = "jaeger"
+status.code = 1
+fs.sandbox = true

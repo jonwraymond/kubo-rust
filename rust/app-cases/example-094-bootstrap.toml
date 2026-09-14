@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["bootstrap", "rm", "--all"]
+status.code = 1
+fs.sandbox = true

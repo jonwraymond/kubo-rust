@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "Datastore.StorageMax"]
+status.code = 0
+fs.sandbox = true

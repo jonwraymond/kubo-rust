@@ -1,0 +1,49 @@
+Error: lstat 日本語: no such file or directory
+
+USAGE
+  ipfs dag import <path>... - Import the contents of .car files
+
+  ipfs dag import [--pin-roots] [--local-only] [--silent] [--stats]
+                  [--fast-provide-root] [--fast-provide-dag]
+                  [--fast-provide-wait] [--allow-big-block] [--] <path>...
+
+  'ipfs dag import' imports all blocks present in supplied .car
+  ( Content Address aRchive ) files, recursively pinning any roots
+  specified in the CAR file headers, unless --pin-roots is set to false.
+  
+  Note:
+    This command will import all blocks in the CAR file, not just those
+    reachable from the specified roots. However, these other blocks will
+    not be pinned and may be garbage collected later.
+  
+    The pinning of the roots happens after all car files are processed,
+    permitting import of DAGs spanning multiple files.
+  
+    Pinning takes place in offline-mode exclusively, one root at a time.
+    If the combination of blocks from the imported CAR files and what is
+    currently present in the blockstore does not represent a complete DAG,
+    pinning of that individual root will fail.
+  
+    Use --local-only to import a partial CAR (e.g. from 'dag export
+    --local-only'). --local-only implies --pin-roots=false because a partial
+    CAR has no full DAG to pin.
+  
+  FAST PROVIDE OPTIMIZATION:
+  
+  Root CIDs from CAR headers are immediately provided to the DHT in addition
+  to the regular provide queue, allowing other peers to discover your content
+  right away. This complements the sweep provider, which efficiently provides
+  all blocks according to Provide.Strategy over time.
+  
+  By default, the provide happens in the background without blocking the
+  command. Use --fast-provide-wait to wait for the provide to complete, or
+  --fast-provide-root=false to skip it. Works even with --pin-roots=false.
+  Automatically skipped when DHT is not available.
+  
+  Maximum supported CAR version: 2
+  Specification of CAR formats: https://ipld.io/specs/transport/car/
+
+  For more information about each command, use:
+  'ipfs dag import <subcmd> --help'
+
+

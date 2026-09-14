@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "Routing.Type", "autoclient"]
+status.code = 1
+fs.sandbox = true

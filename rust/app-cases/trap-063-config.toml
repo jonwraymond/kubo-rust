@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "--json", "日本語", "false"]
+status.code = 1
+fs.sandbox = true

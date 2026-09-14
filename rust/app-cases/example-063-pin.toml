@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["pin", "ls", "--names"]
+status.code = 1
+fs.sandbox = true

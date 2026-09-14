@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "--json", "Addresses.NoAnnounce", "$noAnnounceCfg"]
+status.code = 1
+fs.sandbox = true

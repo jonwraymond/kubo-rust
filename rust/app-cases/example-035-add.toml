@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["add", "--pin=false", "cat.jpg", "--to-files", "/mfs-cats/"]
+status.code = 1
+fs.sandbox = true

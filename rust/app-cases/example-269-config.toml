@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "--json", "Import.CidVersion", "1"]
+status.code = 0
+fs.sandbox = true

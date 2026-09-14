@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "Version.AgentSuffix", "json-config-suffix"]
+status.code = 0
+fs.sandbox = true

@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["name", "publish", "--key=$key", "--ttl=0s", "--allow-offline", "$ref"]
+status.code = 1
+fs.sandbox = true

@@ -1,0 +1,43 @@
+{
+  "schema": "rust-anything/front-door@1",
+  "name": "kubo",
+  "commands": [
+    "add",
+    "block",
+    "bootstrap",
+    "cat",
+    "cid",
+    "config",
+    "diag",
+    "files",
+    "id",
+    "init",
+    "key",
+    "multibase",
+    "name",
+    "repo",
+    "swarm",
+    "update",
+    "version"
+  ],
+  "units": [
+    {
+      "name": "version",
+      "crate": "version-rs",
+      "path": "../version-rs",
+      "commands": [
+        "version"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_VERSION"
+    },
+    {
+      "name": "mbase",
+      "crate": "mbase-rs",
+      "path": "../mbase-rs",
+      "commands": [
+        "multibase"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_MBASE"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "Plugins.Plugins.test-plugin.Config", "foobar"]
+status.code = 0
+fs.sandbox = true

@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["id", "--api", "/dns/kubo-rpc.example.net/tcp/5001/tls/http"]
+status.code = 1
+fs.sandbox = true

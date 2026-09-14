@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["block", "stat", "$AHASHv1"]
+status.code = 1
+fs.sandbox = true

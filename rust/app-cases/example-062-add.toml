@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["add", "--pin-name=testname", "cat.jpg"]
+status.code = 1
+fs.sandbox = true

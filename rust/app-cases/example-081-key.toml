@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["key", "export", "-o", "mykey.key", "mykey"]
+status.code = 1
+fs.sandbox = true

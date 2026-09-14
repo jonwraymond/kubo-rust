@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["files", "mkdir", "$ARGS", "/cats"]
+status.code = 1
+fs.sandbox = true

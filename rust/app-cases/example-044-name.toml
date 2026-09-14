@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["name", "publish", "/ipfs/$FILE_CID", "--key=test", "--ttl=30m"]
+status.code = 1
+fs.sandbox = true

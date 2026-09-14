@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "Addresses.Gateway", "/ip4/127.0.0.1/tcp/8181"]
+status.code = 1
+fs.sandbox = true

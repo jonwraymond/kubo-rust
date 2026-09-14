@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "Discovery.MDNS.Enabled", "false", "--json"]
+status.code = 0
+fs.sandbox = true

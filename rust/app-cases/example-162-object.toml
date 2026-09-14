@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["object", "patch", "$EMPTY_HAMT", "add-link", "--allow-non-unixfs", "foo", "$EMPTY_UNIXFS_DIR"]
+status.code = 1
+fs.sandbox = true

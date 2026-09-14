@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["cat", "bafkreicouv3sksjuzxb3rbb6rziy6duakk2aikegsmtqtz5rsuppjorxsa"]
+status.code = 1
+fs.sandbox = true

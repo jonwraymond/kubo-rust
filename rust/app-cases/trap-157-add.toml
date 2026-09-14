@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["add", "--to-files=/backups/", "é"]
+status.code = 1
+fs.sandbox = true

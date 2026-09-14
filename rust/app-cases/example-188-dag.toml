@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["dag", "import", "--pin-roots", "../t0109-gateway-web-_redirects-data/redirects.car"]
+status.code = 1
+fs.sandbox = true

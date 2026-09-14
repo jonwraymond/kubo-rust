@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "Swarm.ResourceMgr.MaxMemory", "4GB"]
+status.code = 0
+fs.sandbox = true

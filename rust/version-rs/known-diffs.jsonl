@@ -1,0 +1,1 @@
+{"fn":"ImplicitAgentSuffix","args":[],"expected":{"ok":"ipfs/kubo/rust-anything-driver"},"actual":{"ok":""},"reason":"Go driver build info leaks module path; real kubo binary Main.Path=github.com/ipfs/kubo returns empty suffix"}

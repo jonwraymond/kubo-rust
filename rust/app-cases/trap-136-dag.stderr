@@ -1,0 +1,25 @@
+Error: expected 0 argument(s), got 2
+
+USAGE
+  ipfs dag - Interact with IPLD DAG objects.
+
+  ipfs dag
+
+  'ipfs dag' is used for creating and manipulating DAG objects/hierarchies.
+  
+  This subcommand is intended to deprecate and replace
+  the existing 'ipfs object' command moving forward.
+
+SUBCOMMANDS
+  ipfs dag export <root>        - Streams the selected DAG as a .car stream on
+                                  stdout.
+  ipfs dag get <ref>            - Get a DAG node from IPFS.
+  ipfs dag import <path>...     - Import the contents of .car files
+  ipfs dag put <object data>... - Add a DAG node to IPFS.
+  ipfs dag resolve <ref>        - Resolve IPLD block.
+  ipfs dag stat <root>...       - Gets stats for a DAG.
+
+  For more information about each command, use:
+  'ipfs dag <subcmd> --help'
+
+

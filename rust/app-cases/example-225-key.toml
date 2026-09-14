@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["key", "rm", "generated_rsa_key"]
+status.code = 1
+fs.sandbox = true

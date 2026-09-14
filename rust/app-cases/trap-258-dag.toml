@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["dag", "İstanbul", "webui.car"]
+status.code = 1
+fs.sandbox = true

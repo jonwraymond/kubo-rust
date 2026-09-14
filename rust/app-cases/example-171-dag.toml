@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["dag", "import", "--stats", "--enc=json", "../t0054-dag-car-import-export-data/combined_naked_roots_genesis_and_128.car", ""]
+status.code = 1
+fs.sandbox = true

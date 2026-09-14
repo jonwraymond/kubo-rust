@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "Plugins.Plugins.telemetry.Config.Mode", "off"]
+status.code = 0
+fs.sandbox = true

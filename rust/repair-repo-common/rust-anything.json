@@ -1,0 +1,54 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/work/kubo-upstream",
+  "unit": "rust/oracles/common-json/common.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "repo-common-rs",
+  "exports": [
+    {
+      "name": "Apply",
+      "file": "rust/oracles/common-json/common.go",
+      "line": 12,
+      "params": [
+        {
+          "name": "operation",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "document",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "key",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "value",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string, error)",
+      "prototype": "func Apply(operation string, document string, key string, value string) (string, error)"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

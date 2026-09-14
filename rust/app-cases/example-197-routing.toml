@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["routing", "put", "--allow-offline", "/ipns/${ED25519_KEY}", "../t0114-gateway-subdomains/${ED25519_KEY}.ipns-record"]
+status.code = 1
+fs.sandbox = true

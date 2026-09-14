@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["files", "write", "$ARGS", "$RAW_LEAVES", "-e", "/test_file"]
+status.code = 1
+fs.sandbox = true

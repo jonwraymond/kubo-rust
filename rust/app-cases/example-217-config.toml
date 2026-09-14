@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "--json", "Swarm.AddrFilters", '["$AF1", "$AF4"]']
+status.code = 0
+fs.sandbox = true

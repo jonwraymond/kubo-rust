@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["swarm", "filters", "rm", "$AF2", "$AF3"]
+status.code = 1
+fs.sandbox = true

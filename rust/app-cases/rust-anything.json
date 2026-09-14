@@ -1,0 +1,8 @@
+{
+  "schema": "rust-anything/app-cases@1",
+  "name": "kubo",
+  "run": [
+    "/root/work/kubo-upstream/kubo"
+  ],
+  "timeout_secs": 30
+}

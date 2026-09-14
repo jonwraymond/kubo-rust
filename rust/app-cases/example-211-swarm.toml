@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["swarm", "peering", "rm", "${peeringID}"]
+status.code = 1
+fs.sandbox = true

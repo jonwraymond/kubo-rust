@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["files", "chroot", "--confirm"]
+status.code = 1
+fs.sandbox = true

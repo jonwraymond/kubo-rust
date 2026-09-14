@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "--json", "Datastore.Spec", "$SPEC_NOSYNC"]
+status.code = 1
+fs.sandbox = true

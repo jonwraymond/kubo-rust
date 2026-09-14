@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["dag", "import", "../t0400-api-no-gateway/fixtures.car"]
+status.code = 1
+fs.sandbox = true

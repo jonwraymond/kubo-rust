@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["name", "publish", "--allow-delegated", "/ipfs/QmHash"]
+status.code = 1
+fs.sandbox = true

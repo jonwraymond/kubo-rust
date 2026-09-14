@@ -1,0 +1,11 @@
+Error: lstat héllo wörld: no such file or directory
+
+USAGE
+  ipfs multibase decode <encoded_file> - Decode multibase string
+
+  ipfs multibase decode [--] <encoded_file>
+
+  For more information about each command, use:
+  'ipfs multibase decode <subcmd> --help'
+
+

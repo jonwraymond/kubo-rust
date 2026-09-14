@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["files", "cp", "/ipfs/QmWATWQ7fVPP2EFGu71UkfnqhYXDYH566qy47CnJDgvs8u", "a b"]
+status.code = 1
+fs.sandbox = true

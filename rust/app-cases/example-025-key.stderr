@@ -1,0 +1,23 @@
+Error: lstat ed25519.pem: no such file or directory
+
+USAGE
+  ipfs key import <name> <key> - Import a key and prints imported key id
+
+  ipfs key import [--ipns-base=<ipns-base>] [--format=<format> | -f]
+                  [--allow-any-key-type] [--] <name> <key>
+
+  Imports a key and stores it under the provided name.
+  
+  By default, the key is assumed to be in 'libp2p-protobuf-cleartext' format,
+  however it is possible to import private keys wrapped in interoperable PEM PKCS8
+  by passing '--format=pem-pkcs8-cleartext'.
+  
+  The PEM format allows for key generation outside of the IPFS node:
+  
+    $ openssl genpkey -algorithm ED25519 > ed25519.pem
+    $ ipfs key import test-openssl -f pem-pkcs8-cleartext ed25519.pem
+
+  For more information about each command, use:
+  'ipfs key import <subcmd> --help'
+
+

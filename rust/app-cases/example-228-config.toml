@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "AutoNAT.ServiceMode", "enabled"]
+status.code = 0
+fs.sandbox = true

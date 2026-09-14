@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["dag", "import", "file.car"]
+status.code = 1
+fs.sandbox = true

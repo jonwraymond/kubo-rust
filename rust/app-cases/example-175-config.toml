@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "Addresses.API", "/unix/$SOCKDIR/sock"]
+status.code = 0
+fs.sandbox = true

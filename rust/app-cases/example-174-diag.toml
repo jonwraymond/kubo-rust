@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["diag", "cmds", "set-time", "60s"]
+status.code = 0
+fs.sandbox = true

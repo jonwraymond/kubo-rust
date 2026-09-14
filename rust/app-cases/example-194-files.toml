@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["files", "cp", "/ipfs/${DIR_CID}", "/t0114/"]
+status.code = 1
+fs.sandbox = true

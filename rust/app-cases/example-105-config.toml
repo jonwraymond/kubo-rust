@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "--json", "Gateway.NoDNSLink", "true"]
+status.code = 1
+fs.sandbox = true

@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["dag", "import", "--stats", "--enc=json", ""]
+status.code = 1
+fs.sandbox = true

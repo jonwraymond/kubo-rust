@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["--api=/unix/tmp/kubo.socket", "id"]
+status.code = 1
+fs.sandbox = true

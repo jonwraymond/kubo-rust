@@ -1,0 +1,1 @@
+Error: opening repo (is the daemon running?): lock /tmp/kubo-record-repo/repo.lock: someone else has the lock

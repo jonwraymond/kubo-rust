@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "--json", "Import.UnixFSHAMTDirectorySizeThreshold", '"1B"']
+status.code = 0
+fs.sandbox = true

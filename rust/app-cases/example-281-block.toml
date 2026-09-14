@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["block", "rm", "/ipld/$largeSHA3dir/Links/0/Hash"]
+status.code = 1
+fs.sandbox = true

@@ -1,0 +1,18 @@
+Error: expected 0 argument(s), got 2
+
+USAGE
+  ipfs multibase - Encode and decode files or stdin with multibase format
+
+  ipfs multibase
+
+SUBCOMMANDS
+  ipfs multibase decode <encoded_file>    - Decode multibase string
+  ipfs multibase encode <file>            - Encode data into multibase string
+  ipfs multibase list                     - List available multibase encodings.
+  ipfs multibase transcode <encoded_file> - Transcode multibase string between
+                                            bases
+
+  For more information about each command, use:
+  'ipfs multibase <subcmd> --help'
+
+

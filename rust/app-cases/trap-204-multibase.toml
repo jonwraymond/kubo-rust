@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["multibase", "decode", "👍🏽 thumbs"]
+status.code = 1
+fs.sandbox = true

@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["dag", "get", "straße"]
+status.code = 1
+fs.sandbox = true

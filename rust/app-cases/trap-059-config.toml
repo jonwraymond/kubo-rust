@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "Addresses.Gateway", "👨‍👩‍👧 family"]
+status.code = 0
+fs.sandbox = true

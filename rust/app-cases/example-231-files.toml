@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["files", "rm", "-r", "/foo"]
+status.code = 1
+fs.sandbox = true

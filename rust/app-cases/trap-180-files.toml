@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["files", "cp", "ılık ırmak", "/docs/hello.txt"]
+status.code = 1
+fs.sandbox = true

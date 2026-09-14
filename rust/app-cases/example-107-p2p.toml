@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["p2p", "listen", "/x/test", "/ip4/127.0.0.1/tcp/9999"]
+status.code = 1
+fs.sandbox = true

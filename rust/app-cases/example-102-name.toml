@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["name", "publish", "bafybeidhkumeonuwkebh2i4fc7o7lguehauradvlk57gzake6ggjsy372a"]
+status.code = 1
+fs.sandbox = true

@@ -1,0 +1,66 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/work/kubo-upstream",
+  "unit": "version.go",
+  "language": "go",
+  "kind": "napi",
+  "crate_name": "version-rs",
+  "exports": [
+    {
+      "name": "GetUserAgentVersion",
+      "file": "version.go",
+      "line": 39,
+      "params": [],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func GetUserAgentVersion() string"
+    },
+    {
+      "name": "SetUserAgentSuffix",
+      "file": "version.go",
+      "line": 59,
+      "params": [
+        {
+          "name": "suffix",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "void",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "()",
+      "prototype": "func SetUserAgentSuffix(suffix string)"
+    },
+    {
+      "name": "ImplicitAgentSuffix",
+      "file": "version.go",
+      "line": 68,
+      "params": [],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func ImplicitAgentSuffix() string"
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "GetVersionInfo",
+      "file": "version.go",
+      "line": 117,
+      "reason": "takes or returns a pointer (`*VersionInfo`)"
+    }
+  ]
+}

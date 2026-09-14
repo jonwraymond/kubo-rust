@@ -1,0 +1,5 @@
+bin.name = "kubo"
+args = ["$@"]
+env.add.IPFS_PATH = "$IPTB_ROOT/testbeds/default/$dir"
+status.code = 1
+fs.sandbox = true

@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["name", "put", "k51...", "record.bin"]
+status.code = 1
+fs.sandbox = true

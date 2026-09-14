@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["dag", "İstanbul", "bafybeiednzu62vskme5wpoj4bjjikeg3xovfpp4t7vxk5ty2jxdi4mv4bu", "--offline"]
+status.code = 1
+fs.sandbox = true

@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "👨‍👩‍👧 family", "5s"]
+status.code = 1
+fs.sandbox = true

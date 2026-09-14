@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["files", "write", "$ARGS", "$RAW_LEAVES", "-o", "5", "/cats/ipfs"]
+status.code = 1
+fs.sandbox = true

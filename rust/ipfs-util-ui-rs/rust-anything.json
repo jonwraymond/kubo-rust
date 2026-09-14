@@ -1,0 +1,25 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/work/kubo-upstream",
+  "unit": "cmd/ipfs/util/ui.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "ui-rs",
+  "exports": [
+    {
+      "name": "InsideGUI",
+      "file": "cmd/ipfs/util/ui.go",
+      "line": 6,
+      "params": [],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func InsideGUI() bool"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

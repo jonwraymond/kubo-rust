@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["files", "rm", "--force", "/deeply/nonexistent"]
+status.code = 0
+fs.sandbox = true

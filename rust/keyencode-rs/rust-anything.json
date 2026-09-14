@@ -1,0 +1,40 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/work/kubo-upstream",
+  "unit": "core/commands/keyencode-wrapper/format.go",
+  "language": "go",
+  "kind": "napi",
+  "crate_name": "keyencode-rs",
+  "exports": [
+    {
+      "name": "Format",
+      "file": "core/commands/keyencode-wrapper/format.go",
+      "line": 10,
+      "params": [
+        {
+          "name": "formatLabel",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "idStr",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string, error)",
+      "prototype": "func Format(formatLabel string, idStr string) (string, error)"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

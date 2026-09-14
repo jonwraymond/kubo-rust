@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "--json", "AutoConf.Enabled", "false"]
+status.code = 0
+fs.sandbox = true

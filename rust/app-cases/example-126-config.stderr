@@ -1,0 +1,20 @@
+Error: expected 2 argument(s), got 3
+
+USAGE
+  ipfs config <key> [<value>] - Get and set IPFS config values.
+
+  ipfs config [--bool] [--json] [--expand-auto] [--] <key> [<value>]
+
+  'ipfs config' controls configuration variables. It works like 'git config'.
+  The configuration values are stored in a config file inside your IPFS_PATH.
+
+SUBCOMMANDS
+  ipfs config edit           - Open the config file for editing in $EDITOR.
+  ipfs config profile        - Apply profiles to config.
+  ipfs config replace <file> - Replace the config with <file>.
+  ipfs config show           - Output config file contents.
+
+  For more information about each command, use:
+  'ipfs config <subcmd> --help'
+
+

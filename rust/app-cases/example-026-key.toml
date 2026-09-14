@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["key", "export", "testkey", "--format=pem-pkcs8-cleartext", "-o", "privkey.pem"]
+status.code = 1
+fs.sandbox = true

@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["cid", "format", "-v", "1", "--codec", "libp2p-key", "-b", "base36", "bafzaajaiaejca4syrpdu6gdx4wsdnokxkprgzxf4wrstuc34gxw5k5jrag2so5gk", "k51qzi5uqu5dj16qyiq0tajolkojyl9qdkr254920wxv7ghtuwcz593tp69z9m"]
+status.code = 1
+fs.sandbox = true

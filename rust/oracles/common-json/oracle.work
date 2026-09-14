@@ -1,0 +1,7 @@
+go 1.26.0
+
+use (
+ /root/work/kubo-upstream
+ /root/work/kubo-upstream/rust/oracles/common-json
+ /root/work/kubo-upstream/rust/repo-common-rs/.rust-anything/go-original
+)

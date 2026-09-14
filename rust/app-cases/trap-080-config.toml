@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "--json", "Swarm.DisableNatPortMap", "a b"]
+status.code = 1
+fs.sandbox = true

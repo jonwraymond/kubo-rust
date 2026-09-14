@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "Addresses.API", "straße"]
+status.code = 0
+fs.sandbox = true

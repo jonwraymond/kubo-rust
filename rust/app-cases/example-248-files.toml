@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["files", "flush", "/"]
+status.code = 0
+fs.sandbox = true

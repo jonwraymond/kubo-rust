@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["resolve", "/ipfs/bafyreihspwy3zlkzgphmec5d3xb5g5njrqwotd46lyubnelbzktnmsxkq4/test.jpg"]
+status.code = 1
+fs.sandbox = true

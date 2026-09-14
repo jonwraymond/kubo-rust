@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["pin", "add", "$IPLDCBORHASH"]
+status.code = 1
+fs.sandbox = true

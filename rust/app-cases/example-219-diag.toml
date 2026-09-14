@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["diag", "profile", "--collectors", "version,goroutines-stack", "-o", "test-profile-small.zip"]
+status.code = 0
+fs.sandbox = true

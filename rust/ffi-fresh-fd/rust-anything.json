@@ -1,0 +1,25 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/work/kubo-upstream",
+  "unit": "core/node/libp2p/fd/sys_unix.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "sys-unix-rs",
+  "exports": [
+    {
+      "name": "GetNumFDs",
+      "file": "core/node/libp2p/fd/sys_unix.go",
+      "line": 10,
+      "params": [],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(int)",
+      "prototype": "func GetNumFDs() int"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["add", "file.txt", "--fast-provide-wait"]
+status.code = 1
+fs.sandbox = true

@@ -1,0 +1,1 @@
+Error: failed to set config value: failure to decode config: time: invalid duration "\xf0\x9f\x91\x8d\xf0\x9f\x8f\xbd thumbs" (maybe use --json?)

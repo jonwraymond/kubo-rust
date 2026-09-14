@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["key", "rotate", "--oldkey=oldkey"]
+status.code = 1
+fs.sandbox = true

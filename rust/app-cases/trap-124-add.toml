@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["add", "👍🏽 thumbs"]
+status.code = 1
+fs.sandbox = true

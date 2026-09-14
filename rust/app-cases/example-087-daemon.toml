@@ -1,0 +1,5 @@
+bin.name = "kubo"
+args = ["daemon"]
+env.add.GOLOG_LOG_LEVEL = "provider=debug,dht/provider=debug,dht/provider/lan=debug"
+status.code = 1
+fs.sandbox = true

@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "Import.HashFunction", "blake2b-256"]
+status.code = 0
+fs.sandbox = true

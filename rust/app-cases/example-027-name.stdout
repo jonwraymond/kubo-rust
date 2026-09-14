@@ -1,0 +1,9 @@
+WARNING:   EXPERIMENTAL, command may change in future releases
+
+USAGE
+  ipfs name pubsub state - Query the state of IPNS pubsub.
+
+SYNOPSIS
+  ipfs name pubsub state
+
+

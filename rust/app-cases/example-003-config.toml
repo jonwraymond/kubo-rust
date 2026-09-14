@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "Addresses.API", "/ip4/127.0.0.1/tcp/5101"]
+status.code = 0
+fs.sandbox = true

@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["files", "chroot", "--confirm", "QmYourBackupCID"]
+status.code = 1
+fs.sandbox = true

@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["config", "--json", "Migration.DownloadSources", '["http://127.0.0.1:17233"]']
+status.code = 0
+fs.sandbox = true

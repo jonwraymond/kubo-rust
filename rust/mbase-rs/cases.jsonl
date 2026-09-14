@@ -1,0 +1,313 @@
+{"args":["Hello WorldΣΊΣΥΦΟΣ",[]],"error":"unsupported multibase encoding: Hello WorldΣΊΣΥΦΟΣ","fn":"Encode"}
+{"args":["emoji 👍🏽 mix",[100]],"error":"unsupported multibase encoding: emoji 👍🏽 mix","fn":"Encode"}
+{"args":["hello world",[]],"error":"unsupported multibase encoding: hello world","fn":"Encode"}
+{"args":["a😀b😀cHELLO",[2,100]],"error":"unsupported multibase encoding: a😀b😀cHELLO","fn":"Encode"}
+{"args":["a..b",[]],"error":"unsupported multibase encoding: a..b","fn":"Encode"}
+{"args":["﻿bom",[]],"error":"unsupported multibase encoding: ﻿bom","fn":"Encode"}
+{"args":["a..b.leading",[42]],"error":"unsupported multibase encoding: a..b.leading","fn":"Encode"}
+{"args":["",[]],"error":"empty multibase encoding","fn":"Encode"}
+{"args":["abc",[255]],"error":"unsupported multibase encoding: abc","fn":"Encode"}
+{"args":["trailing.",[]],"error":"unsupported multibase encoding: trailing.","fn":"Encode"}
+{"args":["  padded  ",[]],"error":"unsupported multibase encoding:   padded  ","fn":"Encode"}
+{"args":["﻿bom",[255]],"error":"unsupported multibase encoding: ﻿bom","fn":"Encode"}
+{"args":["ΣΊΣΥΦΟΣ",[]],"error":"unsupported multibase encoding: ΣΊΣΥΦΟΣ","fn":"Encode"}
+{"args":["key_name-1",[1,255]],"error":"unsupported multibase encoding: key_name-1","fn":"Encode"}
+{"args":["emoji 👍🏽 mix",[]],"error":"unsupported multibase encoding: emoji 👍🏽 mix","fn":"Encode"}
+{"args":["日本語のテキスト",[1,0]],"error":"unsupported multibase encoding: 日本語のテキスト","fn":"Encode"}
+{"args":["hello",[]],"error":"unsupported multibase encoding: hello","fn":"Encode"}
+{"args":["a",[]],"error":"unsupported multibase encoding: a","fn":"Encode"}
+{"args":["ünïcödé",[]],"error":"unsupported multibase encoding: ünïcödé","fn":"Encode"}
+{"args":["😀",[42]],"error":"unsupported multibase encoding: 😀","fn":"Encode"}
+{"args":["",[100]],"error":"empty multibase encoding","fn":"Encode"}
+{"args":[".leading",[255,1]],"error":"unsupported multibase encoding: .leading","fn":"Encode"}
+{"args":["a😀b😀ctrailing.",[100,7]],"error":"unsupported multibase encoding: a😀b😀ctrailing.","fn":"Encode"}
+{"args":["abchello",[100,0]],"error":"unsupported multibase encoding: abchello","fn":"Encode"}
+{"args":["./x/**/*.json",[0]],"error":"unsupported multibase encoding: ./x/**/*.json","fn":"Encode"}
+{"args":[":",[]],"error":"unsupported multibase encoding: :","fn":"Encode"}
+{"args":["key_name-1",[100]],"error":"unsupported multibase encoding: key_name-1","fn":"Encode"}
+{"args":["tab\tseparated",[]],"error":"unsupported multibase encoding: tab\tseparated","fn":"Encode"}
+{"args":["src/a/b.ts",[]],"error":"unsupported multibase encoding: src/a/b.ts","fn":"Encode"}
+{"args":["tab\tseparated",[7]],"error":"unsupported multibase encoding: tab\tseparated","fn":"Encode"}
+{"args":["./x/**/*.json",[]],"error":"unsupported multibase encoding: ./x/**/*.json","fn":"Encode"}
+{"args":["日本語のテキスト",[]],"error":"unsupported multibase encoding: 日本語のテキスト","fn":"Encode"}
+{"args":["éstraße",[255,0]],"error":"unsupported multibase encoding: éstraße","fn":"Encode"}
+{"args":["key_name-1",[]],"error":"unsupported multibase encoding: key_name-1","fn":"Encode"}
+{"args":["a😀b😀c",[2,7]],"error":"unsupported multibase encoding: a😀b😀c","fn":"Encode"}
+{"args":["straßeline1\nline2",[42]],"error":"unsupported multibase encoding: straßeline1\nline2","fn":"Encode"}
+{"args":["Hello World",[1,2]],"error":"unsupported multibase encoding: Hello World","fn":"Encode"}
+{"args":["hello world",[0,1,0]],"error":"unsupported multibase encoding: hello world","fn":"Encode"}
+{"args":["hello worldstraße",[]],"error":"unsupported multibase encoding: hello worldstraße","fn":"Encode"}
+{"args":["ns:key.path",[100]],"error":"unsupported multibase encoding: ns:key.path","fn":"Encode"}
+{"args":["  padded  ",[7,2]],"error":"unsupported multibase encoding:   padded  ","fn":"Encode"}
+{"args":["😀",[255,7]],"error":"unsupported multibase encoding: 😀","fn":"Encode"}
+{"args":["ab",[]],"error":"unsupported multibase encoding: ab","fn":"Encode"}
+{"args":["ab",[255]],"error":"unsupported multibase encoding: ab","fn":"Encode"}
+{"args":["hello worldsrc/a/b.ts",[42]],"error":"unsupported multibase encoding: hello worldsrc/a/b.ts","fn":"Encode"}
+{"args":["HELLO",[2]],"error":"unsupported multibase encoding: HELLO","fn":"Encode"}
+{"args":["日本語のテキスト",[100]],"error":"unsupported multibase encoding: 日本語のテキスト","fn":"Encode"}
+{"args":["HELLO",[]],"error":"unsupported multibase encoding: HELLO","fn":"Encode"}
+{"args":["a.b.c",[2,255,42]],"error":"unsupported multibase encoding: a.b.c","fn":"Encode"}
+{"args":[".leading",[255]],"error":"unsupported multibase encoding: .leading","fn":"Encode"}
+{"args":["﻿bom",[7]],"error":"unsupported multibase encoding: ﻿bom","fn":"Encode"}
+{"args":["emoji 👍🏽 mix",[2,42,255]],"error":"unsupported multibase encoding: emoji 👍🏽 mix","fn":"Encode"}
+{"args":["ünïcödé",[100]],"error":"unsupported multibase encoding: ünïcödé","fn":"Encode"}
+{"args":["a",[1,255]],"error":"unsupported multibase encoding: a","fn":"Encode"}
+{"args":["ΣΊΣΥΦΟΣ",[2]],"error":"unsupported multibase encoding: ΣΊΣΥΦΟΣ","fn":"Encode"}
+{"args":["ns:key.path",[0]],"error":"unsupported multibase encoding: ns:key.path","fn":"Encode"}
+{"args":["a😀b😀c",[]],"error":"unsupported multibase encoding: a😀b😀c","fn":"Encode"}
+{"args":["HELLOHELLO",[]],"error":"unsupported multibase encoding: HELLOHELLO","fn":"Encode"}
+{"args":["ΣΊΣΥΦΟΣ",[100,100]],"error":"unsupported multibase encoding: ΣΊΣΥΦΟΣ","fn":"Encode"}
+{"args":["straße:",[42,42]],"error":"unsupported multibase encoding: straße:","fn":"Encode"}
+{"args":["{name} has {count} items",[]],"error":"unsupported multibase encoding: {name} has {count} items","fn":"Encode"}
+{"args":["ns:key.path日本語のテキスト",[]],"error":"unsupported multibase encoding: ns:key.path日本語のテキスト","fn":"Encode"}
+{"args":["a",[0]],"error":"unsupported multibase encoding: a","fn":"Encode"}
+{"args":["Hello World",[]],"error":"unsupported multibase encoding: Hello World","fn":"Encode"}
+{"args":["ΣΊΣΥΦΟΣ",[2,7]],"error":"unsupported multibase encoding: ΣΊΣΥΦΟΣ","fn":"Encode"}
+{"args":["😀",[42,42]],"error":"unsupported multibase encoding: 😀","fn":"Encode"}
+{"args":["{name} has {count} itemsa😀b😀c",[]],"error":"unsupported multibase encoding: {name} has {count} itemsa😀b😀c","fn":"Encode"}
+{"args":["é",[]],"error":"unsupported multibase encoding: é","fn":"Encode"}
+{"args":["HELLO",[0]],"error":"unsupported multibase encoding: HELLO","fn":"Encode"}
+{"args":["./x/**/*.json",[0,7]],"error":"unsupported multibase encoding: ./x/**/*.json","fn":"Encode"}
+{"args":["tab\tseparatedhello world",[2]],"error":"unsupported multibase encoding: tab\tseparatedhello world","fn":"Encode"}
+{"args":["emoji 👍🏽 mix",[2,2]],"error":"unsupported multibase encoding: emoji 👍🏽 mix","fn":"Encode"}
+{"args":["tab\tseparated.leading",[1]],"error":"unsupported multibase encoding: tab\tseparated.leading","fn":"Encode"}
+{"args":["ns:key.path",[255]],"error":"unsupported multibase encoding: ns:key.path","fn":"Encode"}
+{"args":["emoji 👍🏽 mix",[255]],"error":"unsupported multibase encoding: emoji 👍🏽 mix","fn":"Encode"}
+{"args":["a:b:c",[]],"error":"unsupported multibase encoding: a:b:c","fn":"Encode"}
+{"args":["a😀b😀c",[255]],"error":"unsupported multibase encoding: a😀b😀c","fn":"Encode"}
+{"args":["trailing.",[255,42]],"error":"unsupported multibase encoding: trailing.","fn":"Encode"}
+{"args":["a",[255]],"error":"unsupported multibase encoding: a","fn":"Encode"}
+{"args":[":hello",[]],"error":"unsupported multibase encoding: :hello","fn":"Encode"}
+{"args":["ns:key.path",[1]],"error":"unsupported multibase encoding: ns:key.path","fn":"Encode"}
+{"args":["a:b:c",[255]],"error":"unsupported multibase encoding: a:b:c","fn":"Encode"}
+{"args":["",[255,100,1]],"error":"empty multibase encoding","fn":"Encode"}
+{"args":["abcabc",[255]],"error":"unsupported multibase encoding: abcabc","fn":"Encode"}
+{"args":["é",[0]],"error":"unsupported multibase encoding: é","fn":"Encode"}
+{"args":["ab",[2,255,255]],"error":"unsupported multibase encoding: ab","fn":"Encode"}
+{"args":["line1\nline2",[]],"error":"unsupported multibase encoding: line1\nline2","fn":"Encode"}
+{"args":["trailing.key_name-1",[]],"error":"unsupported multibase encoding: trailing.key_name-1","fn":"Encode"}
+{"args":["key_name-1",[0]],"error":"unsupported multibase encoding: key_name-1","fn":"Encode"}
+{"args":["straßea😀b😀c",[7,100]],"error":"unsupported multibase encoding: straßea😀b😀c","fn":"Encode"}
+{"args":["İstanbul",[]],"error":"unsupported multibase encoding: İstanbul","fn":"Encode"}
+{"args":["İstanbul",[0]],"error":"unsupported multibase encoding: İstanbul","fn":"Encode"}
+{"args":["ns:key.path",[2]],"error":"unsupported multibase encoding: ns:key.path","fn":"Encode"}
+{"args":["emoji 👍🏽 mix",[0]],"error":"unsupported multibase encoding: emoji 👍🏽 mix","fn":"Encode"}
+{"args":["hello",[1]],"error":"unsupported multibase encoding: hello","fn":"Encode"}
+{"args":["İstanbul",[0,7,2]],"error":"unsupported multibase encoding: İstanbul","fn":"Encode"}
+{"args":["straße",[42,0]],"error":"unsupported multibase encoding: straße","fn":"Encode"}
+{"args":["hellohello",[2]],"error":"unsupported multibase encoding: hellohello","fn":"Encode"}
+{"args":["./x/**/*.json",[100]],"error":"unsupported multibase encoding: ./x/**/*.json","fn":"Encode"}
+{"args":["a..bΣΊΣΥΦΟΣ",[]],"error":"unsupported multibase encoding: a..bΣΊΣΥΦΟΣ","fn":"Encode"}
+{"args":["ünïcödé😀",[]],"error":"unsupported multibase encoding: ünïcödé😀","fn":"Encode"}
+{"args":["straße"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":[":"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["日本語のテキスト"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["ΣΊΣΥΦΟΣ"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["ab"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":[""],"error":"cannot decode multibase for zero length string","fn":"Decode"}
+{"args":["a:b:c"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["ns:key.path"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["😀"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["İstanbul"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["key_name-1"],"error":"invalid base36 character ('_')","fn":"Decode"}
+{"args":["HELLO"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":[".leading"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["abc"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["a😀b😀c{name} has {count} items"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["ünïcödé"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["key_name-1  padded  "],"error":"invalid base36 character ('_')","fn":"Decode"}
+{"args":["éΣΊΣΥΦΟΣ"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["a.b.c"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["./x/**/*.json"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["a😀b😀ca..b"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["straße./x/**/*.json"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["a"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["ns:key.pathstraße"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["emoji 👍🏽 mix"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["a..b"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["src/a/b.ts"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["Hello World"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["  padded  "],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["line1\nline2"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["hello world😀"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["﻿bom"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":[".leadingünïcödé"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["ns:key.path😀"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["é"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["trailing."],"error":"illegal base32 data at input byte 7","fn":"Decode"}
+{"args":["abctab\tseparated"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["tab\tseparated"],"error":"illegal base32 data at input byte 2","fn":"Decode"}
+{"args":["tab\tseparatedé"],"error":"illegal base32 data at input byte 2","fn":"Decode"}
+{"args":["hello"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["ns:key.pathabc"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["{name} has {count} items"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["a..bsrc/a/b.ts"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["a😀b😀c"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["trailing.a😀b😀c"],"error":"illegal base32 data at input byte 7","fn":"Decode"}
+{"args":["hello world"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["a:b:c.leading"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["abchello world"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["aab"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["﻿bomemoji 👍🏽 mix"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["abcstraße"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["{name} has {count} itemsa"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["a.b.chello world"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["key_name-1ünïcödé"],"error":"invalid base36 character ('_')","fn":"Decode"}
+{"args":["HELLOHELLO"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["tab\tseparatedİstanbul"],"error":"illegal base32 data at input byte 2","fn":"Decode"}
+{"args":["key_name-1ab"],"error":"invalid base36 character ('_')","fn":"Decode"}
+{"args":["HELLOkey_name-1"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["./x/**/*.jsonhello"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["a.b.cİstanbul"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["trailing.a..b"],"error":"illegal base32 data at input byte 7","fn":"Decode"}
+{"args":["emoji 👍🏽 mixtrailing."],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["a..bİstanbul"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["ab:"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["emoji 👍🏽 mixa.b.c"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["日本語のテキストa:b:c"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["a:b:ckey_name-1"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["İstanbulab"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["a.b.cline1\nline2"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["ns:key.pathΣΊΣΥΦΟΣ"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["./x/**/*.jsonkey_name-1"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["a.b.ca..b"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["ünïcödéline1\nline2"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["ns:key.pathab"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["Hello Worldab"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["aa:b:c"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["abΣΊΣΥΦΟΣ"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":[".leading{name} has {count} items"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["./x/**/*.json:"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["İstanbulİstanbul"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["src/a/b.ts.leading"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["tab\tseparatedünïcödé"],"error":"illegal base32 data at input byte 2","fn":"Decode"}
+{"args":["a..btrailing."],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["tab\tseparatedΣΊΣΥΦΟΣ"],"error":"illegal base32 data at input byte 2","fn":"Decode"}
+{"args":["helloa..b"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["ΣΊΣΥΦΟΣa😀b😀c"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["HELLOline1\nline2"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["HELLO  padded  "],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["straßea"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["helloé"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["a..bhello world"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["﻿bom:"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["a😀b😀c./x/**/*.json"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["😀hello world"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["key_name-1abc"],"error":"invalid base36 character ('_')","fn":"Decode"}
+{"args":["ünïcödéstraße"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["{name} has {count} itemsHELLO"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":[".leading日本語のテキスト"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["./x/**/*.jsona.b.c"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["hello﻿bom"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["  padded  HELLO"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["a.b.ca"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["hello worldstraße"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["Hello Worlda:b:c"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["hello worldtab\tseparated"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["emoji 👍🏽 mixhello"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["abcsrc/a/b.ts"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["key_name-1tab\tseparated"],"error":"invalid base36 character ('_')","fn":"Decode"}
+{"args":["ünïcödékey_name-1"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["src/a/b.tshello world"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["a..b  padded  "],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["abab"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["tab\tseparated  padded  "],"error":"illegal base32 data at input byte 2","fn":"Decode"}
+{"args":["trailing.hello"],"error":"illegal base32 data at input byte 7","fn":"Decode"}
+{"args":["src/a/b.tssrc/a/b.ts"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["  padded  a.b.c"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["hello worldsrc/a/b.ts"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":[".leadinga"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["a.b.c﻿bom"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["İstanbula:b:c"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["a😀"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["ns:key.path﻿bom"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["﻿bom{name} has {count} items"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["﻿bom﻿bom"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["straßeHELLO"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["abcΣΊΣΥΦΟΣ"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["trailing.ns:key.path"],"error":"illegal base32 data at input byte 7","fn":"Decode"}
+{"args":["éHELLO"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["😀emoji 👍🏽 mix"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["hellostraße"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["hello worldhello world"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["a:b:c  padded  "],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["Hello Worlda"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["aba.b.c"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["ünïcödéİstanbul"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["a:b:chello world"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":[":trailing."],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["trailing.straße"],"error":"illegal base32 data at input byte 7","fn":"Decode"}
+{"args":["日本語のテキストabc"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["ns:key.pathkey_name-1"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["  padded    padded  "],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["line1\nline2hello world"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["a.b.cHELLO"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["a..bns:key.path"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["Hello Worldsrc/a/b.ts"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["ΣΊΣΥΦΟΣa"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["abc﻿bom"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["{name} has {count} items日本語のテキスト"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["atrailing."],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["./x/**/*.jsonsrc/a/b.ts"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["./x/**/*.jsonstraße"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["éİstanbul"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":[".leading﻿bom"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["ab.leading"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["  padded  日本語のテキスト"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":[":  padded  "],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["./x/**/*.jsonhello world"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["a:b:ca..b"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["aa"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["helloab"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["hello worldΣΊΣΥΦΟΣ"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["éhello world"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["src/a/b.tsns:key.path"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["src/a/b.ts./x/**/*.json"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["ünïcödéhello world"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["HELLO./x/**/*.json"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["trailing.a:b:c"],"error":"illegal base32 data at input byte 7","fn":"Decode"}
+{"args":["aa..b"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["straßeline1\nline2"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["﻿bom./x/**/*.json"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["ns:key.pathns:key.path"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["  padded  a😀b😀c"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":[".leadinga:b:c"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["line1\nline2a😀b😀c"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["emoji 👍🏽 mixstraße"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["tab\tseparateda"],"error":"illegal base32 data at input byte 2","fn":"Decode"}
+{"args":["key_name-1日本語のテキスト"],"error":"invalid base36 character ('_')","fn":"Decode"}
+{"args":["éa..b"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["straßea:b:c"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["tab\tseparated日本語のテキスト"],"error":"illegal base32 data at input byte 2","fn":"Decode"}
+{"args":["Hello Worldline1\nline2"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["trailing.HELLO"],"error":"illegal base32 data at input byte 7","fn":"Decode"}
+{"args":["key_name-1ΣΊΣΥΦΟΣ"],"error":"invalid base36 character ('_')","fn":"Decode"}
+{"args":[":Hello World"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["a..bé"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["a😀b😀csrc/a/b.ts"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":[".leadingns:key.path"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["emoji 👍🏽 mixemoji 👍🏽 mix"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["  padded  😀"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":[":{name} has {count} items"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["a😀b😀c:"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["ékey_name-1"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["line1\nline2emoji 👍🏽 mix"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["a.b.cemoji 👍🏽 mix"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["emoji 👍🏽 mixΣΊΣΥΦΟΣ"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["a:b:ctrailing."],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["ns:key.pathtab\tseparated"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["{name} has {count} items{name} has {count} items"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["Hello WorldΣΊΣΥΦΟΣ"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":[".leadingİstanbul"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["héllo wörld"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["👍🏽 thumbs"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["日本語"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["ılık ırmak"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["👨‍👩‍👧 family"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["a b"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["a😀b"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["a²b x½ y①"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["aⅠb Ⅻ"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["a𐐀b 𝐀bc"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":["कि ٣٤"],"error":"selected encoding not supported","fn":"Decode"}
+{"args":[],"fn":"Supported","ok":["identity","base2","base16","base16upper","base32","base32upper","base32pad","base32padupper","base32hex","base32hexupper","base32hexpad","base32hexpadupper","base36","base36upper","base58btc","base58flickr","base64","base64pad","base64url","base64urlpad","base256emoji"]}

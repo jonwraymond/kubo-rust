@@ -1,0 +1,63 @@
+Error: lstat cat.jpg: no such file or directory
+
+USAGE
+  ipfs add <path>... - Add a file or directory to IPFS.
+
+  ipfs add [--recursive | -r] [--dereference-args] [--stdin-name=<stdin-name>]
+           [--hidden | -H] [--ignore=<ignore>]...
+           [--ignore-rules-path=<ignore-rules-path>] [--empty-dirs=false]
+           [--dereference-symlinks] [--quiet | -q] [--quieter | -Q] [--silent]
+           [--progress | -p] [--only-hash | -n] [--wrap-with-directory | -w]
+           [--pin=false] [--pin-name=<pin-name>] [--to-files=<to-files>]
+           [--cid-version=<cid-version>] [--hash=<hash>] [--raw-leaves]
+           [--chunker=<chunker> | -s] [--trickle | -t]
+           [--max-file-links=<max-file-links>]
+           [--max-directory-links=<max-directory-links>]
+           [--max-hamt-fanout=<max-hamt-fanout>] [--inline]
+           [--inline-limit=<inline-limit>] [--nocopy] [--fscache]
+           [--preserve-mode] [--preserve-mtime] [--mode=<mode>]
+           [--mtime=<mtime>] [--mtime-nsecs=<mtime-nsecs>] [--fast-provide-root]
+           [--fast-provide-dag] [--fast-provide-wait] [--] <path>...
+
+  Adds the content of <path> to IPFS. Use -r to add directories (recursively).
+  
+  CONTENT DISCOVERABILITY:
+  
+  How quickly other peers can find your content depends on Provide.Strategy:
+  
+    Provide.Strategy=all (default):
+      Every block is announced to the routing system as it is written to
+      the blockstore. Content is discoverable immediately.
+  
+    Selective strategies (pinned, mfs, pinned+mfs):
+      Only the root CID is announced immediately after 'ipfs add'.
+      Remaining blocks are announced during the next reprovide cycle
+      (Provide.DHT.Interval, default 22h).
+  
+  FAST PROVIDE FLAGS:
+  
+    --fast-provide-root (default: enabled)
+      Announce the root CID to the routing system immediately after add,
+      in addition to the regular provide queue. Runs in the background
+      without blocking. Set to false to skip extra provides and minimize
+      network overhead when importing a lot of data at once.
+  
+    --fast-provide-dag (default: disabled)
+      Walk and provide the full DAG immediately after add, using the
+      active Provide.Strategy to determine scope. Useful with selective
+      strategies when all blocks need to be discoverable right away.
+      No effect with Provide.Strategy=all (blockstore already provides
+      every block on write).
+  
+    --fast-provide-wait (default: disabled)
+      Block until the immediate provide completes before returning.
+      Use when you need certainty that content is discoverable before
+      the command returns (e.g., sharing a link immediately after adding).
+  
+  All fast-provide flags require an active DHT client. Skipped automatically
+  when only HTTP delegated routing is configured.
+
+  For more information about each command, use:
+  'ipfs add <subcmd> --help'
+
+

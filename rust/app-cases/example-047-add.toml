@@ -1,0 +1,4 @@
+bin.name = "kubo"
+args = ["add", "--preserve-mode", "--preserve-mtime", "-Q", "./file"]
+status.code = 1
+fs.sandbox = true

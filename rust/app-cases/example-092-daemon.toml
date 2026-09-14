@@ -1,0 +1,5 @@
+bin.name = "kubo"
+args = ["daemon"]
+env.add.IPFS_HTTP_ROUTERS = "http://127.0.0.1:7423"
+status.code = 1
+fs.sandbox = true
