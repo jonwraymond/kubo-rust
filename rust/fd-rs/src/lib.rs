@@ -58,7 +58,7 @@ fn out_num(x: f64) -> Value {
     }
 }
 
-fn dispatch(name: &str, args: &[Value]) -> Result<Value, String> {
+fn dispatch(name: &str, _args: &[Value]) -> Result<Value, String> {
     match name {
         "GetNumFDs" => {
             let out = port::get_num_f_ds()?;
@@ -182,7 +182,7 @@ unsafe fn fail(err: *mut *mut c_char, message: String) -> i32 {
 #[unsafe(no_mangle)]
 // SAFETY: callers uphold the contract under `# Safety`.
 pub unsafe extern "C" fn rust_anything_t_GetNumFDs(out: *mut i64, err: *mut *mut c_char) -> i32 {
-    match run(|| port::get_num_f_ds()) {
+    match run(port::get_num_f_ds) {
         Ok(value) => {
             // SAFETY: Go passes a valid `out`.
             unsafe { *out = value };
