@@ -58,7 +58,7 @@ fn out_num(x: f64) -> Value {
     }
 }
 
-fn dispatch(name: &str, args: &[Value]) -> Result<Value, String> {
+fn dispatch(name: &str, _args: &[Value]) -> Result<Value, String> {
     match name {
         "MarkStarted" => {
             let out = port::mark_started()?;
@@ -186,7 +186,7 @@ unsafe fn fail(err: *mut *mut c_char, message: String) -> i32 {
 #[unsafe(no_mangle)]
 // SAFETY: callers uphold the contract under `# Safety`.
 pub unsafe extern "C" fn rust_anything_t_MarkStarted(out: *mut bool, err: *mut *mut c_char) -> i32 {
-    match run(|| port::mark_started()) {
+    match run(port::mark_started) {
         Ok(value) => {
             // SAFETY: Go passes a valid `out`.
             unsafe { *out = value };
@@ -206,7 +206,7 @@ pub unsafe extern "C" fn rust_anything_t_MarkStarted(out: *mut bool, err: *mut *
 #[unsafe(no_mangle)]
 // SAFETY: callers uphold the contract under `# Safety`.
 pub unsafe extern "C" fn rust_anything_t_InProgress(out: *mut bool, err: *mut *mut c_char) -> i32 {
-    match run(|| port::in_progress()) {
+    match run(port::in_progress) {
         Ok(value) => {
             // SAFETY: Go passes a valid `out`.
             unsafe { *out = value };
