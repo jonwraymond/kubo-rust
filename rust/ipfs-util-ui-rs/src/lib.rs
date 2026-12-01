@@ -58,7 +58,7 @@ fn out_num(x: f64) -> Value {
     }
 }
 
-fn dispatch(name: &str, args: &[Value]) -> Result<Value, String> {
+fn dispatch(name: &str, _args: &[Value]) -> Result<Value, String> {
     match name {
         "InsideGUI" => {
             let out = port::inside_gui()?;
@@ -182,7 +182,7 @@ unsafe fn fail(err: *mut *mut c_char, message: String) -> i32 {
 #[unsafe(no_mangle)]
 // SAFETY: callers uphold the contract under `# Safety`.
 pub unsafe extern "C" fn rust_anything_t_InsideGUI(out: *mut bool, err: *mut *mut c_char) -> i32 {
-    match run(|| port::inside_gui()) {
+    match run(port::inside_gui) {
         Ok(value) => {
             // SAFETY: Go passes a valid `out`.
             unsafe { *out = value };
