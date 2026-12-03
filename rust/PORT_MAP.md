@@ -1,6 +1,6 @@
 # Port map: kubo-upstream
 
-23 of 111 units have a Rust port; no original changed since it was recorded.
+24 of 111 units have a Rust port; no original changed since it was recorded.
 
 ## Ports
 
@@ -24,6 +24,7 @@
 | `rust/oracles/cmdutils-scalar/cmdutils.go` | `rust/cmdutils-rs` | `CleanAndTrim`, `ValidatePinName`, `CheckBlockSizeFlat`, `PathOrCidPathFlat`, `CidFromArgFlat`, `CloneAddrInfoFlat` | - | 1102 | 1102/1102 | unchanged |
 | `rust/oracles/common-json/common.go` | `rust/repair-repo-common` | `Apply` | - | 544 | 544/544 | unchanged |
 | `rust/oracles/common-json/common.go` | `rust/repo-common-rs` | `Apply` | - | 544 | 544/544 | unchanged |
+| `rust/oracles/client-rpc-auth/auth.go` | `rust/client-rpc-auth-rs` | `NewAuthFlat`, `AuthRoundTripFlat`, `AuthRoundTripNilHeader`, `AuthRoundTripStatusCode` | - | 918 | 918/918 | unchanged |
 | `rust/oracles/e-scalar/e.go` | `rust/e-scalar-rs` | `TypeErrFlat`, `HandlerErrorFlat`, `TypeErrUnknown` | - | 706 | 706/706 | unchanged |
 | `rust/oracles/helpers-scalar/helpers.go` | `rust/helpers-scalar-rs` | `LifecycleCancelledFlat` | - | 1 | 1/1 | unchanged |
 | `rust/oracles/ipfswatch-checks/checks.go` | `rust/ipfswatch-checks-rs` | `IsDirectory`, `IsHidden` | - | 422 | 422/422 | unchanged |
@@ -37,6 +38,14 @@ therefore intentionally not wired into `rust/app`; exposing a synthetic
 Its real FFI boundary is proven separately by the cgo wrapper and 539/539
 recorded cases. The whole-app replay remains 221/571 with 99.5% fallback,
 unchanged for this library-only unit.
+
+`rust/oracles/client-rpc-auth/auth.go` is a flattening oracle for
+`client/rpc/auth`: it flattens `http.RoundTripper`, `*http.Request` and
+`*http.Response` into scalar arguments so the constructor and `RoundTrip`
+behavior (header replacement, error and status pass-through, nil-header panic)
+cross the supported FFI boundary. It has no Kubo CLI command, so the port is
+intentionally not wired into `rust/app`. Its real FFI boundary is proven by the
+cgo wrapper and 918/918 recorded cases.
 ## Not ported yet
 
 In the order `analyze` suggests.
@@ -48,7 +57,6 @@ In the order `analyze` suggests.
 | `repo/common/` | 80 | 3 | 82 |
 | `test/api-startup/` | 32 | 0 | 94 |
 | `thirdparty/unit/` | 39 | 0 | 95 |
-| `client/rpc/auth/` | 23 | 1 | 94 |
 | `repo/fsrepo/migrations/fs-repo-16-to-17/` | 56 | 0 | 100 |
 | `coverage/main/` | 71 | 0 | 79 |
 | `repo/fsrepo/migrations/fs-repo-17-to-18/` | 53 | 0 | 100 |

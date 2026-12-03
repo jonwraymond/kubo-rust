@@ -1,0 +1,131 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/home/hermes-exec/workspace/engineer/kubo-rust-client-rpc-auth",
+  "unit": "rust/oracles/client-rpc-auth/auth.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "client-rpc-auth-rs",
+  "exports": [
+    {
+      "name": "NewAuthFlat",
+      "file": "rust/oracles/client-rpc-auth/auth.go",
+      "line": 44,
+      "params": [
+        {
+          "name": "authorization",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "useNil",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false,
+          "native_type": "bool"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func NewAuthFlat(authorization string, useNil bool) string"
+    },
+    {
+      "name": "AuthRoundTripFlat",
+      "file": "rust/oracles/client-rpc-auth/auth.go",
+      "line": 68,
+      "params": [
+        {
+          "name": "authorization",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "existingAuth",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "transportMode",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string, error)",
+      "prototype": "func AuthRoundTripFlat(authorization, existingAuth, transportMode string) (string, error)"
+    },
+    {
+      "name": "AuthRoundTripNilHeader",
+      "file": "rust/oracles/client-rpc-auth/auth.go",
+      "line": 101,
+      "params": [
+        {
+          "name": "authorization",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func AuthRoundTripNilHeader(authorization string) string"
+    },
+    {
+      "name": "AuthRoundTripStatusCode",
+      "file": "rust/oracles/client-rpc-auth/auth.go",
+      "line": 124,
+      "params": [
+        {
+          "name": "authorization",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "existingAuth",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "statusCode",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(int, error)",
+      "prototype": "func AuthRoundTripStatusCode(authorization, existingAuth string, statusCode int) (int, error)"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

@@ -1,0 +1,11 @@
+target/
+.rust-anything/
+ffi-proof/proof
+ruby/*.so
+ruby/*.bundle
+php/*.so
+php/*.dylib
+php/*.dll
+cs/*.so
+cs/*.dylib
+cs/*.dll
