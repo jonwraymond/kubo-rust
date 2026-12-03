@@ -38,3 +38,24 @@ pub fn format(v: i64) -> Result<String, String> {
     };
     Ok(format!("{} {}", d, symbol))
 }
+
+#[cfg(test)]
+mod tests {
+    use super::format;
+
+    #[test]
+    fn preserves_strict_boundary_semantics() {
+        assert_eq!(format(0).unwrap(), "0 B");
+        assert_eq!(format(1024).unwrap(), "1024 B");
+        assert_eq!(format(1025).unwrap(), "1 KB");
+        assert_eq!(format(1 << 20).unwrap(), "1024 KB");
+        assert_eq!(format((1 << 20) + 1).unwrap(), "1 MB");
+    }
+
+    #[test]
+    fn preserves_signed_i64_edge_semantics() {
+        assert_eq!(format(-1).unwrap(), "-1 B");
+        assert_eq!(format(i64::MIN).unwrap(), "-9223372036854775808 B");
+        assert_eq!(format(i64::MAX).unwrap(), "7 EB");
+    }
+}

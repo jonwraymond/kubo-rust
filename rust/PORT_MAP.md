@@ -30,6 +30,8 @@
 | `rust/oracles/unit-format/unit.go` | `rust/unit-rs` | `Format` | - | 45 | 45/45 | unchanged |
 | `version.go` | `rust/version-rs` | `GetUserAgentVersion`, `SetUserAgentSuffix`, `ImplicitAgentSuffix` | `GetVersionInfo` | 213 | 213/213 | unchanged |
 
+`rust/oracles/unit-format/unit.go` is a scalar-only adapter for `thirdparty/unit.Information.String`. The real FFI boundary is proven separately by `rust/unit-rs/ffi-proof/` through the statically linked Rust archive and 45/45 recorded cases.
+
 `rust/oracles/blockstoreutil-flat/blockstoreutil.go` is a test-only JSON adapter for
 `blocks/blockstoreutil` and has no corresponding Kubo CLI command. The port is
 therefore intentionally not wired into `rust/app`; exposing a synthetic
@@ -47,7 +49,6 @@ In the order `analyze` suggests.
 | `core/commands/cmdutils/` | 149 | 7 | 55 |
 | `repo/common/` | 80 | 3 | 82 |
 | `test/api-startup/` | 32 | 0 | 94 |
-| `thirdparty/unit/` | 39 | 0 | 95 |
 | `client/rpc/auth/` | 23 | 1 | 94 |
 | `repo/fsrepo/migrations/fs-repo-16-to-17/` | 56 | 0 | 100 |
 | `coverage/main/` | 71 | 0 | 79 |
