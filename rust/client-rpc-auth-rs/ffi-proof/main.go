@@ -1,14 +1,23 @@
-// Manual FFI proof harness: runs every recorded case through the Go wrapper
-// that cgo-links the freshly built Rust shared library, and compares results.
+// Static FFI proof harness: runs every recorded case against the Rust STATIC
+// archive through the generated JSON cgo interface, proving static linkage.
 package main
+
+/*
+#cgo LDFLAGS: -L${SRCDIR}/../target/release -Wl,-Bstatic -lclient_rpc_auth_rs -Wl,-Bdynamic -lpthread -ldl -lm
+#include <stdlib.h>
+char *rust_anything_call(const char *name, const char *args);
+void rust_anything_free(char *ptr);
+*/
+import "C"
 
 import (
 	"bytes"
 	"encoding/json"
+	"errors"
 	"fmt"
 	"os"
-
-	pkg "rust-anything.local/client_rpc_auth_rs"
+	"reflect"
+	"unsafe"
 )
 
 type rec struct {
@@ -18,28 +27,30 @@ type rec struct {
 	Error *string           `json:"error"`
 }
 
-func str(raw json.RawMessage) string {
-	var s string
-	if err := json.Unmarshal(raw, &s); err != nil {
-		panic(err)
-	}
-	return s
+type answer struct {
+	Ok    json.RawMessage `json:"ok"`
+	Error *string         `json:"error"`
+	Panic *string         `json:"panic"`
 }
 
-func boolean(raw json.RawMessage) bool {
-	var b bool
-	if err := json.Unmarshal(raw, &b); err != nil {
+func call(name string, argsJSON string) (json.RawMessage, error) {
+	cName := C.CString(name)
+	defer C.free(unsafe.Pointer(cName))
+	cArgs := C.CString(argsJSON)
+	defer C.free(unsafe.Pointer(cArgs))
+	out := C.rust_anything_call(cName, cArgs)
+	defer C.rust_anything_free(out)
+	var a answer
+	if err := json.Unmarshal([]byte(C.GoString(out)), &a); err != nil {
 		panic(err)
 	}
-	return b
-}
-
-func integer(raw json.RawMessage) int {
-	var n int
-	if err := json.Unmarshal(raw, &n); err != nil {
-		panic(err)
+	if a.Panic != nil {
+		panic(*a.Panic)
 	}
-	return n
+	if a.Error != nil {
+		return nil, errors.New(*a.Error)
+	}
+	return a.Ok, nil
 }
 
 func main() {
@@ -56,59 +67,43 @@ func main() {
 		if err := json.Unmarshal(line, &c); err != nil {
 			panic(err)
 		}
-		var got any
-		var gerr error
-		switch c.Fn {
-		case "NewAuthFlat":
-			got = pkg.NewAuthFlat(str(c.Args[0]), boolean(c.Args[1]))
-		case "AuthRoundTripFlat":
-			got, gerr = pkg.AuthRoundTripFlat(str(c.Args[0]), str(c.Args[1]), str(c.Args[2]))
-		case "AuthRoundTripNilHeader":
-			got = pkg.AuthRoundTripNilHeader(str(c.Args[0]))
-		case "AuthRoundTripStatusCode":
-			got, gerr = pkg.AuthRoundTripStatusCode(str(c.Args[0]), str(c.Args[1]), integer(c.Args[2]))
-		default:
-			panic("unknown fn " + c.Fn)
+		var argsJSON []byte
+		argsJSON = append(argsJSON, '[')
+		for i, raw := range c.Args {
+			if i > 0 {
+				argsJSON = append(argsJSON, ',')
+			}
+			argsJSON = append(argsJSON, raw...)
 		}
+		argsJSON = append(argsJSON, ']')
+		got, gerr := call(c.Fn, string(argsJSON))
 		total++
 		if c.Error != nil {
 			if gerr != nil && gerr.Error() == *c.Error {
 				passed++
 			} else {
-				fmt.Printf("MISMATCH %s args=%s want error %q got %v %v\n", c.Fn, c.Args, *c.Error, gerr, got)
+				fmt.Printf("MISMATCH %s args=%s want error %q got err=%v ok=%s\n", c.Fn, c.Args, *c.Error, gerr, got)
 			}
 			continue
 		}
-		var want json.RawMessage = c.Ok
-		var wantStr string
-		var wantInt int
-		isInt := c.Fn == "AuthRoundTripStatusCode"
-		if isInt {
-			if err := json.Unmarshal(want, &wantInt); err != nil {
-				panic(err)
-			}
-		} else {
-			if err := json.Unmarshal(want, &wantStr); err != nil {
-				panic(err)
-			}
+		if gerr != nil {
+			fmt.Printf("MISMATCH %s args=%s unexpected error %v\n", c.Fn, c.Args, gerr)
+			continue
 		}
-		match := false
-		if isInt {
-			if gerr == nil && got.(int) == wantInt {
-				match = true
-			}
-		} else {
-			if gerr == nil && got.(string) == wantStr {
-				match = true
-			}
+		var want, actual any
+		if err := json.Unmarshal(c.Ok, &want); err != nil {
+			panic(err)
 		}
-		if match {
+		if err := json.Unmarshal(got, &actual); err != nil {
+			panic(err)
+		}
+		if reflect.DeepEqual(want, actual) {
 			passed++
 		} else {
-			fmt.Printf("MISMATCH %s args=%s want %s got %v %v\n", c.Fn, c.Args, want, gerr, got)
+			fmt.Printf("MISMATCH %s args=%s want %s got %s\n", c.Fn, c.Args, c.Ok, got)
 		}
 	}
-	fmt.Printf("ffi-proof: %d/%d recorded cases match through the cgo-linked Rust library\n", passed, total)
+	fmt.Printf("ffi-proof: %d/%d recorded cases match through the statically-linked Rust archive\n", passed, total)
 	if passed != total {
 		os.Exit(1)
 	}
