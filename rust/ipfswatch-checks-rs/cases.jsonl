@@ -1,0 +1,422 @@
+{"args":[":"],"error":"stat :: no such file or directory","fn":"IsDirectory"}
+{"args":["a"],"error":"stat a: no such file or directory","fn":"IsDirectory"}
+{"args":["日本語のテキスト"],"error":"stat 日本語のテキスト: no such file or directory","fn":"IsDirectory"}
+{"args":["a:b:c"],"error":"stat a:b:c: no such file or directory","fn":"IsDirectory"}
+{"args":["emoji 👍🏽 mix"],"error":"stat emoji 👍🏽 mix: no such file or directory","fn":"IsDirectory"}
+{"args":["./x/**/*.json"],"error":"stat ./x/**/*.json: no such file or directory","fn":"IsDirectory"}
+{"args":["a.b.c"],"error":"stat a.b.c: no such file or directory","fn":"IsDirectory"}
+{"args":["key_name-1é"],"error":"stat key_name-1é: no such file or directory","fn":"IsDirectory"}
+{"args":["tab\tseparated"],"error":"stat tab\tseparated: no such file or directory","fn":"IsDirectory"}
+{"args":["straße"],"error":"stat straße: no such file or directory","fn":"IsDirectory"}
+{"args":["src/a/b.ts"],"error":"stat src/a/b.ts: no such file or directory","fn":"IsDirectory"}
+{"args":["hello"],"error":"stat hello: no such file or directory","fn":"IsDirectory"}
+{"args":["trailing."],"error":"stat trailing.: no such file or directory","fn":"IsDirectory"}
+{"args":["﻿bomİstanbul"],"error":"stat ﻿bomİstanbul: no such file or directory","fn":"IsDirectory"}
+{"args":["hello worldHello World"],"error":"stat hello worldHello World: no such file or directory","fn":"IsDirectory"}
+{"args":["line1\nline2"],"error":"stat line1\nline2: no such file or directory","fn":"IsDirectory"}
+{"args":["a😀b😀c"],"error":"stat a😀b😀c: no such file or directory","fn":"IsDirectory"}
+{"args":["😀HELLO"],"error":"stat 😀HELLO: no such file or directory","fn":"IsDirectory"}
+{"args":["ünïcödéhello world"],"error":"stat ünïcödéhello world: no such file or directory","fn":"IsDirectory"}
+{"args":["😀"],"error":"stat 😀: no such file or directory","fn":"IsDirectory"}
+{"args":["abc"],"error":"stat abc: no such file or directory","fn":"IsDirectory"}
+{"args":["é"],"error":"stat é: no such file or directory","fn":"IsDirectory"}
+{"args":["abcemoji 👍🏽 mix"],"error":"stat abcemoji 👍🏽 mix: no such file or directory","fn":"IsDirectory"}
+{"args":["HELLO"],"error":"stat HELLO: no such file or directory","fn":"IsDirectory"}
+{"args":["Hello Worlda😀b😀c"],"error":"stat Hello Worlda😀b😀c: no such file or directory","fn":"IsDirectory"}
+{"args":["😀tab\tseparated"],"error":"stat 😀tab\tseparated: no such file or directory","fn":"IsDirectory"}
+{"args":["éa..b"],"error":"stat éa..b: no such file or directory","fn":"IsDirectory"}
+{"args":["﻿bom"],"error":"stat ﻿bom: no such file or directory","fn":"IsDirectory"}
+{"args":["ab"],"error":"stat ab: no such file or directory","fn":"IsDirectory"}
+{"args":["ΣΊΣΥΦΟΣ"],"error":"stat ΣΊΣΥΦΟΣ: no such file or directory","fn":"IsDirectory"}
+{"args":["  padded  "],"error":"stat   padded  : no such file or directory","fn":"IsDirectory"}
+{"args":["😀a..b"],"error":"stat 😀a..b: no such file or directory","fn":"IsDirectory"}
+{"args":["İstanbul"],"error":"stat İstanbul: no such file or directory","fn":"IsDirectory"}
+{"args":["src/a/b.tsabc"],"error":"stat src/a/b.tsabc: no such file or directory","fn":"IsDirectory"}
+{"args":["ns:key.path"],"error":"stat ns:key.path: no such file or directory","fn":"IsDirectory"}
+{"args":["hello world"],"error":"stat hello world: no such file or directory","fn":"IsDirectory"}
+{"args":["ünïcödé"],"error":"stat ünïcödé: no such file or directory","fn":"IsDirectory"}
+{"args":["  padded  a"],"error":"stat   padded  a: no such file or directory","fn":"IsDirectory"}
+{"args":["straße  padded  "],"error":"stat straße  padded  : no such file or directory","fn":"IsDirectory"}
+{"args":["hello{name} has {count} items"],"error":"stat hello{name} has {count} items: no such file or directory","fn":"IsDirectory"}
+{"args":["key_name-1"],"error":"stat key_name-1: no such file or directory","fn":"IsDirectory"}
+{"args":["a..b"],"error":"stat a..b: no such file or directory","fn":"IsDirectory"}
+{"args":["aünïcödé"],"error":"stat aünïcödé: no such file or directory","fn":"IsDirectory"}
+{"args":["ünïcödéline1\nline2"],"error":"stat ünïcödéline1\nline2: no such file or directory","fn":"IsDirectory"}
+{"args":["İstanbultrailing."],"error":"stat İstanbultrailing.: no such file or directory","fn":"IsDirectory"}
+{"args":[".leading"],"error":"stat .leading: no such file or directory","fn":"IsDirectory"}
+{"args":[""],"error":"stat : no such file or directory","fn":"IsDirectory"}
+{"args":["日本語のテキストstraße"],"error":"stat 日本語のテキストstraße: no such file or directory","fn":"IsDirectory"}
+{"args":["Hello World"],"error":"stat Hello World: no such file or directory","fn":"IsDirectory"}
+{"args":["a..btab\tseparated"],"error":"stat a..btab\tseparated: no such file or directory","fn":"IsDirectory"}
+{"args":["ΣΊΣΥΦΟΣns:key.path"],"error":"stat ΣΊΣΥΦΟΣns:key.path: no such file or directory","fn":"IsDirectory"}
+{"args":["{name} has {count} itemsİstanbul"],"error":"stat {name} has {count} itemsİstanbul: no such file or directory","fn":"IsDirectory"}
+{"args":["abchello"],"error":"stat abchello: no such file or directory","fn":"IsDirectory"}
+{"args":["  padded  a😀b😀c"],"error":"stat   padded  a😀b😀c: no such file or directory","fn":"IsDirectory"}
+{"args":["  padded  {name} has {count} items"],"error":"stat   padded  {name} has {count} items: no such file or directory","fn":"IsDirectory"}
+{"args":["line1\nline2key_name-1"],"error":"stat line1\nline2key_name-1: no such file or directory","fn":"IsDirectory"}
+{"args":["straße:"],"error":"stat straße:: no such file or directory","fn":"IsDirectory"}
+{"args":["😀é"],"error":"stat 😀é: no such file or directory","fn":"IsDirectory"}
+{"args":["İstanbultab\tseparated"],"error":"stat İstanbultab\tseparated: no such file or directory","fn":"IsDirectory"}
+{"args":["a.b.c{name} has {count} items"],"error":"stat a.b.c{name} has {count} items: no such file or directory","fn":"IsDirectory"}
+{"args":["  padded  ./x/**/*.json"],"error":"stat   padded  ./x/**/*.json: no such file or directory","fn":"IsDirectory"}
+{"args":["{name} has {count} items"],"error":"stat {name} has {count} items: no such file or directory","fn":"IsDirectory"}
+{"args":["a:b:c﻿bom"],"error":"stat a:b:c﻿bom: no such file or directory","fn":"IsDirectory"}
+{"args":[".leading﻿bom"],"error":"stat .leading﻿bom: no such file or directory","fn":"IsDirectory"}
+{"args":[":é"],"error":"stat :é: no such file or directory","fn":"IsDirectory"}
+{"args":["helloa.b.c"],"error":"stat helloa.b.c: no such file or directory","fn":"IsDirectory"}
+{"args":["Hello Worldemoji 👍🏽 mix"],"error":"stat Hello Worldemoji 👍🏽 mix: no such file or directory","fn":"IsDirectory"}
+{"args":["a😀b😀c😀"],"error":"stat a😀b😀c😀: no such file or directory","fn":"IsDirectory"}
+{"args":["ünïcödétrailing."],"error":"stat ünïcödétrailing.: no such file or directory","fn":"IsDirectory"}
+{"args":["a:b:csrc/a/b.ts"],"error":"stat a:b:csrc/a/b.ts: no such file or directory","fn":"IsDirectory"}
+{"args":["ns:key.pathHELLO"],"error":"stat ns:key.pathHELLO: no such file or directory","fn":"IsDirectory"}
+{"args":["abctab\tseparated"],"error":"stat abctab\tseparated: no such file or directory","fn":"IsDirectory"}
+{"args":["a..bünïcödé"],"error":"stat a..bünïcödé: no such file or directory","fn":"IsDirectory"}
+{"args":["a😀b😀ca😀b😀c"],"error":"stat a😀b😀ca😀b😀c: no such file or directory","fn":"IsDirectory"}
+{"args":["ünïcödéemoji 👍🏽 mix"],"error":"stat ünïcödéemoji 👍🏽 mix: no such file or directory","fn":"IsDirectory"}
+{"args":["ns:key.pathtab\tseparated"],"error":"stat ns:key.pathtab\tseparated: no such file or directory","fn":"IsDirectory"}
+{"args":["hello worldline1\nline2"],"error":"stat hello worldline1\nline2: no such file or directory","fn":"IsDirectory"}
+{"args":[":line1\nline2"],"error":"stat :line1\nline2: no such file or directory","fn":"IsDirectory"}
+{"args":["ünïcödé{name} has {count} items"],"error":"stat ünïcödé{name} has {count} items: no such file or directory","fn":"IsDirectory"}
+{"args":["İstanbul{name} has {count} items"],"error":"stat İstanbul{name} has {count} items: no such file or directory","fn":"IsDirectory"}
+{"args":["Hello WorldHello World"],"error":"stat Hello WorldHello World: no such file or directory","fn":"IsDirectory"}
+{"args":["HELLOa:b:c"],"error":"stat HELLOa:b:c: no such file or directory","fn":"IsDirectory"}
+{"args":["a:b:cHELLO"],"error":"stat a:b:cHELLO: no such file or directory","fn":"IsDirectory"}
+{"args":["﻿boma😀b😀c"],"error":"stat ﻿boma😀b😀c: no such file or directory","fn":"IsDirectory"}
+{"args":["😀  padded  "],"error":"stat 😀  padded  : no such file or directory","fn":"IsDirectory"}
+{"args":["Hello Worldtrailing."],"error":"stat Hello Worldtrailing.: no such file or directory","fn":"IsDirectory"}
+{"args":["src/a/b.ts./x/**/*.json"],"error":"stat src/a/b.ts./x/**/*.json: no such file or directory","fn":"IsDirectory"}
+{"args":["straßeemoji 👍🏽 mix"],"error":"stat straßeemoji 👍🏽 mix: no such file or directory","fn":"IsDirectory"}
+{"args":["key_name-1.leading"],"error":"stat key_name-1.leading: no such file or directory","fn":"IsDirectory"}
+{"args":["é  padded  "],"error":"stat é  padded  : no such file or directory","fn":"IsDirectory"}
+{"args":["helloHello World"],"error":"stat helloHello World: no such file or directory","fn":"IsDirectory"}
+{"args":["a.b.ckey_name-1"],"error":"stat a.b.ckey_name-1: no such file or directory","fn":"IsDirectory"}
+{"args":["😀ΣΊΣΥΦΟΣ"],"error":"stat 😀ΣΊΣΥΦΟΣ: no such file or directory","fn":"IsDirectory"}
+{"args":["ΣΊΣΥΦΟΣ.leading"],"error":"stat ΣΊΣΥΦΟΣ.leading: no such file or directory","fn":"IsDirectory"}
+{"args":["src/a/b.ts﻿bom"],"error":"stat src/a/b.ts﻿bom: no such file or directory","fn":"IsDirectory"}
+{"args":["abΣΊΣΥΦΟΣ"],"error":"stat abΣΊΣΥΦΟΣ: no such file or directory","fn":"IsDirectory"}
+{"args":[":😀"],"error":"stat :😀: no such file or directory","fn":"IsDirectory"}
+{"args":["İstanbula"],"error":"stat İstanbula: no such file or directory","fn":"IsDirectory"}
+{"args":["abemoji 👍🏽 mix"],"error":"stat abemoji 👍🏽 mix: no such file or directory","fn":"IsDirectory"}
+{"args":["a..bemoji 👍🏽 mix"],"error":"stat a..bemoji 👍🏽 mix: no such file or directory","fn":"IsDirectory"}
+{"args":["éab"],"error":"stat éab: no such file or directory","fn":"IsDirectory"}
+{"args":["emoji 👍🏽 mixa..b"],"error":"stat emoji 👍🏽 mixa..b: no such file or directory","fn":"IsDirectory"}
+{"args":["日本語のテキストHello World"],"error":"stat 日本語のテキストHello World: no such file or directory","fn":"IsDirectory"}
+{"args":["hello world  padded  "],"error":"stat hello world  padded  : no such file or directory","fn":"IsDirectory"}
+{"args":["key_name-1trailing."],"error":"stat key_name-1trailing.: no such file or directory","fn":"IsDirectory"}
+{"args":["trailing.  padded  "],"error":"stat trailing.  padded  : no such file or directory","fn":"IsDirectory"}
+{"args":["src/a/b.tskey_name-1"],"error":"stat src/a/b.tskey_name-1: no such file or directory","fn":"IsDirectory"}
+{"args":["straßetrailing."],"error":"stat straßetrailing.: no such file or directory","fn":"IsDirectory"}
+{"args":["a😀b😀cİstanbul"],"error":"stat a😀b😀cİstanbul: no such file or directory","fn":"IsDirectory"}
+{"args":["src/a/b.tstrailing."],"error":"stat src/a/b.tstrailing.: no such file or directory","fn":"IsDirectory"}
+{"args":[":abc"],"error":"stat :abc: no such file or directory","fn":"IsDirectory"}
+{"args":["hello worldİstanbul"],"error":"stat hello worldİstanbul: no such file or directory","fn":"IsDirectory"}
+{"args":["a😀b😀c  padded  "],"error":"stat a😀b😀c  padded  : no such file or directory","fn":"IsDirectory"}
+{"args":["ΣΊΣΥΦΟΣhello"],"error":"stat ΣΊΣΥΦΟΣhello: no such file or directory","fn":"IsDirectory"}
+{"args":["straßea"],"error":"stat straßea: no such file or directory","fn":"IsDirectory"}
+{"args":["a.b.cΣΊΣΥΦΟΣ"],"error":"stat a.b.cΣΊΣΥΦΟΣ: no such file or directory","fn":"IsDirectory"}
+{"args":["hello:"],"error":"stat hello:: no such file or directory","fn":"IsDirectory"}
+{"args":["emoji 👍🏽 mixns:key.path"],"error":"stat emoji 👍🏽 mixns:key.path: no such file or directory","fn":"IsDirectory"}
+{"args":[":./x/**/*.json"],"error":"stat :./x/**/*.json: no such file or directory","fn":"IsDirectory"}
+{"args":["HELLOa😀b😀c"],"error":"stat HELLOa😀b😀c: no such file or directory","fn":"IsDirectory"}
+{"args":["a:b:chello"],"error":"stat a:b:chello: no such file or directory","fn":"IsDirectory"}
+{"args":["日本語のテキストhello"],"error":"stat 日本語のテキストhello: no such file or directory","fn":"IsDirectory"}
+{"args":[".leadingkey_name-1"],"error":"stat .leadingkey_name-1: no such file or directory","fn":"IsDirectory"}
+{"args":["éa.b.c"],"error":"stat éa.b.c: no such file or directory","fn":"IsDirectory"}
+{"args":["src/a/b.tsHello World"],"error":"stat src/a/b.tsHello World: no such file or directory","fn":"IsDirectory"}
+{"args":["ΣΊΣΥΦΟΣHello World"],"error":"stat ΣΊΣΥΦΟΣHello World: no such file or directory","fn":"IsDirectory"}
+{"args":["日本語のテキストemoji 👍🏽 mix"],"error":"stat 日本語のテキストemoji 👍🏽 mix: no such file or directory","fn":"IsDirectory"}
+{"args":["tab\tseparated日本語のテキスト"],"error":"stat tab\tseparated日本語のテキスト: no such file or directory","fn":"IsDirectory"}
+{"args":["😀key_name-1"],"error":"stat 😀key_name-1: no such file or directory","fn":"IsDirectory"}
+{"args":["ΣΊΣΥΦΟΣa"],"error":"stat ΣΊΣΥΦΟΣa: no such file or directory","fn":"IsDirectory"}
+{"args":["hello worldé"],"error":"stat hello worldé: no such file or directory","fn":"IsDirectory"}
+{"args":["a..bé"],"error":"stat a..bé: no such file or directory","fn":"IsDirectory"}
+{"args":["a..bhello world"],"error":"stat a..bhello world: no such file or directory","fn":"IsDirectory"}
+{"args":["﻿bomhello"],"error":"stat ﻿bomhello: no such file or directory","fn":"IsDirectory"}
+{"args":[".leading{name} has {count} items"],"error":"stat .leading{name} has {count} items: no such file or directory","fn":"IsDirectory"}
+{"args":[".leadinghello"],"error":"stat .leadinghello: no such file or directory","fn":"IsDirectory"}
+{"args":["a:b:cab"],"error":"stat a:b:cab: no such file or directory","fn":"IsDirectory"}
+{"args":["tab\tseparatedünïcödé"],"error":"stat tab\tseparatedünïcödé: no such file or directory","fn":"IsDirectory"}
+{"args":["hello worlda"],"error":"stat hello worlda: no such file or directory","fn":"IsDirectory"}
+{"args":[":İstanbul"],"error":"stat :İstanbul: no such file or directory","fn":"IsDirectory"}
+{"args":["abünïcödé"],"error":"stat abünïcödé: no such file or directory","fn":"IsDirectory"}
+{"args":["hello world:"],"error":"stat hello world:: no such file or directory","fn":"IsDirectory"}
+{"args":["HELLOhello world"],"error":"stat HELLOhello world: no such file or directory","fn":"IsDirectory"}
+{"args":["﻿bomstraße"],"error":"stat ﻿bomstraße: no such file or directory","fn":"IsDirectory"}
+{"args":["﻿bomhello world"],"error":"stat ﻿bomhello world: no such file or directory","fn":"IsDirectory"}
+{"args":["emoji 👍🏽 mixa"],"error":"stat emoji 👍🏽 mixa: no such file or directory","fn":"IsDirectory"}
+{"args":["abcünïcödé"],"error":"stat abcünïcödé: no such file or directory","fn":"IsDirectory"}
+{"args":["😀:"],"error":"stat 😀:: no such file or directory","fn":"IsDirectory"}
+{"args":["😀a.b.c"],"error":"stat 😀a.b.c: no such file or directory","fn":"IsDirectory"}
+{"args":["trailing.abc"],"error":"stat trailing.abc: no such file or directory","fn":"IsDirectory"}
+{"args":["emoji 👍🏽 mixΣΊΣΥΦΟΣ"],"error":"stat emoji 👍🏽 mixΣΊΣΥΦΟΣ: no such file or directory","fn":"IsDirectory"}
+{"args":["  padded  src/a/b.ts"],"error":"stat   padded  src/a/b.ts: no such file or directory","fn":"IsDirectory"}
+{"args":["﻿bomΣΊΣΥΦΟΣ"],"error":"stat ﻿bomΣΊΣΥΦΟΣ: no such file or directory","fn":"IsDirectory"}
+{"args":["tab\tseparated./x/**/*.json"],"error":"stat tab\tseparated./x/**/*.json: no such file or directory","fn":"IsDirectory"}
+{"args":["key_name-1  padded  "],"error":"stat key_name-1  padded  : no such file or directory","fn":"IsDirectory"}
+{"args":["abhello world"],"error":"stat abhello world: no such file or directory","fn":"IsDirectory"}
+{"args":["Hello World{name} has {count} items"],"error":"stat Hello World{name} has {count} items: no such file or directory","fn":"IsDirectory"}
+{"args":["a.b.chello world"],"error":"stat a.b.chello world: no such file or directory","fn":"IsDirectory"}
+{"args":["straße﻿bom"],"error":"stat straße﻿bom: no such file or directory","fn":"IsDirectory"}
+{"args":["hello worldabc"],"error":"stat hello worldabc: no such file or directory","fn":"IsDirectory"}
+{"args":["trailing.ns:key.path"],"error":"stat trailing.ns:key.path: no such file or directory","fn":"IsDirectory"}
+{"args":["😀a"],"error":"stat 😀a: no such file or directory","fn":"IsDirectory"}
+{"args":["﻿bomline1\nline2"],"error":"stat ﻿bomline1\nline2: no such file or directory","fn":"IsDirectory"}
+{"args":["{name} has {count} itemsΣΊΣΥΦΟΣ"],"error":"stat {name} has {count} itemsΣΊΣΥΦΟΣ: no such file or directory","fn":"IsDirectory"}
+{"args":["line1\nline2ns:key.path"],"error":"stat line1\nline2ns:key.path: no such file or directory","fn":"IsDirectory"}
+{"args":["straße.leading"],"error":"stat straße.leading: no such file or directory","fn":"IsDirectory"}
+{"args":["a😀b😀c﻿bom"],"error":"stat a😀b😀c﻿bom: no such file or directory","fn":"IsDirectory"}
+{"args":["line1\nline2Hello World"],"error":"stat line1\nline2Hello World: no such file or directory","fn":"IsDirectory"}
+{"args":["😀emoji 👍🏽 mix"],"error":"stat 😀emoji 👍🏽 mix: no such file or directory","fn":"IsDirectory"}
+{"args":["😀.leading"],"error":"stat 😀.leading: no such file or directory","fn":"IsDirectory"}
+{"args":["ΣΊΣΥΦΟΣhello world"],"error":"stat ΣΊΣΥΦΟΣhello world: no such file or directory","fn":"IsDirectory"}
+{"args":["a.b.c  padded  "],"error":"stat a.b.c  padded  : no such file or directory","fn":"IsDirectory"}
+{"args":["a:b:ca..b"],"error":"stat a:b:ca..b: no such file or directory","fn":"IsDirectory"}
+{"args":["éünïcödé"],"error":"stat éünïcödé: no such file or directory","fn":"IsDirectory"}
+{"args":["a.b.c😀"],"error":"stat a.b.c😀: no such file or directory","fn":"IsDirectory"}
+{"args":["emoji 👍🏽 mixstraße"],"error":"stat emoji 👍🏽 mixstraße: no such file or directory","fn":"IsDirectory"}
+{"args":["a:b:chello world"],"error":"stat a:b:chello world: no such file or directory","fn":"IsDirectory"}
+{"args":["a.b.c./x/**/*.json"],"error":"stat a.b.c./x/**/*.json: no such file or directory","fn":"IsDirectory"}
+{"args":["abc{name} has {count} items"],"error":"stat abc{name} has {count} items: no such file or directory","fn":"IsDirectory"}
+{"args":["helloHELLO"],"error":"stat helloHELLO: no such file or directory","fn":"IsDirectory"}
+{"args":["{name} has {count} itemskey_name-1"],"error":"stat {name} has {count} itemskey_name-1: no such file or directory","fn":"IsDirectory"}
+{"args":["a.b.cstraße"],"error":"stat a.b.cstraße: no such file or directory","fn":"IsDirectory"}
+{"args":["  padded  key_name-1"],"error":"stat   padded  key_name-1: no such file or directory","fn":"IsDirectory"}
+{"args":["hello worlda.b.c"],"error":"stat hello worlda.b.c: no such file or directory","fn":"IsDirectory"}
+{"args":[":Hello World"],"error":"stat :Hello World: no such file or directory","fn":"IsDirectory"}
+{"args":["éhello"],"error":"stat éhello: no such file or directory","fn":"IsDirectory"}
+{"args":[".leading.leading"],"error":"stat .leading.leading: no such file or directory","fn":"IsDirectory"}
+{"args":["tab\tseparateda..b"],"error":"stat tab\tseparateda..b: no such file or directory","fn":"IsDirectory"}
+{"args":["src/a/b.tsab"],"error":"stat src/a/b.tsab: no such file or directory","fn":"IsDirectory"}
+{"args":["aa..b"],"error":"stat aa..b: no such file or directory","fn":"IsDirectory"}
+{"args":["İstanbul:"],"error":"stat İstanbul:: no such file or directory","fn":"IsDirectory"}
+{"args":["a.b.ca..b"],"error":"stat a.b.ca..b: no such file or directory","fn":"IsDirectory"}
+{"args":["a..babc"],"error":"stat a..babc: no such file or directory","fn":"IsDirectory"}
+{"args":["😀日本語のテキスト"],"error":"stat 😀日本語のテキスト: no such file or directory","fn":"IsDirectory"}
+{"args":["key_name-1straße"],"error":"stat key_name-1straße: no such file or directory","fn":"IsDirectory"}
+{"args":["src/a/b.tsİstanbul"],"error":"stat src/a/b.tsİstanbul: no such file or directory","fn":"IsDirectory"}
+{"args":["HELLOkey_name-1"],"error":"stat HELLOkey_name-1: no such file or directory","fn":"IsDirectory"}
+{"args":["ünïcödéhello"],"error":"stat ünïcödéhello: no such file or directory","fn":"IsDirectory"}
+{"args":["ünïcödéHello World"],"error":"stat ünïcödéHello World: no such file or directory","fn":"IsDirectory"}
+{"args":["éa😀b😀c"],"error":"stat éa😀b😀c: no such file or directory","fn":"IsDirectory"}
+{"args":["héllo wörld"],"error":"stat héllo wörld: no such file or directory","fn":"IsDirectory"}
+{"args":["👍🏽 thumbs"],"error":"stat 👍🏽 thumbs: no such file or directory","fn":"IsDirectory"}
+{"args":["日本語"],"error":"stat 日本語: no such file or directory","fn":"IsDirectory"}
+{"args":["ılık ırmak"],"error":"stat ılık ırmak: no such file or directory","fn":"IsDirectory"}
+{"args":["👨‍👩‍👧 family"],"error":"stat 👨‍👩‍👧 family: no such file or directory","fn":"IsDirectory"}
+{"args":["a b"],"error":"stat a b: no such file or directory","fn":"IsDirectory"}
+{"args":["a😀b"],"error":"stat a😀b: no such file or directory","fn":"IsDirectory"}
+{"args":["a²b x½ y①"],"error":"stat a²b x½ y①: no such file or directory","fn":"IsDirectory"}
+{"args":["aⅠb Ⅻ"],"error":"stat aⅠb Ⅻ: no such file or directory","fn":"IsDirectory"}
+{"args":["a𐐀b 𝐀bc"],"error":"stat a𐐀b 𝐀bc: no such file or directory","fn":"IsDirectory"}
+{"args":["कि ٣٤"],"error":"stat कि ٣٤: no such file or directory","fn":"IsDirectory"}
+{"args":["HELLO"],"fn":"IsHidden","ok":false}
+{"args":["{name} has {count} items"],"fn":"IsHidden","ok":false}
+{"args":["straßeİstanbul"],"fn":"IsHidden","ok":false}
+{"args":["line1\nline2"],"fn":"IsHidden","ok":false}
+{"args":[":"],"fn":"IsHidden","ok":false}
+{"args":["ünïcödé./x/**/*.json"],"fn":"IsHidden","ok":false}
+{"args":["emoji 👍🏽 mixab"],"fn":"IsHidden","ok":false}
+{"args":[".leading"],"fn":"IsHidden","ok":true}
+{"args":["abc"],"fn":"IsHidden","ok":false}
+{"args":["hello"],"fn":"IsHidden","ok":false}
+{"args":["tab\tseparated"],"fn":"IsHidden","ok":false}
+{"args":["  padded  "],"fn":"IsHidden","ok":false}
+{"args":[""],"fn":"IsHidden","ok":false}
+{"args":["İstanbul"],"fn":"IsHidden","ok":false}
+{"args":["ΣΊΣΥΦΟΣ"],"fn":"IsHidden","ok":false}
+{"args":["aabc"],"fn":"IsHidden","ok":false}
+{"args":["ab.leading"],"fn":"IsHidden","ok":false}
+{"args":["{name} has {count} itemskey_name-1"],"fn":"IsHidden","ok":false}
+{"args":["./x/**/*.json"],"fn":"IsHidden","ok":false}
+{"args":["😀"],"fn":"IsHidden","ok":false}
+{"args":["a:b:c"],"fn":"IsHidden","ok":false}
+{"args":["key_name-1"],"fn":"IsHidden","ok":false}
+{"args":["日本語のテキストab"],"fn":"IsHidden","ok":false}
+{"args":["é"],"fn":"IsHidden","ok":false}
+{"args":["ns:key.path"],"fn":"IsHidden","ok":false}
+{"args":["trailing."],"fn":"IsHidden","ok":false}
+{"args":["emoji 👍🏽 mix"],"fn":"IsHidden","ok":false}
+{"args":[".leadingtab\tseparated"],"fn":"IsHidden","ok":true}
+{"args":["ünïcödé"],"fn":"IsHidden","ok":false}
+{"args":["line1\nline2:"],"fn":"IsHidden","ok":false}
+{"args":["日本語のテキスト"],"fn":"IsHidden","ok":false}
+{"args":["helloΣΊΣΥΦΟΣ"],"fn":"IsHidden","ok":false}
+{"args":["日本語のテキストa..b"],"fn":"IsHidden","ok":false}
+{"args":["Hello Worldkey_name-1"],"fn":"IsHidden","ok":false}
+{"args":["hello world"],"fn":"IsHidden","ok":false}
+{"args":["./x/**/*.json{name} has {count} items"],"fn":"IsHidden","ok":false}
+{"args":["Hello World"],"fn":"IsHidden","ok":false}
+{"args":["﻿bom"],"fn":"IsHidden","ok":false}
+{"args":["a"],"fn":"IsHidden","ok":false}
+{"args":["straße"],"fn":"IsHidden","ok":false}
+{"args":["İstanbulHELLO"],"fn":"IsHidden","ok":false}
+{"args":["a😀b😀ca:b:c"],"fn":"IsHidden","ok":false}
+{"args":["./x/**/*.jsonsrc/a/b.ts"],"fn":"IsHidden","ok":false}
+{"args":["ünïcödéemoji 👍🏽 mix"],"fn":"IsHidden","ok":false}
+{"args":["hello worldhello"],"fn":"IsHidden","ok":false}
+{"args":["a..b"],"fn":"IsHidden","ok":false}
+{"args":["tab\tseparatedsrc/a/b.ts"],"fn":"IsHidden","ok":false}
+{"args":["İstanbulstraße"],"fn":"IsHidden","ok":false}
+{"args":["abünïcödé"],"fn":"IsHidden","ok":false}
+{"args":["straße./x/**/*.json"],"fn":"IsHidden","ok":false}
+{"args":["key_name-1日本語のテキスト"],"fn":"IsHidden","ok":false}
+{"args":["key_name-1hello"],"fn":"IsHidden","ok":false}
+{"args":["key_name-1line1\nline2"],"fn":"IsHidden","ok":false}
+{"args":["ab"],"fn":"IsHidden","ok":false}
+{"args":["./x/**/*.json﻿bom"],"fn":"IsHidden","ok":false}
+{"args":[":tab\tseparated"],"fn":"IsHidden","ok":false}
+{"args":["emoji 👍🏽 mixİstanbul"],"fn":"IsHidden","ok":false}
+{"args":["HELLO.leading"],"fn":"IsHidden","ok":false}
+{"args":["src/a/b.ts"],"fn":"IsHidden","ok":false}
+{"args":["a.b.c"],"fn":"IsHidden","ok":false}
+{"args":["a😀b😀c"],"fn":"IsHidden","ok":false}
+{"args":["tab\tseparatedİstanbul"],"fn":"IsHidden","ok":false}
+{"args":["a.b.cΣΊΣΥΦΟΣ"],"fn":"IsHidden","ok":false}
+{"args":["emoji 👍🏽 mix  padded  "],"fn":"IsHidden","ok":false}
+{"args":[":line1\nline2"],"fn":"IsHidden","ok":false}
+{"args":[":日本語のテキスト"],"fn":"IsHidden","ok":false}
+{"args":["line1\nline2é"],"fn":"IsHidden","ok":false}
+{"args":["aΣΊΣΥΦΟΣ"],"fn":"IsHidden","ok":false}
+{"args":["😀ns:key.path"],"fn":"IsHidden","ok":false}
+{"args":["trailing.😀"],"fn":"IsHidden","ok":false}
+{"args":[".leadingemoji 👍🏽 mix"],"fn":"IsHidden","ok":true}
+{"args":["a..babc"],"fn":"IsHidden","ok":false}
+{"args":["hello world{name} has {count} items"],"fn":"IsHidden","ok":false}
+{"args":["abchello world"],"fn":"IsHidden","ok":false}
+{"args":["trailing.emoji 👍🏽 mix"],"fn":"IsHidden","ok":false}
+{"args":["a..b😀"],"fn":"IsHidden","ok":false}
+{"args":["ns:key.pathabc"],"fn":"IsHidden","ok":false}
+{"args":["Hello Worldtab\tseparated"],"fn":"IsHidden","ok":false}
+{"args":["ünïcödé.leading"],"fn":"IsHidden","ok":false}
+{"args":["ab:"],"fn":"IsHidden","ok":false}
+{"args":["日本語のテキストİstanbul"],"fn":"IsHidden","ok":false}
+{"args":["helloa..b"],"fn":"IsHidden","ok":false}
+{"args":["  padded  trailing."],"fn":"IsHidden","ok":false}
+{"args":["{name} has {count} itemsstraße"],"fn":"IsHidden","ok":false}
+{"args":["hellostraße"],"fn":"IsHidden","ok":false}
+{"args":["line1\nline2a"],"fn":"IsHidden","ok":false}
+{"args":["hello worlda..b"],"fn":"IsHidden","ok":false}
+{"args":["hello.leading"],"fn":"IsHidden","ok":false}
+{"args":["ab😀"],"fn":"IsHidden","ok":false}
+{"args":["ΣΊΣΥΦΟΣa..b"],"fn":"IsHidden","ok":false}
+{"args":["line1\nline2hello world"],"fn":"IsHidden","ok":false}
+{"args":["key_name-1abc"],"fn":"IsHidden","ok":false}
+{"args":["a😀b😀c{name} has {count} items"],"fn":"IsHidden","ok":false}
+{"args":["aHELLO"],"fn":"IsHidden","ok":false}
+{"args":["😀trailing."],"fn":"IsHidden","ok":false}
+{"args":["key_name-1trailing."],"fn":"IsHidden","ok":false}
+{"args":["a:b:c😀"],"fn":"IsHidden","ok":false}
+{"args":["éa"],"fn":"IsHidden","ok":false}
+{"args":["a..b.leading"],"fn":"IsHidden","ok":false}
+{"args":["trailing.abc"],"fn":"IsHidden","ok":false}
+{"args":["HELLO  padded  "],"fn":"IsHidden","ok":false}
+{"args":["HELLOa..b"],"fn":"IsHidden","ok":false}
+{"args":["a..b日本語のテキスト"],"fn":"IsHidden","ok":false}
+{"args":["Hello Worlda:b:c"],"fn":"IsHidden","ok":false}
+{"args":["./x/**/*.jsonns:key.path"],"fn":"IsHidden","ok":false}
+{"args":["a:b:cİstanbul"],"fn":"IsHidden","ok":false}
+{"args":["﻿bom😀"],"fn":"IsHidden","ok":false}
+{"args":["hello world﻿bom"],"fn":"IsHidden","ok":false}
+{"args":[".leadingabc"],"fn":"IsHidden","ok":true}
+{"args":[".leading:"],"fn":"IsHidden","ok":true}
+{"args":["key_name-1a..b"],"fn":"IsHidden","ok":false}
+{"args":["HELLOab"],"fn":"IsHidden","ok":false}
+{"args":["😀a"],"fn":"IsHidden","ok":false}
+{"args":[".leadinghello world"],"fn":"IsHidden","ok":true}
+{"args":[":a..b"],"fn":"IsHidden","ok":false}
+{"args":["trailing.:"],"fn":"IsHidden","ok":false}
+{"args":["line1\nline2hello"],"fn":"IsHidden","ok":false}
+{"args":["trailing.İstanbul"],"fn":"IsHidden","ok":false}
+{"args":["hellosrc/a/b.ts"],"fn":"IsHidden","ok":false}
+{"args":["abctab\tseparated"],"fn":"IsHidden","ok":false}
+{"args":["tab\tseparateda"],"fn":"IsHidden","ok":false}
+{"args":["atrailing."],"fn":"IsHidden","ok":false}
+{"args":["ΣΊΣΥΦΟΣa"],"fn":"IsHidden","ok":false}
+{"args":["hello world:"],"fn":"IsHidden","ok":false}
+{"args":["a:b:cemoji 👍🏽 mix"],"fn":"IsHidden","ok":false}
+{"args":["abckey_name-1"],"fn":"IsHidden","ok":false}
+{"args":["key_name-1a"],"fn":"IsHidden","ok":false}
+{"args":["﻿bomns:key.path"],"fn":"IsHidden","ok":false}
+{"args":["abhello world"],"fn":"IsHidden","ok":false}
+{"args":["./x/**/*.json  padded  "],"fn":"IsHidden","ok":false}
+{"args":["straßetab\tseparated"],"fn":"IsHidden","ok":false}
+{"args":["{name} has {count} itemshello world"],"fn":"IsHidden","ok":false}
+{"args":["Hello WorldHello World"],"fn":"IsHidden","ok":false}
+{"args":["tab\tseparateda..b"],"fn":"IsHidden","ok":false}
+{"args":["ns:key.pathkey_name-1"],"fn":"IsHidden","ok":false}
+{"args":["src/a/b.tsns:key.path"],"fn":"IsHidden","ok":false}
+{"args":["a..bline1\nline2"],"fn":"IsHidden","ok":false}
+{"args":["hello worldab"],"fn":"IsHidden","ok":false}
+{"args":["﻿bomline1\nline2"],"fn":"IsHidden","ok":false}
+{"args":["aa😀b😀c"],"fn":"IsHidden","ok":false}
+{"args":["helloline1\nline2"],"fn":"IsHidden","ok":false}
+{"args":["ΣΊΣΥΦΟΣHELLO"],"fn":"IsHidden","ok":false}
+{"args":["{name} has {count} items😀"],"fn":"IsHidden","ok":false}
+{"args":["a.b.cİstanbul"],"fn":"IsHidden","ok":false}
+{"args":["emoji 👍🏽 mixstraße"],"fn":"IsHidden","ok":false}
+{"args":["ΣΊΣΥΦΟΣ日本語のテキスト"],"fn":"IsHidden","ok":false}
+{"args":["日本語のテキストkey_name-1"],"fn":"IsHidden","ok":false}
+{"args":["line1\nline2line1\nline2"],"fn":"IsHidden","ok":false}
+{"args":[".leading{name} has {count} items"],"fn":"IsHidden","ok":true}
+{"args":["éhello"],"fn":"IsHidden","ok":false}
+{"args":["a:b:cHELLO"],"fn":"IsHidden","ok":false}
+{"args":["İstanbul./x/**/*.json"],"fn":"IsHidden","ok":false}
+{"args":["Hello Worldtrailing."],"fn":"IsHidden","ok":false}
+{"args":["./x/**/*.jsona..b"],"fn":"IsHidden","ok":false}
+{"args":["line1\nline2tab\tseparated"],"fn":"IsHidden","ok":false}
+{"args":["trailing.{name} has {count} items"],"fn":"IsHidden","ok":false}
+{"args":["./x/**/*.jsonünïcödé"],"fn":"IsHidden","ok":false}
+{"args":["a:b:c:"],"fn":"IsHidden","ok":false}
+{"args":["abhello"],"fn":"IsHidden","ok":false}
+{"args":["emoji 👍🏽 mixns:key.path"],"fn":"IsHidden","ok":false}
+{"args":["key_name-1  padded  "],"fn":"IsHidden","ok":false}
+{"args":["  padded  straße"],"fn":"IsHidden","ok":false}
+{"args":["a..b{name} has {count} items"],"fn":"IsHidden","ok":false}
+{"args":["ΣΊΣΥΦΟΣline1\nline2"],"fn":"IsHidden","ok":false}
+{"args":["a:b:cabc"],"fn":"IsHidden","ok":false}
+{"args":["aé"],"fn":"IsHidden","ok":false}
+{"args":["ns:key.pathé"],"fn":"IsHidden","ok":false}
+{"args":["a:b:ca😀b😀c"],"fn":"IsHidden","ok":false}
+{"args":["emoji 👍🏽 mixhello"],"fn":"IsHidden","ok":false}
+{"args":["abc./x/**/*.json"],"fn":"IsHidden","ok":false}
+{"args":["  padded  İstanbul"],"fn":"IsHidden","ok":false}
+{"args":["Hello WorldHELLO"],"fn":"IsHidden","ok":false}
+{"args":["a﻿bom"],"fn":"IsHidden","ok":false}
+{"args":["Hello World{name} has {count} items"],"fn":"IsHidden","ok":false}
+{"args":["日本語のテキストabc"],"fn":"IsHidden","ok":false}
+{"args":["﻿bomabc"],"fn":"IsHidden","ok":false}
+{"args":["aba:b:c"],"fn":"IsHidden","ok":false}
+{"args":["emoji 👍🏽 mix日本語のテキスト"],"fn":"IsHidden","ok":false}
+{"args":["ns:key.pathhello"],"fn":"IsHidden","ok":false}
+{"args":["﻿bom  padded  "],"fn":"IsHidden","ok":false}
+{"args":["./x/**/*.jsoné"],"fn":"IsHidden","ok":false}
+{"args":["straßeHELLO"],"fn":"IsHidden","ok":false}
+{"args":["./x/**/*.jsonkey_name-1"],"fn":"IsHidden","ok":false}
+{"args":["  padded  a..b"],"fn":"IsHidden","ok":false}
+{"args":["a.b.c😀"],"fn":"IsHidden","ok":false}
+{"args":["src/a/b.tshello world"],"fn":"IsHidden","ok":false}
+{"args":["key_name-1a.b.c"],"fn":"IsHidden","ok":false}
+{"args":["hello worldemoji 👍🏽 mix"],"fn":"IsHidden","ok":false}
+{"args":["tab\tseparateda.b.c"],"fn":"IsHidden","ok":false}
+{"args":["abΣΊΣΥΦΟΣ"],"fn":"IsHidden","ok":false}
+{"args":["😀:"],"fn":"IsHidden","ok":false}
+{"args":["HELLOa.b.c"],"fn":"IsHidden","ok":false}
+{"args":["éns:key.path"],"fn":"IsHidden","ok":false}
+{"args":["Hello Worldİstanbul"],"fn":"IsHidden","ok":false}
+{"args":[".leadingkey_name-1"],"fn":"IsHidden","ok":true}
+{"args":[".leadinga..b"],"fn":"IsHidden","ok":true}
+{"args":[".leadinga"],"fn":"IsHidden","ok":true}
+{"args":["abé"],"fn":"IsHidden","ok":false}
+{"args":["ΣΊΣΥΦΟΣünïcödé"],"fn":"IsHidden","ok":false}
+{"args":["abİstanbul"],"fn":"IsHidden","ok":false}
+{"args":["héllo wörld"],"fn":"IsHidden","ok":false}
+{"args":["👍🏽 thumbs"],"fn":"IsHidden","ok":false}
+{"args":["日本語"],"fn":"IsHidden","ok":false}
+{"args":["ılık ırmak"],"fn":"IsHidden","ok":false}
+{"args":["👨‍👩‍👧 family"],"fn":"IsHidden","ok":false}
+{"args":["a b"],"fn":"IsHidden","ok":false}
+{"args":["a😀b"],"fn":"IsHidden","ok":false}
+{"args":["a²b x½ y①"],"fn":"IsHidden","ok":false}
+{"args":["aⅠb Ⅻ"],"fn":"IsHidden","ok":false}
+{"args":["a𐐀b 𝐀bc"],"fn":"IsHidden","ok":false}
+{"args":["कि ٣٤"],"fn":"IsHidden","ok":false}

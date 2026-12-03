@@ -1,0 +1,54 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/work/kubo-upstream",
+  "unit": "rust/oracles/ipfswatch-checks/checks.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "ipfswatch-checks-rs",
+  "exports": [
+    {
+      "name": "IsDirectory",
+      "file": "rust/oracles/ipfswatch-checks/checks.go",
+      "line": 12,
+      "params": [
+        {
+          "name": "path",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool, error)",
+      "prototype": "func IsDirectory(path string) (bool, error)"
+    },
+    {
+      "name": "IsHidden",
+      "file": "rust/oracles/ipfswatch-checks/checks.go",
+      "line": 21,
+      "params": [
+        {
+          "name": "path",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func IsHidden(path string) bool"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}
