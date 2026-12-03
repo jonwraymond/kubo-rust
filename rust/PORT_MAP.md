@@ -11,26 +11,25 @@ harness on 2026-11-23.
 | `core/commands/keyencode` (KeyEncoderFromString, peer.ToCid, mbase) | `keyencode-rs` | 1219 | **gated, 1219/1219** | FFI/cgo | Verified via a standalone Go wrapper (pinned transitive deps). Test-only surface: `kubo key` has no `encode` subcommand in v0.43.1, so no front-door wiring. |
 | `mbase` (multibase encode/decode/transcode) | `mbase-rs` | 313 | **gated, 313/313, wired live** | FFI/cgo | Wired into `rust/app` front door; `multibase` command routes to Rust. |
 | `version` (Get UserAgent/Version) | `version-rs` | 213 | **gated, 213/213, wired live** | FFI/cgo | Wired into `rust/app` front door; `version` command routes to Rust. |
-| `fsutil` (file utils) | `fsutil-rs` | 639 | gated* | napi→FFI (needs re-verify) | *Originally gated through the vacuous NAPI harness; needs the real FFI diff re-run like repo-common. |
-| `shutdown` | `shutdown-rs` | 2 | gated* | napi→FFI (needs re-verify) | Same caveat as fsutil. |
-| `fd` | `fd-rs` | 1 | gated* | napi→FFI (needs re- PORT) | Same caveat as fsutil. |
-| `ipfs-util-ui` | `ipfs-util-ui-rs` | 1 | gated* | napi→FFI (needs re-verify) | Same caveat as fsutil. |
-| `profile` | — | — | **blocked (permanent)** | — | Every function takes `context.Context` + `io.Writer`; the body is runtime `pprof.Lookup`/`trace.Start` — Go runtime introspection with no FFI boundary. Stays in Go. |
-| `repo/fsrepo` | — | — | blocked | — | Pointer types (`*FSRepo`) across the boundary. |
-| `core/node` | — | — | blocked | — | Pointer types (`*core.IpfsNode`), go.mod conflicts. |
+| `fsutil` (file utils) | `fsutil-rs` | 636 | **gated, 636/636, 12/12** | FFI/cgo (cdylib) | Re-verified 2026-12-03 through the real cgo-linked harness. DirWritable now matches Go `os.Mkdir` (single-level) semantics and Go-exact `mkdir`/`stat` PathError + `syscall.Errno` rendering; recorded `~user` ExpandHome failure cases added (commit `33e9fc588`). |
+| `shutdown` | `shutdown-rs` | 2 | **gated, 2/2, FFI-linked** | FFI/cgo (cdylib) | Re-verified 2026-12-03: `go/` wrapper carries `#cgo LDFLAGS: -lstate_rs` and calls `rust_anything_call` into the Rust library. Case count is inherently 2 (no-arg, stateful MarkStarted/InProgress). |
+| `fd` | `fd-rs` | 1 | **gated, 1/1, FFI-linked** | FFI/cgo (cdylib) | Re-verified 2026-12-03: wrapper links `-lsys_unix_rs`. Case count inherently 1 (no-arg GetNumFDs, environment-dependent). |
+| `ipfs-util-ui` | `ipfs-util-ui-rs` | 1 | **gated, 1/1, FFI-linked** | FFI/cgo (cdylib) | Re-verified 2026-12-03: wrapper links `-lui_rs`. Case count inherently 1 (no-arg InsideGUI). |
+| `profile` | — | — | **pending shim port** | planned: Go flattening shim | `context.Context` + `io.Writer` + runtime `pprof`/`trace`. Per Jon's 2026-12-03 directive there are NO stays-in-Go exceptions: port via an explicit Go shim that flattens the boundary (Go side performs runtime capture, passes plain data across). Shim design in progress. |
+| `repo/fsrepo` | — | — | **pending shim port** | planned: Go flattening shim | Pointer types (`*FSRepo`) — flatten to value/handle API in a Go shim, then port the behavior behind it. |
+| `core/node` | — | — | **pending shim port** | planned: Go flattening shim | Pointer types (`*core.IpfsNode`), go.mod conflicts — same shim strategy. |
 
-**Cumulative recorded cases: 2,932** across 8 units.
+**Cumulative recorded cases: 2,929** across 8 units (636 fsutil replaces the vacuous 639).
 
-## Harness integrity note (2026-11-23)
+## Harness integrity note (2026-11-23, resolved 2026-12-03)
 
 Earlier gates for `fsutil`, `shutdown`, `fd`, and `ipfs-util-ui` ran through a harness whose
-Go side never linked the Rust staticlib (the generated `go/` wrapper was missing; the
-NAPI `.node` path loaded only the JS adapter). Those "N/N pass" results were **vacuous**:
-the Go oracle answered every case itself. Only `repo-common-rs` (544/544) and the units
-re-verified through the regenerated FFI harness (`mbase` 313, `version` 213, `keyencode`
-1219 — all verified via their standalone Go wrappers with real `staticlib` linkage) count
-as proven parity. Re-run `rust-anything diff` for `fsutil-rs`, `shutdown-rs`, `fd-rs`, and
-`ipfs-util-ui-rs` through the FFI harness before trusting their numbers.
+Go side never linked the Rust library. Those "N/N pass" results were **vacuous**.
+Resolution: all four units were re-verified 2026-12-03 through regenerated `go/` wrappers
+with real cgo linkage (`#cgo LDFLAGS: -l<crate>_rs` + `rust_anything_call`), with
+`fsutil-rs` additionally fixed for true Go `os.Mkdir` parity (636/636, 12/12 gate).
+`repo-common-rs` (544/544), `mbase` (313/313), `version` (213/213), and `keyencode`
+(1219/1219) were already proven through real FFI linkage. No vacuous results remain.
 
 ## Front door (`rust/app`)
 
