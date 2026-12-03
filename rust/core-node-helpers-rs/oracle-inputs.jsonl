@@ -1,0 +1,30 @@
+{"fn": "LifecycleCtxStopContextFlat", "args": ["{\"stop_context\": \"background\"}"]}
+{"fn": "LifecycleCtxStopContextFlat", "args": ["{\"stop_context\": \"cancelled\"}"]}
+{"fn": "LifecycleCtxStopContextFlat", "args": ["{\"stop_context\": \"nil\"}"]}
+{"fn": "LifecycleCtxStopContextFlat", "args": ["{\"stop_context\": \"\"}"]}
+{"fn": "LifecycleCtxStopContextFlat", "args": ["{\"stop_context\": \"unknown\"}"]}
+{"fn": "LifecycleCtxStopContextFlat", "args": ["{}"]}
+{"fn": "LifecycleCtxStopContextFlat", "args": ["{\"stop_context\": 123}"]}
+{"fn": "LifecycleCtxStopContextFlat", "args": ["{\"stop_context\": null}"]}
+{"fn": "LifecycleCtxStopContextFlat", "args": ["{\"stop_context\": \"Background\"}"]}
+{"fn": "LifecycleCtxStopContextFlat", "args": ["{\"stop_context\": \"back ground\"}"]}
+{"fn": "LifecycleCtxStopContextFlat", "args": ["{\"stop_context\": \"nil \"}"]}
+{"fn": "LifecycleCtxStopContextFlat", "args": ["{\"stop_context\": \"CANCELLED\"}"]}
+{"fn": "LifecycleCtxStopContextFlat", "args": ["{\"stop_context\": \"cancelled\", \"extra\": true}"]}
+{"fn": "LifecycleCtxStopContextFlat", "args": ["\" {\\\"stop_context\\\":\\\"background\\\"} \""]}
+{"fn": "LifecycleCtxStopContextFlat", "args": ["\"\\n{\\\"stop_context\\\":\\\"background\\\"}\""]}
+{"fn": "LifecycleCtxStopContextFlat", "args": ["{\"stop_context\": []}"]}
+{"fn": "LifecycleCtxStopContextFlat", "args": ["[{\"stop_context\": \"background\"}]"]}
+{"fn": "LifecycleCtxStopContextFlat", "args": ["\"null\""]}
+{"fn": "LifecycleCtxStopContextFlat", "args": ["\"\""]}
+{"fn": "LifecycleCtxStopContextFlat", "args": ["\"[]\""]}
+{"fn": "LifecycleCtxStopContextFlat", "args": ["\"true\""]}
+{"fn": "LifecycleCtxStopContextFlat", "args": ["\"\\\"background\\\"\""]}
+{"fn": "LifecycleCtxStopContextFlat", "args": ["{\"stop_context\": \"background\"}"]}
+{"fn": "LifecycleCtxStopContextFlat", "args": ["\"{'stop_context':'background'}\""]}
+{"fn": "LifecycleCtxStopContextFlat", "args": ["{\"STOP_CONTEXT\": \"background\"}"]}
+{"fn": "LifecycleCtxStopContextFlat", "args": ["{\"stop_context\": \"\\u0000\"}"]}
+{"fn": "LifecycleCtxStopContextFlat", "args": ["\"{\\\"stop_context\\\":\\\"nul\\\"]\""]}
+{"fn": "LifecycleCtxStopContextFlat", "args": ["{\"stop_context\": \"t\\u00e9st\"}"]}
+{"fn": "LifecycleCtxStopContextFlat", "args": ["{\"stop_context\": \"\\\"quoted\\\"\"}"]}
+{"fn": "LifecycleCtxStopContextFlat", "args": ["\"\\t\""]}

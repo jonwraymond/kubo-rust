@@ -1,0 +1,124 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/home/hermes-exec/workspace/engineer/kubo-rust-core-node-helpers-rs",
+  "unit": "rust/oracles/core-node-helpers/helpers.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "core-node-helpers-rs",
+  "exports": [
+    {
+      "name": "LifecycleCancelledFlat",
+      "file": "rust/oracles/core-node-helpers/helpers.go",
+      "line": 71,
+      "params": [],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func LifecycleCancelledFlat() bool"
+    },
+    {
+      "name": "LifecycleCtxFullFlat",
+      "file": "rust/oracles/core-node-helpers/helpers.go",
+      "line": 113,
+      "params": [],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func LifecycleCtxFullFlat() string"
+    },
+    {
+      "name": "LifecycleCtxNilParentFlat",
+      "file": "rust/oracles/core-node-helpers/helpers.go",
+      "line": 137,
+      "params": [],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func LifecycleCtxNilParentFlat() string"
+    },
+    {
+      "name": "LifecycleCtxParentCancelFlat",
+      "file": "rust/oracles/core-node-helpers/helpers.go",
+      "line": 164,
+      "params": [],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func LifecycleCtxParentCancelFlat() string"
+    },
+    {
+      "name": "LifecycleCtxValuesFlat",
+      "file": "rust/oracles/core-node-helpers/helpers.go",
+      "line": 195,
+      "params": [],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func LifecycleCtxValuesFlat() string"
+    },
+    {
+      "name": "LifecycleCtxHookOrderFlat",
+      "file": "rust/oracles/core-node-helpers/helpers.go",
+      "line": 234,
+      "params": [],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func LifecycleCtxHookOrderFlat() string"
+    },
+    {
+      "name": "LifecycleCtxUnstartedStopFlat",
+      "file": "rust/oracles/core-node-helpers/helpers.go",
+      "line": 279,
+      "params": [],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func LifecycleCtxUnstartedStopFlat() string"
+    },
+    {
+      "name": "LifecycleCtxStopContextFlat",
+      "file": "rust/oracles/core-node-helpers/helpers.go",
+      "line": 303,
+      "params": [
+        {
+          "name": "specJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string, error)",
+      "prototype": "func LifecycleCtxStopContextFlat(specJSON string) (string, error)"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

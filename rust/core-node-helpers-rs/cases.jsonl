@@ -1,0 +1,248 @@
+{"args":[],"fn":"LifecycleCancelledFlat","ok":true}
+{"args":[],"fn":"LifecycleCtxFullFlat","ok":"{\"derived_open_before_start\":true,\"start_error\":\"\",\"derived_open_after_start\":true,\"stop_error\":\"\",\"derived_cancelled_after_stop\":true,\"err_after_stop\":\"context canceled\",\"second_stop_error\":\"\"}"}
+{"args":[],"fn":"LifecycleCtxNilParentFlat","ok":"{\"panic_text\":\"cannot create context from nil parent\",\"returned_non_nil\":false}"}
+{"args":[],"fn":"LifecycleCtxParentCancelFlat","ok":"{\"start_error\":\"\",\"derived_cancelled_after_parent_cancel\":true,\"err_after_parent_cancel\":\"context canceled\",\"stop_error\":\"\",\"derived_cancelled_after_stop\":true}"}
+{"args":[],"fn":"LifecycleCtxValuesFlat","ok":"{\"metrics_done_nil\":true,\"metrics_err_nil\":true,\"metrics_value_a\":\"alpha\",\"derived_value_a\":\"alpha\",\"derived_missing_nil\":true,\"start_error\":\"\",\"stop_error\":\"\",\"derived_cancelled_after_stop\":true}"}
+{"args":[],"fn":"LifecycleCtxHookOrderFlat","ok":"{\"start_error\":\"\",\"stop_error\":\"\",\"order\":\"BA\",\"on_start_count\":1,\"observer_a_saw_cancelled\":true,\"observer_b_saw_cancelled\":false,\"derived1_cancelled_after_stop\":true,\"derived2_cancelled_after_stop\":true}"}
+{"args":[],"fn":"LifecycleCtxUnstartedStopFlat","ok":"{\"stop_error\":\"\",\"derived_cancelled\":false}"}
+{"args":["emoji 👍🏽 mix"],"error":"invalid character 'e' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":[":"],"error":"invalid character ':' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":[":ünïcödé"],"error":"invalid character ':' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["Hello World"],"error":"invalid character 'H' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["tab\tseparated"],"error":"invalid character 'a' in literal true (expecting 'r')","fn":"LifecycleCtxStopContextFlat"}
+{"args":["a"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["a..b"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["ΣΊΣΥΦΟΣ"],"error":"invalid character 'Î' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["hello"],"error":"invalid character 'h' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["abc"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["a:b:cline1\nline2"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["hello world.leading"],"error":"invalid character 'h' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["ns:key.path"],"error":"invalid character 's' in literal null (expecting 'u')","fn":"LifecycleCtxStopContextFlat"}
+{"args":["  padded  "],"error":"invalid character 'p' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["line1\nline2"],"error":"invalid character 'l' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["./x/**/*.json"],"error":"invalid character '.' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["﻿bom"],"error":"invalid character 'ï' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":[".leading"],"error":"invalid character '.' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["HELLOΣΊΣΥΦΟΣ"],"error":"invalid character 'H' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["﻿bomtrailing."],"error":"invalid character 'ï' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["ünïcödé"],"error":"invalid character 'Ã' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["﻿bom.leading"],"error":"invalid character 'ï' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["ab"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["{name} has {count} items"],"error":"invalid character 'n' looking for beginning of object key string","fn":"LifecycleCtxStopContextFlat"}
+{"args":["😀"],"error":"invalid character 'ð' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["trailing."],"error":"invalid character 'a' in literal true (expecting 'u')","fn":"LifecycleCtxStopContextFlat"}
+{"args":["a:b:c"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["a😀b😀c"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["é"],"error":"invalid character 'e' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["hello world"],"error":"invalid character 'h' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["key_name-1"],"error":"invalid character 'k' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["aHello World"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["İstanbul"],"error":"invalid character 'Ä' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["日本語のテキスト:"],"error":"invalid character 'æ' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["line1\nline2é"],"error":"invalid character 'l' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["a.b.c"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["HELLO"],"error":"invalid character 'H' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["a:b:csrc/a/b.ts"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["日本語のテキストhello world"],"error":"invalid character 'æ' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["a日本語のテキスト"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["ünïcödétrailing."],"error":"invalid character 'Ã' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["ns:key.pathstraße"],"error":"invalid character 's' in literal null (expecting 'u')","fn":"LifecycleCtxStopContextFlat"}
+{"args":[".leadingΣΊΣΥΦΟΣ"],"error":"invalid character '.' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":[""],"error":"unexpected end of JSON input","fn":"LifecycleCtxStopContextFlat"}
+{"args":["straße"],"error":"invalid character 's' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["{name} has {count} itemsünïcödé"],"error":"invalid character 'n' looking for beginning of object key string","fn":"LifecycleCtxStopContextFlat"}
+{"args":["ΣΊΣΥΦΟΣns:key.path"],"error":"invalid character 'Î' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["ünïcödéab"],"error":"invalid character 'Ã' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["straßetab\tseparated"],"error":"invalid character 's' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["日本語のテキスト"],"error":"invalid character 'æ' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["line1\nline2trailing."],"error":"invalid character 'l' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["hello worldemoji 👍🏽 mix"],"error":"invalid character 'h' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["ünïcödéhello world"],"error":"invalid character 'Ã' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["src/a/b.ts"],"error":"invalid character 's' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["hello﻿bom"],"error":"invalid character 'h' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["İstanbulHello World"],"error":"invalid character 'Ä' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["hello worlda"],"error":"invalid character 'h' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["abcHELLO"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["line1\nline2straße"],"error":"invalid character 'l' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["ns:key.patha:b:c"],"error":"invalid character 's' in literal null (expecting 'u')","fn":"LifecycleCtxStopContextFlat"}
+{"args":["İstanbula😀b😀c"],"error":"invalid character 'Ä' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["trailing.trailing."],"error":"invalid character 'a' in literal true (expecting 'u')","fn":"LifecycleCtxStopContextFlat"}
+{"args":["tab\tseparatedemoji 👍🏽 mix"],"error":"invalid character 'a' in literal true (expecting 'r')","fn":"LifecycleCtxStopContextFlat"}
+{"args":["hellons:key.path"],"error":"invalid character 'h' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["ΣΊΣΥΦΟΣa.b.c"],"error":"invalid character 'Î' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["日本語のテキストabc"],"error":"invalid character 'æ' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["emoji 👍🏽 mixemoji 👍🏽 mix"],"error":"invalid character 'e' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":[".leadingHELLO"],"error":"invalid character '.' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["a.b.ca"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["﻿bom:"],"error":"invalid character 'ï' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["abtab\tseparated"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["a..bhello"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["a..bstraße"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["src/a/b.tsΣΊΣΥΦΟΣ"],"error":"invalid character 's' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["éa..b"],"error":"invalid character 'e' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["abHELLO"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["trailing.HELLO"],"error":"invalid character 'a' in literal true (expecting 'u')","fn":"LifecycleCtxStopContextFlat"}
+{"args":["ünïcödé{name} has {count} items"],"error":"invalid character 'Ã' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["hello world  padded  "],"error":"invalid character 'h' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["tab\tseparated.leading"],"error":"invalid character 'a' in literal true (expecting 'r')","fn":"LifecycleCtxStopContextFlat"}
+{"args":[".leadingstraße"],"error":"invalid character '.' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["ns:key.pathns:key.path"],"error":"invalid character 's' in literal null (expecting 'u')","fn":"LifecycleCtxStopContextFlat"}
+{"args":["a..b日本語のテキスト"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["{name} has {count} itemstab\tseparated"],"error":"invalid character 'n' looking for beginning of object key string","fn":"LifecycleCtxStopContextFlat"}
+{"args":["ΣΊΣΥΦΟΣa:b:c"],"error":"invalid character 'Î' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["Hello WorldΣΊΣΥΦΟΣ"],"error":"invalid character 'H' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["a😀b😀cHello World"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["./x/**/*.jsona😀b😀c"],"error":"invalid character '.' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["{name} has {count} items{name} has {count} items"],"error":"invalid character 'n' looking for beginning of object key string","fn":"LifecycleCtxStopContextFlat"}
+{"args":["straßea😀b😀c"],"error":"invalid character 's' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["abcabc"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["tab\tseparateda"],"error":"invalid character 'a' in literal true (expecting 'r')","fn":"LifecycleCtxStopContextFlat"}
+{"args":[":line1\nline2"],"error":"invalid character ':' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["hello worldünïcödé"],"error":"invalid character 'h' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["a:b:ctrailing."],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["İstanbul./x/**/*.json"],"error":"invalid character 'Ä' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["日本語のテキスト./x/**/*.json"],"error":"invalid character 'æ' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["HELLOHello World"],"error":"invalid character 'H' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["a😀b😀ckey_name-1"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["./x/**/*.jsonünïcödé"],"error":"invalid character '.' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["😀key_name-1"],"error":"invalid character 'ð' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["hello worldİstanbul"],"error":"invalid character 'h' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["abhello"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["ΣΊΣΥΦΟΣ﻿bom"],"error":"invalid character 'Î' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["hello worldé"],"error":"invalid character 'h' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["helloa"],"error":"invalid character 'h' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["aemoji 👍🏽 mix"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["{name} has {count} items﻿bom"],"error":"invalid character 'n' looking for beginning of object key string","fn":"LifecycleCtxStopContextFlat"}
+{"args":["HELLOab"],"error":"invalid character 'H' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["abchello world"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["line1\nline2tab\tseparated"],"error":"invalid character 'l' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["line1\nline2日本語のテキスト"],"error":"invalid character 'l' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["HELLOemoji 👍🏽 mix"],"error":"invalid character 'H' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["a..b﻿bom"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["{name} has {count} itemssrc/a/b.ts"],"error":"invalid character 'n' looking for beginning of object key string","fn":"LifecycleCtxStopContextFlat"}
+{"args":["tab\tseparatedünïcödé"],"error":"invalid character 'a' in literal true (expecting 'r')","fn":"LifecycleCtxStopContextFlat"}
+{"args":["﻿bomsrc/a/b.ts"],"error":"invalid character 'ï' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["{name} has {count} itemsline1\nline2"],"error":"invalid character 'n' looking for beginning of object key string","fn":"LifecycleCtxStopContextFlat"}
+{"args":["ünïcödéHello World"],"error":"invalid character 'Ã' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["a.b.c  padded  "],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["hellosrc/a/b.ts"],"error":"invalid character 'h' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["helloabc"],"error":"invalid character 'h' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["ns:key.pathabc"],"error":"invalid character 's' in literal null (expecting 'u')","fn":"LifecycleCtxStopContextFlat"}
+{"args":["./x/**/*.jsonline1\nline2"],"error":"invalid character '.' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["line1\nline2😀"],"error":"invalid character 'l' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["İstanbulHELLO"],"error":"invalid character 'Ä' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["a:b:c😀"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":[".leadingkey_name-1"],"error":"invalid character '.' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":[":straße"],"error":"invalid character ':' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["a.b.cab"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["tab\tseparateda:b:c"],"error":"invalid character 'a' in literal true (expecting 'r')","fn":"LifecycleCtxStopContextFlat"}
+{"args":["src/a/b.tsstraße"],"error":"invalid character 's' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["ünïcödé./x/**/*.json"],"error":"invalid character 'Ã' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":[".leadinga..b"],"error":"invalid character '.' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["{name} has {count} itemsns:key.path"],"error":"invalid character 'n' looking for beginning of object key string","fn":"LifecycleCtxStopContextFlat"}
+{"args":["a.leading"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["😀hello world"],"error":"invalid character 'ð' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":[":a"],"error":"invalid character ':' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["src/a/b.tsa"],"error":"invalid character 's' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["日本語のテキスト{name} has {count} items"],"error":"invalid character 'æ' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["./x/**/*.jsona.b.c"],"error":"invalid character '.' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["  padded  hello world"],"error":"invalid character 'p' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["{name} has {count} items日本語のテキスト"],"error":"invalid character 'n' looking for beginning of object key string","fn":"LifecycleCtxStopContextFlat"}
+{"args":["a:b:ca"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["Hello Worlda:b:c"],"error":"invalid character 'H' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["  padded  ﻿bom"],"error":"invalid character 'p' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["Hello Worldhello world"],"error":"invalid character 'H' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["abtrailing."],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["ns:key.path{name} has {count} items"],"error":"invalid character 's' in literal null (expecting 'u')","fn":"LifecycleCtxStopContextFlat"}
+{"args":["ns:key.pathtrailing."],"error":"invalid character 's' in literal null (expecting 'u')","fn":"LifecycleCtxStopContextFlat"}
+{"args":[".leading日本語のテキスト"],"error":"invalid character '.' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["﻿bomstraße"],"error":"invalid character 'ï' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["trailing.:"],"error":"invalid character 'a' in literal true (expecting 'u')","fn":"LifecycleCtxStopContextFlat"}
+{"args":["aa:b:c"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["﻿bomé"],"error":"invalid character 'ï' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":[":ΣΊΣΥΦΟΣ"],"error":"invalid character ':' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["﻿boma.b.c"],"error":"invalid character 'ï' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["ab  padded  "],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":[":é"],"error":"invalid character ':' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["straße日本語のテキスト"],"error":"invalid character 's' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["abc﻿bom"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["﻿boma:b:c"],"error":"invalid character 'ï' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["tab\tseparatedstraße"],"error":"invalid character 'a' in literal true (expecting 'r')","fn":"LifecycleCtxStopContextFlat"}
+{"args":["./x/**/*.json  padded  "],"error":"invalid character '.' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["helloline1\nline2"],"error":"invalid character 'h' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["a😀b😀c﻿bom"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["日本語のテキスト日本語のテキスト"],"error":"invalid character 'æ' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["HELLO{name} has {count} items"],"error":"invalid character 'H' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["src/a/b.ts.leading"],"error":"invalid character 's' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["./x/**/*.jsonemoji 👍🏽 mix"],"error":"invalid character '.' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["a:"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["a..ba😀b😀c"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["ns:key.patha.b.c"],"error":"invalid character 's' in literal null (expecting 'u')","fn":"LifecycleCtxStopContextFlat"}
+{"args":["emoji 👍🏽 mix:"],"error":"invalid character 'e' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["  padded  😀"],"error":"invalid character 'p' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["straßeİstanbul"],"error":"invalid character 's' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["trailing.a😀b😀c"],"error":"invalid character 'a' in literal true (expecting 'u')","fn":"LifecycleCtxStopContextFlat"}
+{"args":["a.b.ckey_name-1"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["hello:"],"error":"invalid character 'h' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["日本語のテキストHello World"],"error":"invalid character 'æ' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["abckey_name-1"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["  padded  .leading"],"error":"invalid character 'p' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["abab"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["éünïcödé"],"error":"invalid character 'e' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["helloa😀b😀c"],"error":"invalid character 'h' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":[".leadingns:key.path"],"error":"invalid character '.' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["line1\nline2a😀b😀c"],"error":"invalid character 'l' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["ΣΊΣΥΦΟΣ{name} has {count} items"],"error":"invalid character 'Î' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["ünïcödé:"],"error":"invalid character 'Ã' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":[":trailing."],"error":"invalid character ':' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["﻿bomns:key.path"],"error":"invalid character 'ï' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["İstanbulé"],"error":"invalid character 'Ä' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["İstanbul.leading"],"error":"invalid character 'Ä' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["😀straße"],"error":"invalid character 'ð' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["ns:key.pathé"],"error":"invalid character 's' in literal null (expecting 'u')","fn":"LifecycleCtxStopContextFlat"}
+{"args":["éhello world"],"error":"invalid character 'e' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["emoji 👍🏽 mixstraße"],"error":"invalid character 'e' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["emoji 👍🏽 mix.leading"],"error":"invalid character 'e' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["ékey_name-1"],"error":"invalid character 'e' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["éns:key.path"],"error":"invalid character 'e' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["héllo wörld"],"error":"invalid character 'h' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["👍🏽 thumbs"],"error":"invalid character 'ð' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["日本語"],"error":"invalid character 'æ' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["ılık ırmak"],"error":"invalid character 'Ä' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["👨‍👩‍👧 family"],"error":"invalid character 'ð' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["a b"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["a😀b"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["a²b x½ y①"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["aⅠb Ⅻ"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["a𐐀b 𝐀bc"],"error":"invalid character 'a' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["कि ٣٤"],"error":"invalid character 'à' looking for beginning of value","fn":"LifecycleCtxStopContextFlat"}
+{"args":["{\"stop_context\": \"background\"}"],"fn":"LifecycleCtxStopContextFlat","ok":"{\"stop_error\":\"\",\"derived_cancelled\":true}"}
+{"args":["{\"stop_context\": \"cancelled\"}"],"fn":"LifecycleCtxStopContextFlat","ok":"{\"stop_error\":\"context canceled\",\"derived_cancelled\":false}"}
+{"args":["{\"stop_context\": \"nil\"}"],"fn":"LifecycleCtxStopContextFlat","ok":"{\"stop_error\":\"called OnStop with nil context\",\"derived_cancelled\":false}"}
+{"args":["{\"stop_context\": \"\"}"],"fn":"LifecycleCtxStopContextFlat","ok":"{\"stop_error\":\"\",\"derived_cancelled\":true}"}
+{"args":["{\"stop_context\": \"unknown\"}"],"error":"unknown stop_context \"unknown\"","fn":"LifecycleCtxStopContextFlat"}
+{"args":["{}"],"fn":"LifecycleCtxStopContextFlat","ok":"{\"stop_error\":\"\",\"derived_cancelled\":true}"}
+{"args":["{\"stop_context\": 123}"],"error":"json: cannot unmarshal number into Go struct field stopContextSpec.stop_context of type string","fn":"LifecycleCtxStopContextFlat"}
+{"args":["{\"stop_context\": null}"],"fn":"LifecycleCtxStopContextFlat","ok":"{\"stop_error\":\"\",\"derived_cancelled\":true}"}
+{"args":["{\"stop_context\": \"Background\"}"],"error":"unknown stop_context \"Background\"","fn":"LifecycleCtxStopContextFlat"}
+{"args":["{\"stop_context\": \"back ground\"}"],"error":"unknown stop_context \"back ground\"","fn":"LifecycleCtxStopContextFlat"}
+{"args":["{\"stop_context\": \"nil \"}"],"error":"unknown stop_context \"nil \"","fn":"LifecycleCtxStopContextFlat"}
+{"args":["{\"stop_context\": \"CANCELLED\"}"],"error":"unknown stop_context \"CANCELLED\"","fn":"LifecycleCtxStopContextFlat"}
+{"args":["{\"stop_context\": \"cancelled\", \"extra\": true}"],"fn":"LifecycleCtxStopContextFlat","ok":"{\"stop_error\":\"context canceled\",\"derived_cancelled\":false}"}
+{"args":["\" {\\\"stop_context\\\":\\\"background\\\"} \""],"error":"json: cannot unmarshal string into Go value of type core_node_helpers.stopContextSpec","fn":"LifecycleCtxStopContextFlat"}
+{"args":["\"\\n{\\\"stop_context\\\":\\\"background\\\"}\""],"error":"json: cannot unmarshal string into Go value of type core_node_helpers.stopContextSpec","fn":"LifecycleCtxStopContextFlat"}
+{"args":["{\"stop_context\": []}"],"error":"json: cannot unmarshal array into Go struct field stopContextSpec.stop_context of type string","fn":"LifecycleCtxStopContextFlat"}
+{"args":["[{\"stop_context\": \"background\"}]"],"error":"json: cannot unmarshal array into Go value of type core_node_helpers.stopContextSpec","fn":"LifecycleCtxStopContextFlat"}
+{"args":["\"null\""],"error":"json: cannot unmarshal string into Go value of type core_node_helpers.stopContextSpec","fn":"LifecycleCtxStopContextFlat"}
+{"args":["\"\""],"error":"json: cannot unmarshal string into Go value of type core_node_helpers.stopContextSpec","fn":"LifecycleCtxStopContextFlat"}
+{"args":["\"[]\""],"error":"json: cannot unmarshal string into Go value of type core_node_helpers.stopContextSpec","fn":"LifecycleCtxStopContextFlat"}
+{"args":["\"true\""],"error":"json: cannot unmarshal string into Go value of type core_node_helpers.stopContextSpec","fn":"LifecycleCtxStopContextFlat"}
+{"args":["\"\\\"background\\\"\""],"error":"json: cannot unmarshal string into Go value of type core_node_helpers.stopContextSpec","fn":"LifecycleCtxStopContextFlat"}
+{"args":["{\"stop_context\": \"background\"}"],"fn":"LifecycleCtxStopContextFlat","ok":"{\"stop_error\":\"\",\"derived_cancelled\":true}"}
+{"args":["\"{'stop_context':'background'}\""],"error":"json: cannot unmarshal string into Go value of type core_node_helpers.stopContextSpec","fn":"LifecycleCtxStopContextFlat"}
+{"args":["{\"STOP_CONTEXT\": \"background\"}"],"fn":"LifecycleCtxStopContextFlat","ok":"{\"stop_error\":\"\",\"derived_cancelled\":true}"}
+{"args":["{\"stop_context\": \"\\u0000\"}"],"error":"unknown stop_context \"\\x00\"","fn":"LifecycleCtxStopContextFlat"}
+{"args":["\"{\\\"stop_context\\\":\\\"nul\\\"]\""],"error":"json: cannot unmarshal string into Go value of type core_node_helpers.stopContextSpec","fn":"LifecycleCtxStopContextFlat"}
+{"args":["{\"stop_context\": \"t\\u00e9st\"}"],"error":"unknown stop_context \"tést\"","fn":"LifecycleCtxStopContextFlat"}
+{"args":["{\"stop_context\": \"\\\"quoted\\\"\"}"],"error":"unknown stop_context \"\\\"quoted\\\"\"","fn":"LifecycleCtxStopContextFlat"}
+{"args":["\"\\t\""],"error":"json: cannot unmarshal string into Go value of type core_node_helpers.stopContextSpec","fn":"LifecycleCtxStopContextFlat"}
