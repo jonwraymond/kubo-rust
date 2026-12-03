@@ -1,0 +1,1099 @@
+{"args":["é"],"fn":"CleanAndTrim","ok":"é"}
+{"args":["😀"],"fn":"CleanAndTrim","ok":"😀"}
+{"args":["HELLO"],"fn":"CleanAndTrim","ok":"HELLO"}
+{"args":["ünïcödé"],"fn":"CleanAndTrim","ok":"ünïcödé"}
+{"args":["a.b.c"],"fn":"CleanAndTrim","ok":"a.b.c"}
+{"args":["emoji 👍🏽 mix"],"fn":"CleanAndTrim","ok":"emoji 👍🏽 mix"}
+{"args":["a"],"fn":"CleanAndTrim","ok":"a"}
+{"args":["hello"],"fn":"CleanAndTrim","ok":"hello"}
+{"args":["key_name-1"],"fn":"CleanAndTrim","ok":"key_name-1"}
+{"args":["日本語のテキストé"],"fn":"CleanAndTrim","ok":"日本語のテキストé"}
+{"args":["{name} has {count} items"],"fn":"CleanAndTrim","ok":"{name} has {count} items"}
+{"args":["a.b.c  padded  "],"fn":"CleanAndTrim","ok":"a.b.c  padded"}
+{"args":["trailing."],"fn":"CleanAndTrim","ok":"trailing."}
+{"args":[".leading"],"fn":"CleanAndTrim","ok":".leading"}
+{"args":["﻿bom"],"fn":"CleanAndTrim","ok":"�bom"}
+{"args":["日本語のテキストHELLO"],"fn":"CleanAndTrim","ok":"日本語のテキストHELLO"}
+{"args":["abca..b"],"fn":"CleanAndTrim","ok":"abca..b"}
+{"args":["line1\nline2"],"fn":"CleanAndTrim","ok":"line1�line2"}
+{"args":["  padded  "],"fn":"CleanAndTrim","ok":"padded"}
+{"args":["ns:key.path"],"fn":"CleanAndTrim","ok":"ns:key.path"}
+{"args":["line1\nline2日本語のテキスト"],"fn":"CleanAndTrim","ok":"line1�line2日本語のテキスト"}
+{"args":[":"],"fn":"CleanAndTrim","ok":":"}
+{"args":["İstanbul"],"fn":"CleanAndTrim","ok":"İstanbul"}
+{"args":["a:b:c"],"fn":"CleanAndTrim","ok":"a:b:c"}
+{"args":["straße"],"fn":"CleanAndTrim","ok":"straße"}
+{"args":["a😀b😀c"],"fn":"CleanAndTrim","ok":"a😀b😀c"}
+{"args":[""],"fn":"CleanAndTrim","ok":""}
+{"args":["abc"],"fn":"CleanAndTrim","ok":"abc"}
+{"args":["src/a/b.ts"],"fn":"CleanAndTrim","ok":"src/a/b.ts"}
+{"args":["Hello World./x/**/*.json"],"fn":"CleanAndTrim","ok":"Hello World./x/**/*.json"}
+{"args":["emoji 👍🏽 mixabc"],"fn":"CleanAndTrim","ok":"emoji 👍🏽 mixabc"}
+{"args":["日本語のテキスト"],"fn":"CleanAndTrim","ok":"日本語のテキスト"}
+{"args":["ab"],"fn":"CleanAndTrim","ok":"ab"}
+{"args":["😀tab\tseparated"],"fn":"CleanAndTrim","ok":"😀tab�separated"}
+{"args":["key_name-1.leading"],"fn":"CleanAndTrim","ok":"key_name-1.leading"}
+{"args":["hello world"],"fn":"CleanAndTrim","ok":"hello world"}
+{"args":[".leadingHELLO"],"fn":"CleanAndTrim","ok":".leadingHELLO"}
+{"args":["a..b"],"fn":"CleanAndTrim","ok":"a..b"}
+{"args":[":straße"],"fn":"CleanAndTrim","ok":":straße"}
+{"args":[":tab\tseparated"],"fn":"CleanAndTrim","ok":":tab�separated"}
+{"args":["tab\tseparated"],"fn":"CleanAndTrim","ok":"tab�separated"}
+{"args":["./x/**/*.json"],"fn":"CleanAndTrim","ok":"./x/**/*.json"}
+{"args":["ΣΊΣΥΦΟΣ"],"fn":"CleanAndTrim","ok":"ΣΊΣΥΦΟΣ"}
+{"args":["tab\tseparatedtab\tseparated"],"fn":"CleanAndTrim","ok":"tab�separatedtab�separated"}
+{"args":["ünïcödéa:b:c"],"fn":"CleanAndTrim","ok":"ünïcödéa:b:c"}
+{"args":["./x/**/*.jsonünïcödé"],"fn":"CleanAndTrim","ok":"./x/**/*.jsonünïcödé"}
+{"args":["hello﻿bom"],"fn":"CleanAndTrim","ok":"hello�bom"}
+{"args":["aba"],"fn":"CleanAndTrim","ok":"aba"}
+{"args":["﻿bom{name} has {count} items"],"fn":"CleanAndTrim","ok":"�bom{name} has {count} items"}
+{"args":["src/a/b.tsabc"],"fn":"CleanAndTrim","ok":"src/a/b.tsabc"}
+{"args":["HELLOünïcödé"],"fn":"CleanAndTrim","ok":"HELLOünïcödé"}
+{"args":["Hello World"],"fn":"CleanAndTrim","ok":"Hello World"}
+{"args":["asrc/a/b.ts"],"fn":"CleanAndTrim","ok":"asrc/a/b.ts"}
+{"args":["😀a.b.c"],"fn":"CleanAndTrim","ok":"😀a.b.c"}
+{"args":["日本語のテキストa.b.c"],"fn":"CleanAndTrim","ok":"日本語のテキストa.b.c"}
+{"args":["  padded  emoji 👍🏽 mix"],"fn":"CleanAndTrim","ok":"padded  emoji 👍🏽 mix"}
+{"args":["😀ΣΊΣΥΦΟΣ"],"fn":"CleanAndTrim","ok":"😀ΣΊΣΥΦΟΣ"}
+{"args":["é﻿bom"],"fn":"CleanAndTrim","ok":"é�bom"}
+{"args":["src/a/b.tstrailing."],"fn":"CleanAndTrim","ok":"src/a/b.tstrailing."}
+{"args":["İstanbul.leading"],"fn":"CleanAndTrim","ok":"İstanbul.leading"}
+{"args":["src/a/b.ts😀"],"fn":"CleanAndTrim","ok":"src/a/b.ts😀"}
+{"args":["./x/**/*.jsonsrc/a/b.ts"],"fn":"CleanAndTrim","ok":"./x/**/*.jsonsrc/a/b.ts"}
+{"args":["tab\tseparated.leading"],"fn":"CleanAndTrim","ok":"tab�separated.leading"}
+{"args":["日本語のテキスト./x/**/*.json"],"fn":"CleanAndTrim","ok":"日本語のテキスト./x/**/*.json"}
+{"args":["absrc/a/b.ts"],"fn":"CleanAndTrim","ok":"absrc/a/b.ts"}
+{"args":["a😀b😀cHELLO"],"fn":"CleanAndTrim","ok":"a😀b😀cHELLO"}
+{"args":["aé"],"fn":"CleanAndTrim","ok":"aé"}
+{"args":["src/a/b.ts  padded  "],"fn":"CleanAndTrim","ok":"src/a/b.ts  padded"}
+{"args":["emoji 👍🏽 mix:"],"fn":"CleanAndTrim","ok":"emoji 👍🏽 mix:"}
+{"args":["a.b.c./x/**/*.json"],"fn":"CleanAndTrim","ok":"a.b.c./x/**/*.json"}
+{"args":["aünïcödé"],"fn":"CleanAndTrim","ok":"aünïcödé"}
+{"args":["aΣΊΣΥΦΟΣ"],"fn":"CleanAndTrim","ok":"aΣΊΣΥΦΟΣ"}
+{"args":["日本語のテキストhello"],"fn":"CleanAndTrim","ok":"日本語のテキストhello"}
+{"args":["line1\nline2src/a/b.ts"],"fn":"CleanAndTrim","ok":"line1�line2src/a/b.ts"}
+{"args":["key_name-1﻿bom"],"fn":"CleanAndTrim","ok":"key_name-1�bom"}
+{"args":["﻿bomHello World"],"fn":"CleanAndTrim","ok":"�bomHello World"}
+{"args":["a..babc"],"fn":"CleanAndTrim","ok":"a..babc"}
+{"args":["😀a:b:c"],"fn":"CleanAndTrim","ok":"😀a:b:c"}
+{"args":["./x/**/*.jsonns:key.path"],"fn":"CleanAndTrim","ok":"./x/**/*.jsonns:key.path"}
+{"args":[":İstanbul"],"fn":"CleanAndTrim","ok":":İstanbul"}
+{"args":["  padded  key_name-1"],"fn":"CleanAndTrim","ok":"padded  key_name-1"}
+{"args":["é.leading"],"fn":"CleanAndTrim","ok":"é.leading"}
+{"args":["a..ba😀b😀c"],"fn":"CleanAndTrim","ok":"a..ba😀b😀c"}
+{"args":[".leading./x/**/*.json"],"fn":"CleanAndTrim","ok":".leading./x/**/*.json"}
+{"args":["a..bé"],"fn":"CleanAndTrim","ok":"a..bé"}
+{"args":["a..bstraße"],"fn":"CleanAndTrim","ok":"a..bstraße"}
+{"args":["emoji 👍🏽 mix😀"],"fn":"CleanAndTrim","ok":"emoji 👍🏽 mix😀"}
+{"args":["İstanbulé"],"fn":"CleanAndTrim","ok":"İstanbulé"}
+{"args":["abc{name} has {count} items"],"fn":"CleanAndTrim","ok":"abc{name} has {count} items"}
+{"args":["emoji 👍🏽 mixline1\nline2"],"fn":"CleanAndTrim","ok":"emoji 👍🏽 mixline1�line2"}
+{"args":["  padded  ünïcödé"],"fn":"CleanAndTrim","ok":"padded  ünïcödé"}
+{"args":[":é"],"fn":"CleanAndTrim","ok":":é"}
+{"args":["straßeab"],"fn":"CleanAndTrim","ok":"straßeab"}
+{"args":["😀HELLO"],"fn":"CleanAndTrim","ok":"😀HELLO"}
+{"args":[".leading.leading"],"fn":"CleanAndTrim","ok":".leading.leading"}
+{"args":["HELLOstraße"],"fn":"CleanAndTrim","ok":"HELLOstraße"}
+{"args":["étab\tseparated"],"fn":"CleanAndTrim","ok":"étab�separated"}
+{"args":["﻿bomstraße"],"fn":"CleanAndTrim","ok":"�bomstraße"}
+{"args":["key_name-1İstanbul"],"fn":"CleanAndTrim","ok":"key_name-1İstanbul"}
+{"args":["src/a/b.tsa"],"fn":"CleanAndTrim","ok":"src/a/b.tsa"}
+{"args":["﻿bom.leading"],"fn":"CleanAndTrim","ok":"�bom.leading"}
+{"args":["a:b:ca..b"],"fn":"CleanAndTrim","ok":"a:b:ca..b"}
+{"args":["ünïcödé日本語のテキスト"],"fn":"CleanAndTrim","ok":"ünïcödé日本語のテキスト"}
+{"args":["trailing.tab\tseparated"],"fn":"CleanAndTrim","ok":"trailing.tab�separated"}
+{"args":["line1\nline2straße"],"fn":"CleanAndTrim","ok":"line1�line2straße"}
+{"args":["HELLOa"],"fn":"CleanAndTrim","ok":"HELLOa"}
+{"args":[".leadinga..b"],"fn":"CleanAndTrim","ok":".leadinga..b"}
+{"args":["ΣΊΣΥΦΟΣtab\tseparated"],"fn":"CleanAndTrim","ok":"ΣΊΣΥΦΟΣtab�separated"}
+{"args":["😀﻿bom"],"fn":"CleanAndTrim","ok":"😀�bom"}
+{"args":["a😀b😀ckey_name-1"],"fn":"CleanAndTrim","ok":"a😀b😀ckey_name-1"}
+{"args":["HELLO./x/**/*.json"],"fn":"CleanAndTrim","ok":"HELLO./x/**/*.json"}
+{"args":["hello{name} has {count} items"],"fn":"CleanAndTrim","ok":"hello{name} has {count} items"}
+{"args":["a:b:cé"],"fn":"CleanAndTrim","ok":"a:b:cé"}
+{"args":[":ΣΊΣΥΦΟΣ"],"fn":"CleanAndTrim","ok":":ΣΊΣΥΦΟΣ"}
+{"args":["key_name-1emoji 👍🏽 mix"],"fn":"CleanAndTrim","ok":"key_name-1emoji 👍🏽 mix"}
+{"args":["a.b.chello world"],"fn":"CleanAndTrim","ok":"a.b.chello world"}
+{"args":["a..bİstanbul"],"fn":"CleanAndTrim","ok":"a..bİstanbul"}
+{"args":["src/a/b.tsline1\nline2"],"fn":"CleanAndTrim","ok":"src/a/b.tsline1�line2"}
+{"args":["a.b.ca.b.c"],"fn":"CleanAndTrim","ok":"a.b.ca.b.c"}
+{"args":["é{name} has {count} items"],"fn":"CleanAndTrim","ok":"é{name} has {count} items"}
+{"args":["İstanbulhello world"],"fn":"CleanAndTrim","ok":"İstanbulhello world"}
+{"args":["hellohello world"],"fn":"CleanAndTrim","ok":"hellohello world"}
+{"args":["line1\nline2hello"],"fn":"CleanAndTrim","ok":"line1�line2hello"}
+{"args":["./x/**/*.jsonİstanbul"],"fn":"CleanAndTrim","ok":"./x/**/*.jsonİstanbul"}
+{"args":["straßesrc/a/b.ts"],"fn":"CleanAndTrim","ok":"straßesrc/a/b.ts"}
+{"args":["a.b.cstraße"],"fn":"CleanAndTrim","ok":"a.b.cstraße"}
+{"args":["ΣΊΣΥΦΟΣns:key.path"],"fn":"CleanAndTrim","ok":"ΣΊΣΥΦΟΣns:key.path"}
+{"args":["ab日本語のテキスト"],"fn":"CleanAndTrim","ok":"ab日本語のテキスト"}
+{"args":[":trailing."],"fn":"CleanAndTrim","ok":":trailing."}
+{"args":["trailing.abc"],"fn":"CleanAndTrim","ok":"trailing.abc"}
+{"args":["İstanbulkey_name-1"],"fn":"CleanAndTrim","ok":"İstanbulkey_name-1"}
+{"args":["ΣΊΣΥΦΟΣa😀b😀c"],"fn":"CleanAndTrim","ok":"ΣΊΣΥΦΟΣa😀b😀c"}
+{"args":["ab.leading"],"fn":"CleanAndTrim","ok":"ab.leading"}
+{"args":[":abc"],"fn":"CleanAndTrim","ok":":abc"}
+{"args":["aba..b"],"fn":"CleanAndTrim","ok":"aba..b"}
+{"args":["trailing.  padded  "],"fn":"CleanAndTrim","ok":"trailing.  padded"}
+{"args":["abtab\tseparated"],"fn":"CleanAndTrim","ok":"abtab�separated"}
+{"args":["abckey_name-1"],"fn":"CleanAndTrim","ok":"abckey_name-1"}
+{"args":["Hello Worlda..b"],"fn":"CleanAndTrim","ok":"Hello Worlda..b"}
+{"args":["ababc"],"fn":"CleanAndTrim","ok":"ababc"}
+{"args":["😀./x/**/*.json"],"fn":"CleanAndTrim","ok":"😀./x/**/*.json"}
+{"args":["﻿boma:b:c"],"fn":"CleanAndTrim","ok":"�boma:b:c"}
+{"args":["helloa"],"fn":"CleanAndTrim","ok":"helloa"}
+{"args":["a😀b😀c日本語のテキスト"],"fn":"CleanAndTrim","ok":"a😀b😀c日本語のテキスト"}
+{"args":["hello worldkey_name-1"],"fn":"CleanAndTrim","ok":"hello worldkey_name-1"}
+{"args":["a..b  padded  "],"fn":"CleanAndTrim","ok":"a..b  padded"}
+{"args":["{name} has {count} itemsstraße"],"fn":"CleanAndTrim","ok":"{name} has {count} itemsstraße"}
+{"args":["hello worlda"],"fn":"CleanAndTrim","ok":"hello worlda"}
+{"args":["key_name-1./x/**/*.json"],"fn":"CleanAndTrim","ok":"key_name-1./x/**/*.json"}
+{"args":["src/a/b.ts﻿bom"],"fn":"CleanAndTrim","ok":"src/a/b.ts�bom"}
+{"args":["abca:b:c"],"fn":"CleanAndTrim","ok":"abca:b:c"}
+{"args":["a😀b😀cabc"],"fn":"CleanAndTrim","ok":"a😀b😀cabc"}
+{"args":["emoji 👍🏽 mix日本語のテキスト"],"fn":"CleanAndTrim","ok":"emoji 👍🏽 mix日本語のテキスト"}
+{"args":["ünïcödéé"],"fn":"CleanAndTrim","ok":"ünïcödéé"}
+{"args":["tab\tseparatedabc"],"fn":"CleanAndTrim","ok":"tab�separatedabc"}
+{"args":["aemoji 👍🏽 mix"],"fn":"CleanAndTrim","ok":"aemoji 👍🏽 mix"}
+{"args":["{name} has {count} items😀"],"fn":"CleanAndTrim","ok":"{name} has {count} items😀"}
+{"args":["./x/**/*.json:"],"fn":"CleanAndTrim","ok":"./x/**/*.json:"}
+{"args":["tab\tseparatedHello World"],"fn":"CleanAndTrim","ok":"tab�separatedHello World"}
+{"args":["a..ba:b:c"],"fn":"CleanAndTrim","ok":"a..ba:b:c"}
+{"args":[".leadingsrc/a/b.ts"],"fn":"CleanAndTrim","ok":".leadingsrc/a/b.ts"}
+{"args":["a😀b😀cΣΊΣΥΦΟΣ"],"fn":"CleanAndTrim","ok":"a😀b😀cΣΊΣΥΦΟΣ"}
+{"args":[".leadinga.b.c"],"fn":"CleanAndTrim","ok":".leadinga.b.c"}
+{"args":["hello worldemoji 👍🏽 mix"],"fn":"CleanAndTrim","ok":"hello worldemoji 👍🏽 mix"}
+{"args":["line1\nline2key_name-1"],"fn":"CleanAndTrim","ok":"line1�line2key_name-1"}
+{"args":["İstanbulHELLO"],"fn":"CleanAndTrim","ok":"İstanbulHELLO"}
+{"args":["./x/**/*.jsonhello"],"fn":"CleanAndTrim","ok":"./x/**/*.jsonhello"}
+{"args":["a:b:cline1\nline2"],"fn":"CleanAndTrim","ok":"a:b:cline1�line2"}
+{"args":["😀a😀b😀c"],"fn":"CleanAndTrim","ok":"😀a😀b😀c"}
+{"args":["﻿bomHELLO"],"fn":"CleanAndTrim","ok":"�bomHELLO"}
+{"args":["日本語のテキストkey_name-1"],"fn":"CleanAndTrim","ok":"日本語のテキストkey_name-1"}
+{"args":["HELLO﻿bom"],"fn":"CleanAndTrim","ok":"HELLO�bom"}
+{"args":["日本語のテキストstraße"],"fn":"CleanAndTrim","ok":"日本語のテキストstraße"}
+{"args":["a:b:cstraße"],"fn":"CleanAndTrim","ok":"a:b:cstraße"}
+{"args":["ahello world"],"fn":"CleanAndTrim","ok":"ahello world"}
+{"args":["ns:key.patha😀b😀c"],"fn":"CleanAndTrim","ok":"ns:key.patha😀b😀c"}
+{"args":["﻿bomemoji 👍🏽 mix"],"fn":"CleanAndTrim","ok":"�bomemoji 👍🏽 mix"}
+{"args":["İstanbulstraße"],"fn":"CleanAndTrim","ok":"İstanbulstraße"}
+{"args":["line1\nline2:"],"fn":"CleanAndTrim","ok":"line1�line2:"}
+{"args":["😀İstanbul"],"fn":"CleanAndTrim","ok":"😀İstanbul"}
+{"args":["  padded  Hello World"],"fn":"CleanAndTrim","ok":"padded  Hello World"}
+{"args":["trailing.straße"],"fn":"CleanAndTrim","ok":"trailing.straße"}
+{"args":["ns:key.pathé"],"fn":"CleanAndTrim","ok":"ns:key.pathé"}
+{"args":["./x/**/*.jsonline1\nline2"],"fn":"CleanAndTrim","ok":"./x/**/*.jsonline1�line2"}
+{"args":["HELLO.leading"],"fn":"CleanAndTrim","ok":"HELLO.leading"}
+{"args":["tab\tseparateda😀b😀c"],"fn":"CleanAndTrim","ok":"tab�separateda😀b😀c"}
+{"args":["Hello Worldkey_name-1"],"fn":"CleanAndTrim","ok":"Hello Worldkey_name-1"}
+{"args":["a😀b😀c{name} has {count} items"],"fn":"CleanAndTrim","ok":"a😀b😀c{name} has {count} items"}
+{"args":["HELLOtrailing."],"fn":"CleanAndTrim","ok":"HELLOtrailing."}
+{"args":["{name} has {count} itemsabc"],"fn":"CleanAndTrim","ok":"{name} has {count} itemsabc"}
+{"args":["  padded  a😀b😀c"],"fn":"CleanAndTrim","ok":"padded  a😀b😀c"}
+{"args":["ns:key.path{name} has {count} items"],"fn":"CleanAndTrim","ok":"ns:key.path{name} has {count} items"}
+{"args":["hello world😀"],"fn":"CleanAndTrim","ok":"hello world😀"}
+{"args":["line1\nline2abc"],"fn":"CleanAndTrim","ok":"line1�line2abc"}
+{"args":["src/a/b.ts日本語のテキスト"],"fn":"CleanAndTrim","ok":"src/a/b.ts日本語のテキスト"}
+{"args":["😀trailing."],"fn":"CleanAndTrim","ok":"😀trailing."}
+{"args":["  padded  HELLO"],"fn":"CleanAndTrim","ok":"padded  HELLO"}
+{"args":["ΣΊΣΥΦΟΣ﻿bom"],"fn":"CleanAndTrim","ok":"ΣΊΣΥΦΟΣ�bom"}
+{"args":["HELLOline1\nline2"],"fn":"CleanAndTrim","ok":"HELLOline1�line2"}
+{"args":["a.b.ckey_name-1"],"fn":"CleanAndTrim","ok":"a.b.ckey_name-1"}
+{"args":["héllo wörld"],"fn":"CleanAndTrim","ok":"héllo wörld"}
+{"args":["👍🏽 thumbs"],"fn":"CleanAndTrim","ok":"👍🏽 thumbs"}
+{"args":["日本語"],"fn":"CleanAndTrim","ok":"日本語"}
+{"args":["ılık ırmak"],"fn":"CleanAndTrim","ok":"ılık ırmak"}
+{"args":["👨‍👩‍👧 family"],"fn":"CleanAndTrim","ok":"👨�👩�👧 family"}
+{"args":["a b"],"fn":"CleanAndTrim","ok":"a b"}
+{"args":["a😀b"],"fn":"CleanAndTrim","ok":"a😀b"}
+{"args":["a²b x½ y①"],"fn":"CleanAndTrim","ok":"a²b x½ y①"}
+{"args":["aⅠb Ⅻ"],"fn":"CleanAndTrim","ok":"aⅠb Ⅻ"}
+{"args":["a𐐀b 𝐀bc"],"fn":"CleanAndTrim","ok":"a𐐀b 𝐀bc"}
+{"args":["कि ٣٤"],"fn":"CleanAndTrim","ok":"कि ٣٤"}
+{"args":["hello worldhello"],"fn":"ValidatePinName","ok":null}
+{"args":["日本語のテキスト"],"fn":"ValidatePinName","ok":null}
+{"args":["HELLO"],"fn":"ValidatePinName","ok":null}
+{"args":["  padded  "],"fn":"ValidatePinName","ok":null}
+{"args":["a.b.c"],"fn":"ValidatePinName","ok":null}
+{"args":["😀"],"fn":"ValidatePinName","ok":null}
+{"args":["é"],"fn":"ValidatePinName","ok":null}
+{"args":["Hello World"],"fn":"ValidatePinName","ok":null}
+{"args":["emoji 👍🏽 mix"],"fn":"ValidatePinName","ok":null}
+{"args":["ab"],"fn":"ValidatePinName","ok":null}
+{"args":["ΣΊΣΥΦΟΣsrc/a/b.ts"],"fn":"ValidatePinName","ok":null}
+{"args":["straße"],"fn":"ValidatePinName","ok":null}
+{"args":["a..b"],"fn":"ValidatePinName","ok":null}
+{"args":["a:b:c"],"fn":"ValidatePinName","ok":null}
+{"args":["﻿bom"],"fn":"ValidatePinName","ok":null}
+{"args":["hello"],"fn":"ValidatePinName","ok":null}
+{"args":["trailing.Hello World"],"fn":"ValidatePinName","ok":null}
+{"args":["ünïcödé"],"fn":"ValidatePinName","ok":null}
+{"args":["a:b:chello"],"fn":"ValidatePinName","ok":null}
+{"args":[":"],"fn":"ValidatePinName","ok":null}
+{"args":["emoji 👍🏽 mix:"],"fn":"ValidatePinName","ok":null}
+{"args":["line1\nline2Hello World"],"fn":"ValidatePinName","ok":null}
+{"args":["ΣΊΣΥΦΟΣ"],"fn":"ValidatePinName","ok":null}
+{"args":["abc"],"fn":"ValidatePinName","ok":null}
+{"args":[".leadinga"],"fn":"ValidatePinName","ok":null}
+{"args":["tab\tseparated"],"fn":"ValidatePinName","ok":null}
+{"args":["a😀b😀c"],"fn":"ValidatePinName","ok":null}
+{"args":["abca.b.c"],"fn":"ValidatePinName","ok":null}
+{"args":["abc日本語のテキスト"],"fn":"ValidatePinName","ok":null}
+{"args":["hello world"],"fn":"ValidatePinName","ok":null}
+{"args":["{name} has {count} items"],"fn":"ValidatePinName","ok":null}
+{"args":["﻿bomünïcödé"],"fn":"ValidatePinName","ok":null}
+{"args":[".leading"],"fn":"ValidatePinName","ok":null}
+{"args":["İstanbul"],"fn":"ValidatePinName","ok":null}
+{"args":["key_name-1./x/**/*.json"],"fn":"ValidatePinName","ok":null}
+{"args":["ns:key.path"],"fn":"ValidatePinName","ok":null}
+{"args":["a..ba:b:c"],"fn":"ValidatePinName","ok":null}
+{"args":["  padded  :"],"fn":"ValidatePinName","ok":null}
+{"args":["key_name-1"],"fn":"ValidatePinName","ok":null}
+{"args":["hello😀"],"fn":"ValidatePinName","ok":null}
+{"args":["HELLOa"],"fn":"ValidatePinName","ok":null}
+{"args":["line1\nline2"],"fn":"ValidatePinName","ok":null}
+{"args":["ns:key.path:"],"fn":"ValidatePinName","ok":null}
+{"args":["trailing.line1\nline2"],"fn":"ValidatePinName","ok":null}
+{"args":[""],"fn":"ValidatePinName","ok":null}
+{"args":["  padded  ab"],"fn":"ValidatePinName","ok":null}
+{"args":["a..babc"],"fn":"ValidatePinName","ok":null}
+{"args":[":tab\tseparated"],"fn":"ValidatePinName","ok":null}
+{"args":["Hello Worldns:key.path"],"fn":"ValidatePinName","ok":null}
+{"args":["HELLOns:key.path"],"fn":"ValidatePinName","ok":null}
+{"args":["日本語のテキスト.leading"],"fn":"ValidatePinName","ok":null}
+{"args":["a..b.leading"],"fn":"ValidatePinName","ok":null}
+{"args":["a"],"fn":"ValidatePinName","ok":null}
+{"args":["ns:key.path﻿bom"],"fn":"ValidatePinName","ok":null}
+{"args":["a😀b😀cé"],"fn":"ValidatePinName","ok":null}
+{"args":["trailing."],"fn":"ValidatePinName","ok":null}
+{"args":["tab\tseparatedünïcödé"],"fn":"ValidatePinName","ok":null}
+{"args":["ab{name} has {count} items"],"fn":"ValidatePinName","ok":null}
+{"args":["ünïcödéab"],"fn":"ValidatePinName","ok":null}
+{"args":["HELLO  padded  "],"fn":"ValidatePinName","ok":null}
+{"args":["src/a/b.tssrc/a/b.ts"],"fn":"ValidatePinName","ok":null}
+{"args":["./x/**/*.json"],"fn":"ValidatePinName","ok":null}
+{"args":["src/a/b.ts.leading"],"fn":"ValidatePinName","ok":null}
+{"args":["straßea.b.c"],"fn":"ValidatePinName","ok":null}
+{"args":["a:b:cHello World"],"fn":"ValidatePinName","ok":null}
+{"args":["src/a/b.ts"],"fn":"ValidatePinName","ok":null}
+{"args":["abcİstanbul"],"fn":"ValidatePinName","ok":null}
+{"args":["日本語のテキスト./x/**/*.json"],"fn":"ValidatePinName","ok":null}
+{"args":["日本語のテキスト日本語のテキスト"],"fn":"ValidatePinName","ok":null}
+{"args":["hello worldhello world"],"fn":"ValidatePinName","ok":null}
+{"args":["./x/**/*.jsonΣΊΣΥΦΟΣ"],"fn":"ValidatePinName","ok":null}
+{"args":["./x/**/*.json:"],"fn":"ValidatePinName","ok":null}
+{"args":["ns:key.path./x/**/*.json"],"fn":"ValidatePinName","ok":null}
+{"args":["src/a/b.ts﻿bom"],"fn":"ValidatePinName","ok":null}
+{"args":["İstanbulabc"],"fn":"ValidatePinName","ok":null}
+{"args":["HELLOsrc/a/b.ts"],"fn":"ValidatePinName","ok":null}
+{"args":["ünïcödéHELLO"],"fn":"ValidatePinName","ok":null}
+{"args":["./x/**/*.json./x/**/*.json"],"fn":"ValidatePinName","ok":null}
+{"args":["İstanbulé"],"fn":"ValidatePinName","ok":null}
+{"args":["a:b:cabc"],"fn":"ValidatePinName","ok":null}
+{"args":["ns:key.patha"],"fn":"ValidatePinName","ok":null}
+{"args":[".leadingabc"],"fn":"ValidatePinName","ok":null}
+{"args":["emoji 👍🏽 mixa:b:c"],"fn":"ValidatePinName","ok":null}
+{"args":["日本語のテキスト😀"],"fn":"ValidatePinName","ok":null}
+{"args":["HELLOHello World"],"fn":"ValidatePinName","ok":null}
+{"args":["./x/**/*.jsona:b:c"],"fn":"ValidatePinName","ok":null}
+{"args":["HELLOhello"],"fn":"ValidatePinName","ok":null}
+{"args":["hellohello"],"fn":"ValidatePinName","ok":null}
+{"args":["a:b:cab"],"fn":"ValidatePinName","ok":null}
+{"args":["😀./x/**/*.json"],"fn":"ValidatePinName","ok":null}
+{"args":["ns:key.pathhello world"],"fn":"ValidatePinName","ok":null}
+{"args":["﻿bomab"],"fn":"ValidatePinName","ok":null}
+{"args":["hello worldstraße"],"fn":"ValidatePinName","ok":null}
+{"args":["emoji 👍🏽 mixé"],"fn":"ValidatePinName","ok":null}
+{"args":["emoji 👍🏽 mixhello world"],"fn":"ValidatePinName","ok":null}
+{"args":["  padded  tab\tseparated"],"fn":"ValidatePinName","ok":null}
+{"args":["HELLOab"],"fn":"ValidatePinName","ok":null}
+{"args":["ΣΊΣΥΦΟΣ😀"],"fn":"ValidatePinName","ok":null}
+{"args":["emoji 👍🏽 mixns:key.path"],"fn":"ValidatePinName","ok":null}
+{"args":["a..b😀"],"fn":"ValidatePinName","ok":null}
+{"args":["{name} has {count} itemsemoji 👍🏽 mix"],"fn":"ValidatePinName","ok":null}
+{"args":["./x/**/*.jsona"],"fn":"ValidatePinName","ok":null}
+{"args":["日本語のテキストns:key.path"],"fn":"ValidatePinName","ok":null}
+{"args":["ünïcödé.leading"],"fn":"ValidatePinName","ok":null}
+{"args":["line1\nline2{name} has {count} items"],"fn":"ValidatePinName","ok":null}
+{"args":["ünïcödéhello"],"fn":"ValidatePinName","ok":null}
+{"args":["hello worlda"],"fn":"ValidatePinName","ok":null}
+{"args":["İstanbulHELLO"],"fn":"ValidatePinName","ok":null}
+{"args":["İstanbul日本語のテキスト"],"fn":"ValidatePinName","ok":null}
+{"args":["日本語のテキストtrailing."],"fn":"ValidatePinName","ok":null}
+{"args":["﻿bomsrc/a/b.ts"],"fn":"ValidatePinName","ok":null}
+{"args":["HELLOé"],"fn":"ValidatePinName","ok":null}
+{"args":["a..ba..b"],"fn":"ValidatePinName","ok":null}
+{"args":["ab./x/**/*.json"],"fn":"ValidatePinName","ok":null}
+{"args":["abcstraße"],"fn":"ValidatePinName","ok":null}
+{"args":["hello worlda..b"],"fn":"ValidatePinName","ok":null}
+{"args":["日本語のテキストab"],"fn":"ValidatePinName","ok":null}
+{"args":["abcab"],"fn":"ValidatePinName","ok":null}
+{"args":["a.b.ctab\tseparated"],"fn":"ValidatePinName","ok":null}
+{"args":[".leading日本語のテキスト"],"fn":"ValidatePinName","ok":null}
+{"args":["key_name-1hello world"],"fn":"ValidatePinName","ok":null}
+{"args":["éa:b:c"],"fn":"ValidatePinName","ok":null}
+{"args":["straßea😀b😀c"],"fn":"ValidatePinName","ok":null}
+{"args":["tab\tseparated{name} has {count} items"],"fn":"ValidatePinName","ok":null}
+{"args":["éabc"],"fn":"ValidatePinName","ok":null}
+{"args":["ns:key.path😀"],"fn":"ValidatePinName","ok":null}
+{"args":[".leading{name} has {count} items"],"fn":"ValidatePinName","ok":null}
+{"args":["tab\tseparatedHELLO"],"fn":"ValidatePinName","ok":null}
+{"args":["./x/**/*.jsoné"],"fn":"ValidatePinName","ok":null}
+{"args":["emoji 👍🏽 mix.leading"],"fn":"ValidatePinName","ok":null}
+{"args":["a..bünïcödé"],"fn":"ValidatePinName","ok":null}
+{"args":["abc.leading"],"fn":"ValidatePinName","ok":null}
+{"args":["./x/**/*.jsonstraße"],"fn":"ValidatePinName","ok":null}
+{"args":["aa😀b😀c"],"fn":"ValidatePinName","ok":null}
+{"args":["éHELLO"],"fn":"ValidatePinName","ok":null}
+{"args":["a{name} has {count} items"],"fn":"ValidatePinName","ok":null}
+{"args":["trailing.abc"],"fn":"ValidatePinName","ok":null}
+{"args":["hellotrailing."],"fn":"ValidatePinName","ok":null}
+{"args":["a😀b😀c﻿bom"],"fn":"ValidatePinName","ok":null}
+{"args":["abchello"],"fn":"ValidatePinName","ok":null}
+{"args":["emoji 👍🏽 mixtrailing."],"fn":"ValidatePinName","ok":null}
+{"args":["{name} has {count} items日本語のテキスト"],"fn":"ValidatePinName","ok":null}
+{"args":["a.b.cHello World"],"fn":"ValidatePinName","ok":null}
+{"args":["tab\tseparatedsrc/a/b.ts"],"fn":"ValidatePinName","ok":null}
+{"args":["ns:key.pathns:key.path"],"fn":"ValidatePinName","ok":null}
+{"args":["abc{name} has {count} items"],"fn":"ValidatePinName","ok":null}
+{"args":["emoji 👍🏽 mix  padded  "],"fn":"ValidatePinName","ok":null}
+{"args":["straßeabc"],"fn":"ValidatePinName","ok":null}
+{"args":["﻿bomstraße"],"fn":"ValidatePinName","ok":null}
+{"args":["ékey_name-1"],"fn":"ValidatePinName","ok":null}
+{"args":["a😀b😀cHELLO"],"fn":"ValidatePinName","ok":null}
+{"args":[":İstanbul"],"fn":"ValidatePinName","ok":null}
+{"args":["aa.b.c"],"fn":"ValidatePinName","ok":null}
+{"args":["😀a.b.c"],"fn":"ValidatePinName","ok":null}
+{"args":["a😀b😀cab"],"fn":"ValidatePinName","ok":null}
+{"args":["key_name-1😀"],"fn":"ValidatePinName","ok":null}
+{"args":["abcHello World"],"fn":"ValidatePinName","ok":null}
+{"args":["é:"],"fn":"ValidatePinName","ok":null}
+{"args":["./x/**/*.jsonabc"],"fn":"ValidatePinName","ok":null}
+{"args":["{name} has {count} itemsΣΊΣΥΦΟΣ"],"fn":"ValidatePinName","ok":null}
+{"args":["  padded  a..b"],"fn":"ValidatePinName","ok":null}
+{"args":["ΣΊΣΥΦΟΣ./x/**/*.json"],"fn":"ValidatePinName","ok":null}
+{"args":["a..b﻿bom"],"fn":"ValidatePinName","ok":null}
+{"args":["İstanbulab"],"fn":"ValidatePinName","ok":null}
+{"args":["a😀b😀ca"],"fn":"ValidatePinName","ok":null}
+{"args":["src/a/b.tsİstanbul"],"fn":"ValidatePinName","ok":null}
+{"args":["{name} has {count} items﻿bom"],"fn":"ValidatePinName","ok":null}
+{"args":["ab﻿bom"],"fn":"ValidatePinName","ok":null}
+{"args":["ünïcödéemoji 👍🏽 mix"],"fn":"ValidatePinName","ok":null}
+{"args":["a😀b😀c./x/**/*.json"],"fn":"ValidatePinName","ok":null}
+{"args":["a:b:ca.b.c"],"fn":"ValidatePinName","ok":null}
+{"args":["a.b.ca..b"],"fn":"ValidatePinName","ok":null}
+{"args":[".leadinga:b:c"],"fn":"ValidatePinName","ok":null}
+{"args":[".leadingemoji 👍🏽 mix"],"fn":"ValidatePinName","ok":null}
+{"args":["hello worldHELLO"],"fn":"ValidatePinName","ok":null}
+{"args":["abhello"],"fn":"ValidatePinName","ok":null}
+{"args":["ns:key.patha:b:c"],"fn":"ValidatePinName","ok":null}
+{"args":[".leadingΣΊΣΥΦΟΣ"],"fn":"ValidatePinName","ok":null}
+{"args":["emoji 👍🏽 mix{name} has {count} items"],"fn":"ValidatePinName","ok":null}
+{"args":["HELLOİstanbul"],"fn":"ValidatePinName","ok":null}
+{"args":["Hello World.leading"],"fn":"ValidatePinName","ok":null}
+{"args":["hello worldİstanbul"],"fn":"ValidatePinName","ok":null}
+{"args":[":a"],"fn":"ValidatePinName","ok":null}
+{"args":[":  padded  "],"fn":"ValidatePinName","ok":null}
+{"args":["trailing../x/**/*.json"],"fn":"ValidatePinName","ok":null}
+{"args":["straßekey_name-1"],"fn":"ValidatePinName","ok":null}
+{"args":["abtab\tseparated"],"fn":"ValidatePinName","ok":null}
+{"args":["a😀b😀ca..b"],"fn":"ValidatePinName","ok":null}
+{"args":["aHELLO"],"fn":"ValidatePinName","ok":null}
+{"args":["hello worlda:b:c"],"fn":"ValidatePinName","ok":null}
+{"args":["hello﻿bom"],"fn":"ValidatePinName","ok":null}
+{"args":["  padded  a😀b😀c"],"fn":"ValidatePinName","ok":null}
+{"args":["ünïcödé😀"],"fn":"ValidatePinName","ok":null}
+{"args":["src/a/b.tsΣΊΣΥΦΟΣ"],"fn":"ValidatePinName","ok":null}
+{"args":["hello worldline1\nline2"],"fn":"ValidatePinName","ok":null}
+{"args":["hello world😀"],"fn":"ValidatePinName","ok":null}
+{"args":["ΣΊΣΥΦΟΣé"],"fn":"ValidatePinName","ok":null}
+{"args":[":trailing."],"fn":"ValidatePinName","ok":null}
+{"args":["trailing.src/a/b.ts"],"fn":"ValidatePinName","ok":null}
+{"args":["İstanbul:"],"fn":"ValidatePinName","ok":null}
+{"args":["héllo wörld"],"fn":"ValidatePinName","ok":null}
+{"args":["👍🏽 thumbs"],"fn":"ValidatePinName","ok":null}
+{"args":["日本語"],"fn":"ValidatePinName","ok":null}
+{"args":["ılık ırmak"],"fn":"ValidatePinName","ok":null}
+{"args":["👨‍👩‍👧 family"],"fn":"ValidatePinName","ok":null}
+{"args":["a b"],"fn":"ValidatePinName","ok":null}
+{"args":["a😀b"],"fn":"ValidatePinName","ok":null}
+{"args":["a²b x½ y①"],"fn":"ValidatePinName","ok":null}
+{"args":["aⅠb Ⅻ"],"fn":"ValidatePinName","ok":null}
+{"args":["a𐐀b 𝐀bc"],"fn":"ValidatePinName","ok":null}
+{"args":["कि ٣٤"],"fn":"ValidatePinName","ok":null}
+{"args":[100,false],"fn":"CheckBlockSizeFlat","ok":null}
+{"args":[0,false],"fn":"CheckBlockSizeFlat","ok":null}
+{"args":[100,true],"fn":"CheckBlockSizeFlat","ok":null}
+{"args":[9223372036854775807,true],"fn":"CheckBlockSizeFlat","ok":null}
+{"args":[1,true],"fn":"CheckBlockSizeFlat","ok":null}
+{"args":[7,false],"fn":"CheckBlockSizeFlat","ok":null}
+{"args":[2,false],"fn":"CheckBlockSizeFlat","ok":null}
+{"args":[42,true],"fn":"CheckBlockSizeFlat","ok":null}
+{"args":[9223372036854775807,false],"error":"produced block is over 2MiB: big blocks can't be exchanged with other peers. consider using UnixFS for automatic chunking of bigger files, or pass --allow-big-block to override","fn":"CheckBlockSizeFlat"}
+{"args":[2147483647,false],"error":"produced block is over 2MiB: big blocks can't be exchanged with other peers. consider using UnixFS for automatic chunking of bigger files, or pass --allow-big-block to override","fn":"CheckBlockSizeFlat"}
+{"args":[42,false],"fn":"CheckBlockSizeFlat","ok":null}
+{"args":[1,false],"fn":"CheckBlockSizeFlat","ok":null}
+{"args":[255,true],"fn":"CheckBlockSizeFlat","ok":null}
+{"args":[2,true],"fn":"CheckBlockSizeFlat","ok":null}
+{"args":[7,true],"fn":"CheckBlockSizeFlat","ok":null}
+{"args":[2147483647,true],"fn":"CheckBlockSizeFlat","ok":null}
+{"args":[0,true],"fn":"CheckBlockSizeFlat","ok":null}
+{"args":[255,false],"fn":"CheckBlockSizeFlat","ok":null}
+{"args":[2147483648,false],"error":"produced block is over 2MiB: big blocks can't be exchanged with other peers. consider using UnixFS for automatic chunking of bigger files, or pass --allow-big-block to override","fn":"CheckBlockSizeFlat"}
+{"args":[9007199254740993,false],"error":"produced block is over 2MiB: big blocks can't be exchanged with other peers. consider using UnixFS for automatic chunking of bigger files, or pass --allow-big-block to override","fn":"CheckBlockSizeFlat"}
+{"args":[":"],"error":"invalid path \":\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["hello world"],"error":"invalid path \"hello world\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["ab"],"error":"invalid path \"ab\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["a:b:c./x/**/*.json"],"error":"invalid path \"a:b:c./x/**/*.json\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["trailing."],"error":"invalid path \"trailing.\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["src/a/b.ts"],"error":"invalid path \"src/a/b.ts\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["ünïcödé"],"error":"invalid path \"ünïcödé\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["hello😀"],"error":"invalid path \"hello😀\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["😀"],"error":"invalid path \"😀\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["İstanbul"],"error":"invalid path \"İstanbul\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":[".leading"],"error":"invalid path \".leading\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["straße"],"error":"invalid path \"straße\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["日本語のテキスト"],"error":"invalid path \"日本語のテキスト\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["﻿bom"],"error":"invalid path \"\\ufeffbom\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["a"],"error":"invalid path \"a\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["日本語のテキストab"],"error":"invalid path \"日本語のテキストab\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["ΣΊΣΥΦΟΣ"],"error":"invalid path \"ΣΊΣΥΦΟΣ\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["hello worldhello"],"error":"invalid path \"hello worldhello\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["tab\tseparatedtrailing."],"error":"invalid path \"tab\\tseparatedtrailing.\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["line1\nline2"],"error":"invalid path \"line1\\nline2\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":[":﻿bom"],"error":"invalid path \":\\ufeffbom\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":[""],"error":"invalid path \"\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["Hello World"],"error":"invalid path \"Hello World\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["a.b.c"],"error":"invalid path \"a.b.c\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["emoji 👍🏽 mix"],"error":"invalid path \"emoji 👍🏽 mix\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["a:b:c"],"error":"invalid path \"a:b:c\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["ünïcödé./x/**/*.json"],"error":"invalid path \"ünïcödé./x/**/*.json\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["abc"],"error":"invalid path \"abc\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["a..b"],"error":"invalid path \"a..b\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["straßea😀b😀c"],"error":"invalid path \"straßea😀b😀c\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["HELLO"],"error":"invalid path \"HELLO\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["key_name-1ünïcödé"],"error":"invalid path \"key_name-1ünïcödé\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["tab\tseparated"],"error":"invalid path \"tab\\tseparated\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["line1\nline2日本語のテキスト"],"error":"invalid path \"line1\\nline2日本語のテキスト\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["ns:key.path"],"error":"invalid path \"ns:key.path\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["emoji 👍🏽 mixé"],"error":"invalid path \"emoji 👍🏽 mixé\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["hello worldHello World"],"error":"invalid path \"hello worldHello World\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["./x/**/*.json"],"error":"invalid path \"./x/**/*.json\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["abab"],"error":"invalid path \"abab\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["{name} has {count} items"],"error":"invalid path \"{name} has {count} items\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["ns:key.path:"],"error":"invalid path \"ns:key.path:\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["ΣΊΣΥΦΟΣns:key.path"],"error":"invalid path \"ΣΊΣΥΦΟΣns:key.path\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["éa:b:c"],"error":"invalid path \"éa:b:c\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["src/a/b.tsemoji 👍🏽 mix"],"error":"invalid path \"src/a/b.tsemoji 👍🏽 mix\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["hello"],"error":"invalid path \"hello\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["é"],"error":"invalid path \"é\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["﻿bomHELLO"],"error":"invalid path \"\\ufeffbomHELLO\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["line1\nline2a:b:c"],"error":"invalid path \"line1\\nline2a:b:c\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["abİstanbul"],"error":"invalid path \"abİstanbul\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["aabc"],"error":"invalid path \"aabc\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["a😀b😀c"],"error":"invalid path \"a😀b😀c\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":[":a..b"],"error":"invalid path \":a..b\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["emoji 👍🏽 mixHELLO"],"error":"invalid path \"emoji 👍🏽 mixHELLO\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["İstanbultab\tseparated"],"error":"invalid path \"İstanbultab\\tseparated\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["key_name-1"],"error":"invalid path \"key_name-1\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["İstanbulé"],"error":"invalid path \"İstanbulé\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["helloHELLO"],"error":"invalid path \"helloHELLO\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["  padded  "],"error":"invalid path \"  padded  \": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["{name} has {count} itemsünïcödé"],"error":"invalid path \"{name} has {count} itemsünïcödé\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["éΣΊΣΥΦΟΣ"],"error":"invalid path \"éΣΊΣΥΦΟΣ\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["aa.b.c"],"error":"invalid path \"aa.b.c\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["line1\nline2key_name-1"],"error":"invalid path \"line1\\nline2key_name-1\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":[".leadinga.b.c"],"error":"invalid path \".leadinga.b.c\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":[".leadingstraße"],"error":"invalid path \".leadingstraße\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["a.b.c./x/**/*.json"],"error":"invalid path \"a.b.c./x/**/*.json\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["abctab\tseparated"],"error":"invalid path \"abctab\\tseparated\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["😀😀"],"error":"invalid path \"😀😀\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["trailing.a"],"error":"invalid path \"trailing.a\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["key_name-1ΣΊΣΥΦΟΣ"],"error":"invalid path \"key_name-1ΣΊΣΥΦΟΣ\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["emoji 👍🏽 mix日本語のテキスト"],"error":"invalid path \"emoji 👍🏽 mix日本語のテキスト\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["  padded  日本語のテキスト"],"error":"invalid path \"  padded  日本語のテキスト\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["İstanbulİstanbul"],"error":"invalid path \"İstanbulİstanbul\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["tab\tseparatedns:key.path"],"error":"invalid path \"tab\\tseparatedns:key.path\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["ns:key.pathHELLO"],"error":"invalid path \"ns:key.pathHELLO\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["a..ba.b.c"],"error":"invalid path \"a..ba.b.c\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["ünïcödé日本語のテキスト"],"error":"invalid path \"ünïcödé日本語のテキスト\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["éns:key.path"],"error":"invalid path \"éns:key.path\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":[":a"],"error":"invalid path \":a\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["emoji 👍🏽 mix{name} has {count} items"],"error":"invalid path \"emoji 👍🏽 mix{name} has {count} items\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["straßehello world"],"error":"invalid path \"straßehello world\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["src/a/b.tsa..b"],"error":"invalid path \"src/a/b.tsa..b\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["emoji 👍🏽 mix.leading"],"error":"invalid path \"emoji 👍🏽 mix.leading\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["tab\tseparated{name} has {count} items"],"error":"invalid path \"tab\\tseparated{name} has {count} items\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["abcline1\nline2"],"error":"invalid path \"abcline1\\nline2\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["日本語のテキストünïcödé"],"error":"invalid path \"日本語のテキストünïcödé\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":[":ΣΊΣΥΦΟΣ"],"error":"invalid path \":ΣΊΣΥΦΟΣ\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["﻿bomline1\nline2"],"error":"invalid path \"\\ufeffbomline1\\nline2\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["emoji 👍🏽 mixab"],"error":"invalid path \"emoji 👍🏽 mixab\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["HELLO.leading"],"error":"invalid path \"HELLO.leading\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["abca😀b😀c"],"error":"invalid path \"abca😀b😀c\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["::"],"error":"invalid path \"::\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["  padded  a"],"error":"invalid path \"  padded  a\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":[":é"],"error":"invalid path \":é\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["ΣΊΣΥΦΟΣ./x/**/*.json"],"error":"invalid path \"ΣΊΣΥΦΟΣ./x/**/*.json\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["éab"],"error":"invalid path \"éab\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["{name} has {count} items  padded  "],"error":"invalid path \"{name} has {count} items  padded  \": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["tab\tseparated日本語のテキスト"],"error":"invalid path \"tab\\tseparated日本語のテキスト\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["emoji 👍🏽 mixabc"],"error":"invalid path \"emoji 👍🏽 mixabc\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["src/a/b.tsünïcödé"],"error":"invalid path \"src/a/b.tsünïcödé\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["straße﻿bom"],"error":"invalid path \"straße\\ufeffbom\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["key_name-1abc"],"error":"invalid path \"key_name-1abc\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["日本語のテキスト./x/**/*.json"],"error":"invalid path \"日本語のテキスト./x/**/*.json\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["ab﻿bom"],"error":"invalid path \"ab\\ufeffbom\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["étab\tseparated"],"error":"invalid path \"étab\\tseparated\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["abc  padded  "],"error":"invalid path \"abc  padded  \": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":[":ns:key.path"],"error":"invalid path \":ns:key.path\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["ahello world"],"error":"invalid path \"ahello world\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["a.b.cemoji 👍🏽 mix"],"error":"invalid path \"a.b.cemoji 👍🏽 mix\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["ns:key.pathabc"],"error":"invalid path \"ns:key.pathabc\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["key_name-1.leading"],"error":"invalid path \"key_name-1.leading\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["ünïcödéa.b.c"],"error":"invalid path \"ünïcödéa.b.c\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["emoji 👍🏽 mix😀"],"error":"invalid path \"emoji 👍🏽 mix😀\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["tab\tseparatedΣΊΣΥΦΟΣ"],"error":"invalid path \"tab\\tseparatedΣΊΣΥΦΟΣ\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["hello worldΣΊΣΥΦΟΣ"],"error":"invalid path \"hello worldΣΊΣΥΦΟΣ\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":[":emoji 👍🏽 mix"],"error":"invalid path \":emoji 👍🏽 mix\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["abHELLO"],"error":"invalid path \"abHELLO\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":[".leadingHello World"],"error":"invalid path \".leadingHello World\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["tab\tseparated.leading"],"error":"invalid path \"tab\\tseparated.leading\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["﻿bomemoji 👍🏽 mix"],"error":"invalid path \"\\ufeffbomemoji 👍🏽 mix\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["ΣΊΣΥΦΟΣİstanbul"],"error":"invalid path \"ΣΊΣΥΦΟΣİstanbul\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":[":line1\nline2"],"error":"invalid path \":line1\\nline2\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["HELLOsrc/a/b.ts"],"error":"invalid path \"HELLOsrc/a/b.ts\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["./x/**/*.jsonİstanbul"],"error":"invalid path \"./x/**/*.jsonİstanbul\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["aba:b:c"],"error":"invalid path \"aba:b:c\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["src/a/b.tsİstanbul"],"error":"invalid path \"src/a/b.tsİstanbul\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["tab\tseparateda"],"error":"invalid path \"tab\\tseparateda\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["hello{name} has {count} items"],"error":"invalid path \"hello{name} has {count} items\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["İstanbulabc"],"error":"invalid path \"İstanbulabc\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["ünïcödétrailing."],"error":"invalid path \"ünïcödétrailing.\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["straße:"],"error":"invalid path \"straße:\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["a:b:cns:key.path"],"error":"invalid path \"a:b:cns:key.path\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["hello worldİstanbul"],"error":"invalid path \"hello worldİstanbul\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["a😀b😀cline1\nline2"],"error":"invalid path \"a😀b😀cline1\\nline2\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["﻿bomtrailing."],"error":"invalid path \"\\ufeffbomtrailing.\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["a..bHELLO"],"error":"invalid path \"a..bHELLO\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["HELLO:"],"error":"invalid path \"HELLO:\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["a:b:c😀"],"error":"invalid path \"a:b:c😀\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["İstanbulns:key.path"],"error":"invalid path \"İstanbulns:key.path\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["aa..b"],"error":"invalid path \"aa..b\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["日本語のテキスト.leading"],"error":"invalid path \"日本語のテキスト.leading\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["😀  padded  "],"error":"invalid path \"😀  padded  \": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["tab\tseparateda:b:c"],"error":"invalid path \"tab\\tseparateda:b:c\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["a😀b😀cstraße"],"error":"invalid path \"a😀b😀cstraße\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["Hello World😀"],"error":"invalid path \"Hello World😀\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["  padded  ΣΊΣΥΦΟΣ"],"error":"invalid path \"  padded  ΣΊΣΥΦΟΣ\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["éabc"],"error":"invalid path \"éabc\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["atrailing."],"error":"invalid path \"atrailing.\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["abc日本語のテキスト"],"error":"invalid path \"abc日本語のテキスト\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["日本語のテキストHELLO"],"error":"invalid path \"日本語のテキストHELLO\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["a.b.c{name} has {count} items"],"error":"invalid path \"a.b.c{name} has {count} items\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["  padded  é"],"error":"invalid path \"  padded  é\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["é﻿bom"],"error":"invalid path \"é\\ufeffbom\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["a..bkey_name-1"],"error":"invalid path \"a..bkey_name-1\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["﻿bomhello world"],"error":"invalid path \"\\ufeffbomhello world\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["tab\tseparatedsrc/a/b.ts"],"error":"invalid path \"tab\\tseparatedsrc/a/b.ts\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["a./x/**/*.json"],"error":"invalid path \"a./x/**/*.json\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["ΣΊΣΥΦΟΣsrc/a/b.ts"],"error":"invalid path \"ΣΊΣΥΦΟΣsrc/a/b.ts\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["a.b.c.leading"],"error":"invalid path \"a.b.c.leading\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["a..b./x/**/*.json"],"error":"invalid path \"a..b./x/**/*.json\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["./x/**/*.json  padded  "],"error":"invalid path \"./x/**/*.json  padded  \": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["{name} has {count} itemshello world"],"error":"invalid path \"{name} has {count} itemshello world\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["straßetab\tseparated"],"error":"invalid path \"straßetab\\tseparated\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["a:b:cİstanbul"],"error":"invalid path \"a:b:cİstanbul\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["HELLOab"],"error":"invalid path \"HELLOab\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["straßehello"],"error":"invalid path \"straßehello\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["a😀b😀chello world"],"error":"invalid path \"a😀b😀chello world\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["./x/**/*.jsontab\tseparated"],"error":"invalid path \"./x/**/*.jsontab\\tseparated\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["Hello World./x/**/*.json"],"error":"invalid path \"Hello World./x/**/*.json\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["hello worldns:key.path"],"error":"invalid path \"hello worldns:key.path\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["{name} has {count} itemsabc"],"error":"invalid path \"{name} has {count} itemsabc\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["helloa😀b😀c"],"error":"invalid path \"helloa😀b😀c\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["😀hello world"],"error":"invalid path \"😀hello world\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["é  padded  "],"error":"invalid path \"é  padded  \": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["ns:key.path.leading"],"error":"invalid path \"ns:key.path.leading\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["{name} has {count} itemstrailing."],"error":"invalid path \"{name} has {count} itemstrailing.\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["a.b.ca😀b😀c"],"error":"invalid path \"a.b.ca😀b😀c\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["a:b:c  padded  "],"error":"invalid path \"a:b:c  padded  \": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["abhello world"],"error":"invalid path \"abhello world\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["ΣΊΣΥΦΟΣ😀"],"error":"invalid path \"ΣΊΣΥΦΟΣ😀\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["aİstanbul"],"error":"invalid path \"aİstanbul\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["trailing.ünïcödé"],"error":"invalid path \"trailing.ünïcödé\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["aé"],"error":"invalid path \"aé\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["a..bemoji 👍🏽 mix"],"error":"invalid path \"a..bemoji 👍🏽 mix\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["a:b:cünïcödé"],"error":"invalid path \"a:b:cünïcödé\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["ünïcödétab\tseparated"],"error":"invalid path \"ünïcödétab\\tseparated\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["trailing.a:b:c"],"error":"invalid path \"trailing.a:b:c\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["key_name-1trailing."],"error":"invalid path \"key_name-1trailing.\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["{name} has {count} itemsé"],"error":"invalid path \"{name} has {count} itemsé\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["a:b:c{name} has {count} items"],"error":"invalid path \"a:b:c{name} has {count} items\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["tab\tseparated:"],"error":"invalid path \"tab\\tseparated:\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["ünïcödé{name} has {count} items"],"error":"invalid path \"ünïcödé{name} has {count} items\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["line1\nline2emoji 👍🏽 mix"],"error":"invalid path \"line1\\nline2emoji 👍🏽 mix\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["key_name-1a..b"],"error":"invalid path \"key_name-1a..b\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["﻿bomabc"],"error":"invalid path \"\\ufeffbomabc\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["HELLO﻿bom"],"error":"invalid path \"HELLO\\ufeffbom\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["hello worldtab\tseparated"],"error":"invalid path \"hello worldtab\\tseparated\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["{name} has {count} itemsline1\nline2"],"error":"invalid path \"{name} has {count} itemsline1\\nline2\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["ns:key.pathstraße"],"error":"invalid path \"ns:key.pathstraße\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":[".leading.leading"],"error":"invalid path \".leading.leading\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["./x/**/*.jsonhello"],"error":"invalid path \"./x/**/*.jsonhello\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["héllo wörld"],"error":"invalid path \"héllo wörld\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["👍🏽 thumbs"],"error":"invalid path \"👍🏽 thumbs\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["日本語"],"error":"invalid path \"日本語\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["ılık ırmak"],"error":"invalid path \"ılık ırmak\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["👨‍👩‍👧 family"],"error":"invalid path \"👨\\u200d👩\\u200d👧 family\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["a b"],"error":"invalid path \"a\\u00a0b\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["a😀b"],"error":"invalid path \"a😀b\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["a²b x½ y①"],"error":"invalid path \"a²b x½ y①\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["aⅠb Ⅻ"],"error":"invalid path \"aⅠb Ⅻ\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["a𐐀b 𝐀bc"],"error":"invalid path \"a𐐀b 𝐀bc\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["कि ٣٤"],"error":"invalid path \"कि ٣٤\": path does not have enough components","fn":"PathOrCidPathFlat"}
+{"args":["tab\tseparated"],"error":"invalid path \"tab\\tseparated\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["{name} has {count} items"],"error":"invalid path \"{name} has {count} items\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["日本語のテキスト"],"error":"invalid path \"日本語のテキスト\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["é"],"error":"invalid path \"é\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["line1\nline2"],"error":"invalid path \"line1\\nline2\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["😀"],"error":"invalid path \"😀\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["ab"],"error":"invalid path \"ab\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["HELLO"],"error":"invalid path \"HELLO\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["ΣΊΣΥΦΟΣ"],"error":"invalid path \"ΣΊΣΥΦΟΣ\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["a.b.c"],"error":"invalid path \"a.b.c\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["Hello World"],"error":"invalid path \"Hello World\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":[":"],"error":"invalid path \":\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["straße"],"error":"invalid path \"straße\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["  padded  "],"error":"invalid path \"  padded  \": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["hello world"],"error":"invalid path \"hello world\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["emoji 👍🏽 mix"],"error":"invalid path \"emoji 👍🏽 mix\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["trailing."],"error":"invalid path \"trailing.\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["ns:key.path"],"error":"invalid path \"ns:key.path\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["emoji 👍🏽 mixab"],"error":"invalid path \"emoji 👍🏽 mixab\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["src/a/b.ts"],"error":"invalid path \"src/a/b.ts\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["a:b:chello world"],"error":"invalid path \"a:b:chello world\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["hello"],"error":"invalid path \"hello\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["a"],"error":"invalid path \"a\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["aba😀b😀c"],"error":"invalid path \"aba😀b😀c\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["./x/**/*.json"],"error":"invalid path \"./x/**/*.json\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["﻿bom"],"error":"invalid path \"\\ufeffbom\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":[""],"error":"invalid path \"\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["./x/**/*.jsoné"],"error":"invalid path \"./x/**/*.jsoné\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["ünïcödéa:b:c"],"error":"invalid path \"ünïcödéa:b:c\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["İstanbul"],"error":"invalid path \"İstanbul\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":[".leading"],"error":"invalid path \".leading\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["hello worldhello"],"error":"invalid path \"hello worldhello\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["abc"],"error":"invalid path \"abc\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["straßea.b.c"],"error":"invalid path \"straßea.b.c\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["HELLOa..b"],"error":"invalid path \"HELLOa..b\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["😀ab"],"error":"invalid path \"😀ab\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["ΣΊΣΥΦΟΣtrailing."],"error":"invalid path \"ΣΊΣΥΦΟΣtrailing.\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":[":a:b:c"],"error":"invalid path \":a:b:c\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":[".leading:"],"error":"invalid path \".leading:\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["a😀b😀cab"],"error":"invalid path \"a😀b😀cab\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["emoji 👍🏽 mixemoji 👍🏽 mix"],"error":"invalid path \"emoji 👍🏽 mixemoji 👍🏽 mix\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["日本語のテキストtab\tseparated"],"error":"invalid path \"日本語のテキストtab\\tseparated\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["Hello WorldHello World"],"error":"invalid path \"Hello WorldHello World\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["line1\nline2key_name-1"],"error":"invalid path \"line1\\nline2key_name-1\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["a:b:cHELLO"],"error":"invalid path \"a:b:cHELLO\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["éünïcödé"],"error":"invalid path \"éünïcödé\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["src/a/b.tskey_name-1"],"error":"invalid path \"src/a/b.tskey_name-1\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["ünïcödé"],"error":"invalid path \"ünïcödé\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["a..b"],"error":"invalid path \"a..b\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["a:b:c"],"error":"invalid path \"a:b:c\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["key_name-1"],"error":"invalid path \"key_name-1\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["a日本語のテキスト"],"error":"invalid path \"a日本語のテキスト\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["😀a.b.c"],"error":"invalid path \"😀a.b.c\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["a.b.cns:key.path"],"error":"invalid path \"a.b.cns:key.path\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["helloab"],"error":"invalid path \"helloab\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["﻿bomline1\nline2"],"error":"invalid path \"\\ufeffbomline1\\nline2\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["HELLOHello World"],"error":"invalid path \"HELLOHello World\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["hello worldünïcödé"],"error":"invalid path \"hello worldünïcödé\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["😀hello"],"error":"invalid path \"😀hello\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["hello worldemoji 👍🏽 mix"],"error":"invalid path \"hello worldemoji 👍🏽 mix\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["straße😀"],"error":"invalid path \"straße😀\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["a😀b😀c"],"error":"invalid path \"a😀b😀c\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["éΣΊΣΥΦΟΣ"],"error":"invalid path \"éΣΊΣΥΦΟΣ\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["ΣΊΣΥΦΟΣİstanbul"],"error":"invalid path \"ΣΊΣΥΦΟΣİstanbul\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["{name} has {count} items{name} has {count} items"],"error":"invalid path \"{name} has {count} items{name} has {count} items\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["﻿bom.leading"],"error":"invalid path \"\\ufeffbom.leading\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["helloa"],"error":"invalid path \"helloa\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["key_name-1Hello World"],"error":"invalid path \"key_name-1Hello World\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["  padded  İstanbul"],"error":"invalid path \"  padded  İstanbul\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["src/a/b.tsHello World"],"error":"invalid path \"src/a/b.tsHello World\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["a:b:cline1\nline2"],"error":"invalid path \"a:b:cline1\\nline2\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["a..bkey_name-1"],"error":"invalid path \"a..bkey_name-1\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["İstanbul﻿bom"],"error":"invalid path \"İstanbul\\ufeffbom\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["./x/**/*.jsonline1\nline2"],"error":"invalid path \"./x/**/*.jsonline1\\nline2\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["{name} has {count} itemsstraße"],"error":"invalid path \"{name} has {count} itemsstraße\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["😀./x/**/*.json"],"error":"invalid path \"😀./x/**/*.json\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["a..bstraße"],"error":"invalid path \"a..bstraße\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["aΣΊΣΥΦΟΣ"],"error":"invalid path \"aΣΊΣΥΦΟΣ\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["line1\nline2./x/**/*.json"],"error":"invalid path \"line1\\nline2./x/**/*.json\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["abc./x/**/*.json"],"error":"invalid path \"abc./x/**/*.json\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["abΣΊΣΥΦΟΣ"],"error":"invalid path \"abΣΊΣΥΦΟΣ\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["key_name-1a😀b😀c"],"error":"invalid path \"key_name-1a😀b😀c\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":[".leadingΣΊΣΥΦΟΣ"],"error":"invalid path \".leadingΣΊΣΥΦΟΣ\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["./x/**/*.json😀"],"error":"invalid path \"./x/**/*.json😀\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["a..b  padded  "],"error":"invalid path \"a..b  padded  \": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["HELLO./x/**/*.json"],"error":"invalid path \"HELLO./x/**/*.json\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["a.b.c😀"],"error":"invalid path \"a.b.c😀\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["ünïcödé./x/**/*.json"],"error":"invalid path \"ünïcödé./x/**/*.json\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["abcHELLO"],"error":"invalid path \"abcHELLO\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["emoji 👍🏽 mix{name} has {count} items"],"error":"invalid path \"emoji 👍🏽 mix{name} has {count} items\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["  padded  ﻿bom"],"error":"invalid path \"  padded  \\ufeffbom\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["trailing.tab\tseparated"],"error":"invalid path \"trailing.tab\\tseparated\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["{name} has {count} itemskey_name-1"],"error":"invalid path \"{name} has {count} itemskey_name-1\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["a:b:cé"],"error":"invalid path \"a:b:cé\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["aba..b"],"error":"invalid path \"aba..b\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["Hello Worldtab\tseparated"],"error":"invalid path \"Hello Worldtab\\tseparated\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["abstraße"],"error":"invalid path \"abstraße\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["emoji 👍🏽 mixΣΊΣΥΦΟΣ"],"error":"invalid path \"emoji 👍🏽 mixΣΊΣΥΦΟΣ\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["Hello Worldhello world"],"error":"invalid path \"Hello Worldhello world\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["a.b.ca..b"],"error":"invalid path \"a.b.ca..b\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["  padded  trailing."],"error":"invalid path \"  padded  trailing.\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["abcline1\nline2"],"error":"invalid path \"abcline1\\nline2\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["Hello Worldemoji 👍🏽 mix"],"error":"invalid path \"Hello Worldemoji 👍🏽 mix\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["tab\tseparated:"],"error":"invalid path \"tab\\tseparated:\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["a:b:ctab\tseparated"],"error":"invalid path \"a:b:ctab\\tseparated\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["日本語のテキストkey_name-1"],"error":"invalid path \"日本語のテキストkey_name-1\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["a😀b😀cline1\nline2"],"error":"invalid path \"a😀b😀cline1\\nline2\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["trailing.ns:key.path"],"error":"invalid path \"trailing.ns:key.path\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["hello worldab"],"error":"invalid path \"hello worldab\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["  padded  line1\nline2"],"error":"invalid path \"  padded  line1\\nline2\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["  padded  .leading"],"error":"invalid path \"  padded  .leading\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["hello world.leading"],"error":"invalid path \"hello world.leading\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["ünïcödéhello world"],"error":"invalid path \"ünïcödéhello world\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["😀﻿bom"],"error":"invalid path \"😀\\ufeffbom\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["hello world{name} has {count} items"],"error":"invalid path \"hello world{name} has {count} items\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["emoji 👍🏽 mix😀"],"error":"invalid path \"emoji 👍🏽 mix😀\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["ünïcödé日本語のテキスト"],"error":"invalid path \"ünïcödé日本語のテキスト\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["tab\tseparatedé"],"error":"invalid path \"tab\\tseparatedé\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["key_name-1a..b"],"error":"invalid path \"key_name-1a..b\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["Hello World./x/**/*.json"],"error":"invalid path \"Hello World./x/**/*.json\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["😀😀"],"error":"invalid path \"😀😀\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["emoji 👍🏽 mixhello"],"error":"invalid path \"emoji 👍🏽 mixhello\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["﻿bomkey_name-1"],"error":"invalid path \"\\ufeffbomkey_name-1\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["日本語のテキスト{name} has {count} items"],"error":"invalid path \"日本語のテキスト{name} has {count} items\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["ΣΊΣΥΦΟΣa.b.c"],"error":"invalid path \"ΣΊΣΥΦΟΣa.b.c\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["abcHello World"],"error":"invalid path \"abcHello World\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["a.b.c{name} has {count} items"],"error":"invalid path \"a.b.c{name} has {count} items\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["emoji 👍🏽 mixtab\tseparated"],"error":"invalid path \"emoji 👍🏽 mixtab\\tseparated\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["ünïcödéé"],"error":"invalid path \"ünïcödéé\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["hello world:"],"error":"invalid path \"hello world:\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["ünïcödéünïcödé"],"error":"invalid path \"ünïcödéünïcödé\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["hello{name} has {count} items"],"error":"invalid path \"hello{name} has {count} items\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":[".leadingİstanbul"],"error":"invalid path \".leadingİstanbul\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["src/a/b.tshello"],"error":"invalid path \"src/a/b.tshello\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["straße日本語のテキスト"],"error":"invalid path \"straße日本語のテキスト\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["😀é"],"error":"invalid path \"😀é\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["İstanbulemoji 👍🏽 mix"],"error":"invalid path \"İstanbulemoji 👍🏽 mix\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["﻿bom日本語のテキスト"],"error":"invalid path \"\\ufeffbom日本語のテキスト\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["ΣΊΣΥΦΟΣ😀"],"error":"invalid path \"ΣΊΣΥΦΟΣ😀\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["emoji 👍🏽 mixa:b:c"],"error":"invalid path \"emoji 👍🏽 mixa:b:c\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["Hello Worldé"],"error":"invalid path \"Hello Worldé\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["straße.leading"],"error":"invalid path \"straße.leading\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["ab:"],"error":"invalid path \"ab:\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["abc:"],"error":"invalid path \"abc:\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["{name} has {count} itemsΣΊΣΥΦΟΣ"],"error":"invalid path \"{name} has {count} itemsΣΊΣΥΦΟΣ\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["src/a/b.tstrailing."],"error":"invalid path \"src/a/b.tstrailing.\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["abcİstanbul"],"error":"invalid path \"abcİstanbul\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["hello.leading"],"error":"invalid path \"hello.leading\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["İstanbulabc"],"error":"invalid path \"İstanbulabc\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["日本語のテキストİstanbul"],"error":"invalid path \"日本語のテキストİstanbul\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["a:b:cabc"],"error":"invalid path \"a:b:cabc\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["日本語のテキストhello world"],"error":"invalid path \"日本語のテキストhello world\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":[":straße"],"error":"invalid path \":straße\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["éhello world"],"error":"invalid path \"éhello world\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["a.b.chello"],"error":"invalid path \"a.b.chello\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["emoji 👍🏽 mixé"],"error":"invalid path \"emoji 👍🏽 mixé\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["./x/**/*.json:"],"error":"invalid path \"./x/**/*.json:\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["İstanbula.b.c"],"error":"invalid path \"İstanbula.b.c\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["emoji 👍🏽 mixHELLO"],"error":"invalid path \"emoji 👍🏽 mixHELLO\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["line1\nline2src/a/b.ts"],"error":"invalid path \"line1\\nline2src/a/b.ts\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["straßea😀b😀c"],"error":"invalid path \"straßea😀b😀c\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["straßeΣΊΣΥΦΟΣ"],"error":"invalid path \"straßeΣΊΣΥΦΟΣ\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["abca:b:c"],"error":"invalid path \"abca:b:c\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":[":😀"],"error":"invalid path \":😀\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["ΣΊΣΥΦΟΣ  padded  "],"error":"invalid path \"ΣΊΣΥΦΟΣ  padded  \": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["﻿boma.b.c"],"error":"invalid path \"\\ufeffboma.b.c\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["hello﻿bom"],"error":"invalid path \"hello\\ufeffbom\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":[":abc"],"error":"invalid path \":abc\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["ünïcödéa"],"error":"invalid path \"ünïcödéa\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["Hello World{name} has {count} items"],"error":"invalid path \"Hello World{name} has {count} items\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":[":a.b.c"],"error":"invalid path \":a.b.c\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["ab./x/**/*.json"],"error":"invalid path \"ab./x/**/*.json\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["éHello World"],"error":"invalid path \"éHello World\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["helloİstanbul"],"error":"invalid path \"helloİstanbul\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["emoji 👍🏽 mixkey_name-1"],"error":"invalid path \"emoji 👍🏽 mixkey_name-1\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["  padded  a..b"],"error":"invalid path \"  padded  a..b\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["abc{name} has {count} items"],"error":"invalid path \"abc{name} has {count} items\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["ns:key.path﻿bom"],"error":"invalid path \"ns:key.path\\ufeffbom\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["﻿boma:b:c"],"error":"invalid path \"\\ufeffboma:b:c\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["aa:b:c"],"error":"invalid path \"aa:b:c\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["é.leading"],"error":"invalid path \"é.leading\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["src/a/b.tsa:b:c"],"error":"invalid path \"src/a/b.tsa:b:c\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["﻿bomtrailing."],"error":"invalid path \"\\ufeffbomtrailing.\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["İstanbula😀b😀c"],"error":"invalid path \"İstanbula😀b😀c\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":[":ab"],"error":"invalid path \":ab\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["emoji 👍🏽 mix./x/**/*.json"],"error":"invalid path \"emoji 👍🏽 mix./x/**/*.json\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["éemoji 👍🏽 mix"],"error":"invalid path \"éemoji 👍🏽 mix\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["ünïcödétrailing."],"error":"invalid path \"ünïcödétrailing.\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["hello worldtab\tseparated"],"error":"invalid path \"hello worldtab\\tseparated\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["./x/**/*.jsona"],"error":"invalid path \"./x/**/*.jsona\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["key_name-1a.b.c"],"error":"invalid path \"key_name-1a.b.c\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["a..bsrc/a/b.ts"],"error":"invalid path \"a..bsrc/a/b.ts\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["ünïcödéemoji 👍🏽 mix"],"error":"invalid path \"ünïcödéemoji 👍🏽 mix\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["./x/**/*.jsonΣΊΣΥΦΟΣ"],"error":"invalid path \"./x/**/*.jsonΣΊΣΥΦΟΣ\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["İstanbulHello World"],"error":"invalid path \"İstanbulHello World\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["İstanbulHELLO"],"error":"invalid path \"İstanbulHELLO\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["trailing.ünïcödé"],"error":"invalid path \"trailing.ünïcödé\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":[".leadingtab\tseparated"],"error":"invalid path \".leadingtab\\tseparated\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["src/a/b.tsab"],"error":"invalid path \"src/a/b.tsab\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["src/a/b.tshello world"],"error":"invalid path \"src/a/b.tshello world\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["héllo wörld"],"error":"invalid path \"héllo wörld\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["👍🏽 thumbs"],"error":"invalid path \"👍🏽 thumbs\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["日本語"],"error":"invalid path \"日本語\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["ılık ırmak"],"error":"invalid path \"ılık ırmak\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["👨‍👩‍👧 family"],"error":"invalid path \"👨\\u200d👩\\u200d👧 family\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["a b"],"error":"invalid path \"a\\u00a0b\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["a😀b"],"error":"invalid path \"a😀b\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["a²b x½ y①"],"error":"invalid path \"a²b x½ y①\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["aⅠb Ⅻ"],"error":"invalid path \"aⅠb Ⅻ\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["a𐐀b 𝐀bc"],"error":"invalid path \"a𐐀b 𝐀bc\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["कि ٣٤"],"error":"invalid path \"कि ٣٤\": path does not have enough components","fn":"CidFromArgFlat"}
+{"args":["a..b","a..b"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["helloé","﻿bom"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["ünïcödé","ab"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["éHELLO","😀"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["emoji 👍🏽 mix","ab"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["hello","a"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["ld","hello world"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["line1\nline2","straße"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["HELLO","  padded  key_name-1"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["😀","ns:key.path"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["emoji 👍🏽 mix","ns:key.path"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["hello","ll"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["emoji 👍🏽 mix","  padded  "],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["😀","{name} has {count} items"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["﻿bom","😀"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a.b.c","straße"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["hello","日本語のテキスト"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["./x/**/*.json","ékey_name-1"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a:b:c","  padded  "],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["İstanbul","😀"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["ab","src/a/b.ts"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["Hello World","﻿bomhello"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["./x/**/*.json","n"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["hello world","ns:key.path😀"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["emoji 👍🏽 mix","İstanbul"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["key_name-1line1\nline2","é"],"error":"failed to parse peer ID: invalid cid: invalid base36 character ('_')","fn":"CloneAddrInfoFlat"}
+{"args":["key_name-1","ΣΊΣΥΦΟΣHELLO"],"error":"failed to parse peer ID: invalid cid: invalid base36 character ('_')","fn":"CloneAddrInfoFlat"}
+{"args":["straße","ns:key.path"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["ト","日本語のテキスト"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["trailing.","a.b.c"],"error":"failed to parse peer ID: invalid cid: illegal base32 data at input byte 7","fn":"CloneAddrInfoFlat"}
+{"args":["a😀b😀c","HELLO"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["😀",".leading"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["ΣΥ","ΣΊΣΥΦΟΣ"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["emoji 👍🏽 mix","trailing."],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["line1\nline2ns:key.path",""],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":[":","a"],"error":"failed to parse peer ID: invalid cid: cid too short","fn":"CloneAddrInfoFlat"}
+{"args":["é","ünïcödé"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["HELLO","é"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a:b:c","HELLO"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a😀b😀c:","😀b"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["..b﻿","a..b﻿bom"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a..b",".."],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":[":",":"],"error":"failed to parse peer ID: invalid cid: cid too short","fn":"CloneAddrInfoFlat"}
+{"args":["ΣΊΣΥΦΟΣ  padded  ","  padded  "],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["İstanbul","tab\tseparated"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["日本語のテキストİstanbul","straße"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["日本語のテキスト","日本語のテキスト"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["{name} has {count} items","ns:key.path"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["é","ns:key.path"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["HELLO","éns:key.path"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":[".pat","ns:key.path"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["abc","c"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["O","HELLOab"],"error":"failed to parse peer ID: invalid cid: cid too short","fn":"CloneAddrInfoFlat"}
+{"args":["a:b:c",".leading"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["日本語のテキスト","é"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["  padded  ","a..b"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["straße﻿bom","  padded    padded  "],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["{name} has {count} itemsemoji 👍🏽 mix","trailing.key_name-1"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["trailing.","G."],"error":"failed to parse peer ID: invalid cid: illegal base32 data at input byte 7","fn":"CloneAddrInfoFlat"}
+{"args":["key_name-1","a:b:c"],"error":"failed to parse peer ID: invalid cid: invalid base36 character ('_')","fn":"CloneAddrInfoFlat"}
+{"args":["ünïcödé",".leading"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["ab",".leading"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["ns:key.path","İstanbul"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["é","hello world😀"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["ünïcödéa.b.c",":  padded  "],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["日本語のテキスト","キ"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["s:key.p","ns:key.path:"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["abc","line1\nline2"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["tab\tseparated","a.b.c"],"error":"failed to parse peer ID: invalid cid: illegal base32 data at input byte 2","fn":"CloneAddrInfoFlat"}
+{"args":["Hello World","ΣΊΣΥΦΟΣ"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["hello world","ΣΊΣΥΦΟΣ"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["trailing.","ΣΊΣΥΦΟΣ"],"error":"failed to parse peer ID: invalid cid: illegal base32 data at input byte 7","fn":"CloneAddrInfoFlat"}
+{"args":["日本語のテキスト","本語のテキス"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":[":","éΣΊΣΥΦΟΣ"],"error":"failed to parse peer ID: invalid cid: cid too short","fn":"CloneAddrInfoFlat"}
+{"args":["::","./x/**/*.json"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["./x/**/*.json","json"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["c","a:b:c"],"error":"failed to parse peer ID: invalid cid: cid too short","fn":"CloneAddrInfoFlat"}
+{"args":["İstanbul","日本語のテキスト"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["emoji 👍🏽 mix","i "],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["e","é"],"error":"failed to parse peer ID: invalid cid: cid too short","fn":"CloneAddrInfoFlat"}
+{"args":["","😀:"],"error":"failed to parse peer ID: invalid cid: cid too short","fn":"CloneAddrInfoFlat"}
+{"args":["日本語のテキスト","tab\tseparated"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["😀","line1\nline2"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["emoji 👍🏽 mix","hello"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["ns:key.path","trailing."],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["{name} has {count} items","straße"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["日本語のテキスト","のテキスト"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["  padded  ",""],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["ab","a:b:ctab\tseparated"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["日本語のテキスト",""],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["ΣΊΣΥΦΟΣ","Ο"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":[".leading","ab"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["","ΣΊΣΥΦΟΣ"],"error":"failed to parse peer ID: invalid cid: cid too short","fn":"CloneAddrInfoFlat"}
+{"args":["😀","{name} has {count} itemsİstanbul"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["ns:key.path","line1\nline2"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a😀b😀c","src/a/b.ts"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a.b.c","key_name-1"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["b.ts","a😀b😀csrc/a/b.ts"],"error":"failed to parse peer ID: invalid cid: illegal base32 data at input byte 0","fn":"CloneAddrInfoFlat"}
+{"args":["HELLO","HELLO"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["İstanbul",":"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["HELLOHello World",""],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["./x/**/*.json","a.b.cHELLO"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a😀b😀c","日本語のテキスト"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["İstanbul{name} has {count} items","a"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["tab\tseparated",":./x/**/*.json"],"error":"failed to parse peer ID: invalid cid: illegal base32 data at input byte 2","fn":"CloneAddrInfoFlat"}
+{"args":["straße",""],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["﻿bom",":"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["ünïcödé","d"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["😀ΣΊΣΥΦΟΣ","hello"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["./x/**/*.json",""],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a..b","trailing.é"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a😀b😀c","a😀b😀c"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["src/a/b.ts","日本語のテキスト"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":[":trai",":trailing."],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["W","hello world"],"error":"failed to parse peer ID: invalid cid: cid too short","fn":"CloneAddrInfoFlat"}
+{"args":["","a.b.chello"],"error":"failed to parse peer ID: invalid cid: cid too short","fn":"CloneAddrInfoFlat"}
+{"args":["a😀b😀chello","é"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["emoji 👍🏽 mixé","😀"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["ünïcödé","aba..b"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["😀","😀"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["ab","trailing."],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["{name} has {count} items","ab"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["./x/**/*.json","emoji 👍🏽 mix"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["😀","a"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["ünïcödé","a😀b😀c"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["  padded  ","abc"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["日本語のテキスト","{name} has {count} items"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["éé","./x/**/*.json"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["日本語のテキスト","a😀b😀c"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a:b:cline1\nline2",":b"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["  padded  src/a/b.ts","﻿bom"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a","ns:key.path"],"error":"failed to parse peer ID: invalid cid: cid too short","fn":"CloneAddrInfoFlat"}
+{"args":["helloİstanbul",".leading"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["😀","Hello World"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["ded  ./x/**/*.j","  padded  ./x/**/*.json"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["emoji 👍🏽 mix","🏽 M"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":[":","日本語のテキストabc"],"error":"failed to parse peer ID: invalid cid: cid too short","fn":"CloneAddrInfoFlat"}
+{"args":["a..b","..b"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a.b.c",".leading😀"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["キス","日本語のテキスト"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":[":","abc"],"error":"failed to parse peer ID: invalid cid: cid too short","fn":"CloneAddrInfoFlat"}
+{"args":["hello world","Hello World"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a","a"],"error":"failed to parse peer ID: invalid cid: cid too short","fn":"CloneAddrInfoFlat"}
+{"args":["é","日本語のテキストünïcödé"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["name-1","key_name-1"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":[":  padded  ","a.b.c"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["tab\tseparated","emoji 👍🏽 mixsrc/a/b.ts"],"error":"failed to parse peer ID: invalid cid: illegal base32 data at input byte 2","fn":"CloneAddrInfoFlat"}
+{"args":["İstanbulstraße","HELLO"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["src/a/b.tsΣΊΣΥΦΟΣ","emoji 👍🏽 mix"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["raili","trailing."],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["straße",".leading"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["HELLOİstanbul","a"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["{name} has {count} items","tab\tseparated"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a.b.c","trailing.ünïcödé"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["straße","raß"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["abc","abc"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["日本語のテキスト","😀"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":[".leading",":"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["trailing.{name} has {count} items","HELLOHELLO"],"error":"failed to parse peer ID: invalid cid: illegal base32 data at input byte 7","fn":"CloneAddrInfoFlat"}
+{"args":["src/a/b.ts","tab\tseparated"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["İstanbul",""],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["line1\nline2","a"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["ab","key_name-1:"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["🏽 mi","emoji 👍🏽 mix"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["é","é"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["ab","./x/**/*.json"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["😀","key_name-1"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["trailing.a:b:c","{name} has {count} items"],"error":"failed to parse peer ID: invalid cid: illegal base32 data at input byte 7","fn":"CloneAddrInfoFlat"}
+{"args":["İstanbul",".leading"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["hello world",".leading"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["hello world","L"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a😀b😀c","ünïcödé"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["hello","  padded  "],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["key_name-1","abc:"],"error":"failed to parse peer ID: invalid cid: invalid base36 character ('_')","fn":"CloneAddrInfoFlat"}
+{"args":["  padded  ","ns:key.path"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["abc","ab"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["Hello World","ab"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["./x/**/*.json","/**/*"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["llo Wo","Hello World"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a.b.c","src/a/b.ts"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["tab\tseparated","a:b:c"],"error":"failed to parse peer ID: invalid cid: illegal base32 data at input byte 2","fn":"CloneAddrInfoFlat"}
+{"args":["src/a/b.ts",":ab"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a.b.c日本語のテキスト","a.b.c"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a","./x/**/*.json"],"error":"failed to parse peer ID: invalid cid: cid too short","fn":"CloneAddrInfoFlat"}
+{"args":["ünïcödé","ns:key.path"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["İstanbul.leading","a..b"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["ΣΊΣΥΦΟΣ",""],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["HELLO","abca.b.c"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["ünïcödé","src/a/b.ts"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["😀",".leadinga:b:c"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a..b","a.b.c"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a:b:c","./x/**/*.json"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a","ΣΊΣΥΦΟΣtrailing."],"error":"failed to parse peer ID: invalid cid: cid too short","fn":"CloneAddrInfoFlat"}
+{"args":["abc","HELLO"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["tab\tseparated","tab\tse"],"error":"failed to parse peer ID: invalid cid: illegal base32 data at input byte 2","fn":"CloneAddrInfoFlat"}
+{"args":["﻿bom","ΣΊΣΥΦΟΣ"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["ΣΊΣΥΦΟΣ","ΣΥΦ"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["hello world","straße"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a..b  padded  ","a:b:c"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a","😀a..b"],"error":"failed to parse peer ID: invalid cid: cid too short","fn":"CloneAddrInfoFlat"}
+{"args":["héllo wörld","a..b"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["👍🏽 thumbs","a..b"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["日本語","a..b"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["","a..b"],"error":"failed to parse peer ID: invalid cid: cid too short","fn":"CloneAddrInfoFlat"}
+{"args":["é","a..b"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["İstanbul","a..b"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["straße","a..b"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["ılık ırmak","a..b"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["👨‍👩‍👧 family","a..b"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a b","a..b"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["ΣΊΣΥΦΟΣ","a..b"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a😀b","a..b"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["﻿bom","a..b"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a²b x½ y①","a..b"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["aⅠb Ⅻ","a..b"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a𐐀b 𝐀bc","a..b"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["कि ٣٤","a..b"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a..b","héllo wörld"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a..b","👍🏽 thumbs"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a..b","日本語"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a..b",""],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a..b","é"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a..b","İstanbul"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a..b","straße"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a..b","ılık ırmak"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a..b","👨‍👩‍👧 family"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a..b","a b"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a..b","ΣΊΣΥΦΟΣ"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a..b","a😀b"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a..b","﻿bom"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a..b","a²b x½ y①"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a..b","aⅠb Ⅻ"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a..b","a𐐀b 𝐀bc"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["a..b","कि ٣٤"],"error":"failed to parse peer ID: invalid cid: selected encoding not supported","fn":"CloneAddrInfoFlat"}
+{"args":["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"],"error":"pin name is 300 bytes (max 255 bytes)","fn":"ValidatePinName"}

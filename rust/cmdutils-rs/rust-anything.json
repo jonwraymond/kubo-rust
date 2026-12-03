@@ -1,0 +1,152 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/work/kubo-upstream",
+  "unit": "rust/oracles/cmdutils-scalar/cmdutils.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "cmdutils-rs",
+  "exports": [
+    {
+      "name": "CleanAndTrim",
+      "file": "rust/oracles/cmdutils-scalar/cmdutils.go",
+      "line": 17,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func CleanAndTrim(value string) string"
+    },
+    {
+      "name": "ValidatePinName",
+      "file": "rust/oracles/cmdutils-scalar/cmdutils.go",
+      "line": 21,
+      "params": [
+        {
+          "name": "name",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "void",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(error)",
+      "prototype": "func ValidatePinName(name string) error"
+    },
+    {
+      "name": "CheckBlockSizeFlat",
+      "file": "rust/oracles/cmdutils-scalar/cmdutils.go",
+      "line": 27,
+      "params": [
+        {
+          "name": "size",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "uint64"
+        },
+        {
+          "name": "allowAny",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false,
+          "native_type": "bool"
+        }
+      ],
+      "returns": "void",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(error)",
+      "prototype": "func CheckBlockSizeFlat(size uint64, allowAny bool) error"
+    },
+    {
+      "name": "PathOrCidPathFlat",
+      "file": "rust/oracles/cmdutils-scalar/cmdutils.go",
+      "line": 34,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string, error)",
+      "prototype": "func PathOrCidPathFlat(value string) (string, error)"
+    },
+    {
+      "name": "CidFromArgFlat",
+      "file": "rust/oracles/cmdutils-scalar/cmdutils.go",
+      "line": 42,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string, error)",
+      "prototype": "func CidFromArgFlat(value string) (string, error)"
+    },
+    {
+      "name": "CloneAddrInfoFlat",
+      "file": "rust/oracles/cmdutils-scalar/cmdutils.go",
+      "line": 53,
+      "params": [
+        {
+          "name": "id",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "addresses",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string, error)",
+      "prototype": "func CloneAddrInfoFlat(id string, addresses string) (string, error)"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}
