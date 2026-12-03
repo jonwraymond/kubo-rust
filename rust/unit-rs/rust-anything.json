@@ -1,0 +1,33 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/work/kubo-upstream",
+  "unit": "rust/oracles/unit-format/unit.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "unit-rs",
+  "exports": [
+    {
+      "name": "Format",
+      "file": "rust/oracles/unit-format/unit.go",
+      "line": 7,
+      "params": [
+        {
+          "name": "v",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int64"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func Format(v int64) string"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}
