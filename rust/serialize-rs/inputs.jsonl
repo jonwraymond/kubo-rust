@@ -1,0 +1,11 @@
+{"fn":"SerializeReadFlat","args":["rust/oracles/serialize-flat/fixture.json"]}
+{"fn":"SerializeLoadFlat","args":["rust/oracles/serialize-flat/fixture.json"]}
+{"fn":"SerializeReadFlat","args":["rust/oracles/serialize-flat/missing.json"]}
+{"fn":"SerializeWriteFlat","args":["{\"z\":1,\"a\":\"Σ😀\",\"array\":[true,null]}","rust/oracles/serialize-flat/generated/nested/config.json"]}
+{"fn":"SerializeLoadFlat","args":["rust/oracles/serialize-flat/generated/nested/config.json"]}
+{"fn":"SerializeWriteFlat","args":["[1,2,3]","rust/oracles/serialize-flat/generated/array.json"]}
+{"fn":"SerializeReadFlat","args":["rust/oracles/serialize-flat/generated/array.json"]}
+{"fn":"SerializeWriteFlat","args":["null","rust/oracles/serialize-flat/generated/null.json"]}
+{"fn":"SerializeReadFlat","args":["rust/oracles/serialize-flat/generated/null.json"]}
+{"fn":"SerializeWriteFlat","args":["{\"a\":1}","rust/oracles/serialize-flat/no-such-dir/file.json"]}
+{"fn":"SerializeWriteFlat","args":["not json","rust/oracles/serialize-flat/generated/bad.json"]}

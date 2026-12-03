@@ -1,0 +1,82 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/home/hermes-exec/workspace/engineer/kubo-rust-config-serialize-port",
+  "unit": "rust/oracles/serialize-flat/serialize.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "serialize-rs",
+  "exports": [
+    {
+      "name": "SerializeReadFlat",
+      "file": "rust/oracles/serialize-flat/serialize.go",
+      "line": 30,
+      "params": [
+        {
+          "name": "filename",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string, error)",
+      "prototype": "func SerializeReadFlat(filename string) (string, error)"
+    },
+    {
+      "name": "SerializeWriteFlat",
+      "file": "rust/oracles/serialize-flat/serialize.go",
+      "line": 51,
+      "params": [
+        {
+          "name": "rawJSON",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "filename",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "void",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(error)",
+      "prototype": "func SerializeWriteFlat(rawJSON string, filename string) error"
+    },
+    {
+      "name": "SerializeLoadFlat",
+      "file": "rust/oracles/serialize-flat/serialize.go",
+      "line": 80,
+      "params": [
+        {
+          "name": "filename",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string, error)",
+      "prototype": "func SerializeLoadFlat(filename string) (string, error)"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

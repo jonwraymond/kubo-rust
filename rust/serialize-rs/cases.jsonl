@@ -1,0 +1,665 @@
+{"args":["tab\tseparated"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["src/a/b.ts"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["İstanbul"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["😀"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":[":"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["Hello World"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["straße"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["a:b:chello"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["ns:key.path"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["abcünïcödé"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["😀Hello World"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["a..b"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":[".leading"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["Hello WorldΣΊΣΥΦΟΣ"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["a"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["a.b.c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["aHello World"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["日本語のテキスト"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["line1\nline2"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["hello world"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["a😀b😀c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["emoji 👍🏽 mix"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["key_name-1"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["trailing."],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["key_name-1ünïcödé"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["é"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["abc"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["ünïcödé"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["a.b.cé"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["ΣΊΣΥΦΟΣ"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":[""],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["😀.leading"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["./x/**/*.json"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["HELLO"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["a:b:c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["İstanbul.leading"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["hello"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["ab"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["a😀b😀cstraße"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["abcab"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["aHELLO"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["straße日本語のテキスト"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["emoji 👍🏽 mixHELLO"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["{name} has {count} items"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["﻿bom"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["é日本語のテキスト"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["line1\nline2./x/**/*.json"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["emoji 👍🏽 mixhello world"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["hello worldab"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["aa..b"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["﻿bom  padded  "],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["trailing.  padded  "],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["Hello WorldHello World"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["ünïcödéa.b.c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["a😀b😀c日本語のテキスト"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["ünïcödésrc/a/b.ts"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["  padded  "],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["😀hello"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["helloHello World"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":[".leadingemoji 👍🏽 mix"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["İstanbulline1\nline2"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["hello worldabc"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["a..bİstanbul"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["abns:key.path"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["İstanbulabc"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["ékey_name-1"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["line1\nline2HELLO"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["a😀b😀cé"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":[".leading﻿bom"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["emoji 👍🏽 mixΣΊΣΥΦΟΣ"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["trailing../x/**/*.json"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["line1\nline2﻿bom"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["﻿boma😀b😀c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["straße.leading"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["😀hello world"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["trailing.﻿bom"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["astraße"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["emoji 👍🏽 mixsrc/a/b.ts"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["a.b.ca😀b😀c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["trailing.ΣΊΣΥΦΟΣ"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["a:b:ckey_name-1"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["ΣΊΣΥΦΟΣa.b.c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["hello worldHELLO"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["a.b.cns:key.path"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["İstanbulhello"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["abcΣΊΣΥΦΟΣ"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":[":hello world"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["helloa.b.c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["emoji 👍🏽 mixtrailing."],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["./x/**/*.json  padded  "],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["trailing.a😀b😀c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["a..bhello world"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["a..bns:key.path"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["src/a/b.ts.leading"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["abcabc"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["a..bhello"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["ab{name} has {count} items"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["é./x/**/*.json"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["key_name-1é"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["  padded  {name} has {count} items"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["helloHELLO"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["a..bHELLO"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["ΣΊΣΥΦΟΣΣΊΣΥΦΟΣ"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["emoji 👍🏽 mixkey_name-1"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["HELLO  padded  "],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["abctrailing."],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["trailing.😀"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["日本語のテキストhello world"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["line1\nline2src/a/b.ts"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["emoji 👍🏽 mixünïcödé"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["abchello"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["  padded  .leading"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["abc😀"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["a..bline1\nline2"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":[":a😀b😀c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["😀﻿bom"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["﻿bomemoji 👍🏽 mix"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["ns:key.path.leading"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["Hello World  padded  "],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["a😀b😀cns:key.path"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["a😀b😀c{name} has {count} items"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["ünïcödéhello"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["tab\tseparated.leading"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["ns:key.path{name} has {count} items"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["./x/**/*.json﻿bom"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["a😀b😀ctrailing."],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["trailing.ünïcödé"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["key_name-1straße"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["straßeé"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["日本語のテキストabc"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["tab\tseparatedünïcödé"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["éa"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["Hello Worldabc"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["{name} has {count} itemsHELLO"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["hello.leading"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["a.b.cΣΊΣΥΦΟΣ"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["日本語のテキストtab\tseparated"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["abcns:key.path"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["ΣΊΣΥΦΟΣtab\tseparated"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["  padded  line1\nline2"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["ns:key.pathkey_name-1"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["abchello world"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["HELLOsrc/a/b.ts"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["日本語のテキストa:b:c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["tab\tseparated./x/**/*.json"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["trailing.line1\nline2"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["abtrailing."],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["ΣΊΣΥΦΟΣstraße"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["key_name-1a😀b😀c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["emoji 👍🏽 mixHello World"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["src/a/b.tsstraße"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["src/a/b.tsa:b:c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["﻿bomHello World"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["aabc"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["emoji 👍🏽 mixabc"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["trailing.hello"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["日本語のテキストline1\nline2"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["😀HELLO"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["trailing.key_name-1"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["日本語のテキストab"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["a..ba:b:c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["Hello Worldé"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["abc﻿bom"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["İstanbul日本語のテキスト"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["﻿boma.b.c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["a..b日本語のテキスト"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["./x/**/*.json.leading"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["a..bHello World"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["a:b:cé"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["straßea:b:c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["Hello Worldhello"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["ünïcödé./x/**/*.json"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["a..b  padded  "],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["abcİstanbul"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["trailing.trailing."],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["﻿bomtrailing."],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["trailing.a..b"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["./x/**/*.jsonemoji 👍🏽 mix"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["src/a/b.ts日本語のテキスト"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["ΣΊΣΥΦΟΣ﻿bom"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["src/a/b.tsHELLO"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["{name} has {count} itemsstraße"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["./x/**/*.jsonhello world"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["ΣΊΣΥΦΟΣa😀b😀c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["étrailing."],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["src/a/b.tsa.b.c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["hello world./x/**/*.json"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["ünïcödé:"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["{name} has {count} itemshello world"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["﻿bomHELLO"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["./x/**/*.jsonİstanbul"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["ünïcödéa😀b😀c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["ünïcödéemoji 👍🏽 mix"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":[":﻿bom"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["Hello Worldns:key.path"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["日本語のテキスト./x/**/*.json"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["﻿bomİstanbul"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["line1\nline2ΣΊΣΥΦΟΣ"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["abcstraße"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["éa😀b😀c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["héllo wörld"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["👍🏽 thumbs"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["日本語"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["ılık ırmak"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["👨‍👩‍👧 family"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["a b"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["a😀b"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["a²b x½ y①"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["aⅠb Ⅻ"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["a𐐀b 𝐀bc"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["कि ٣٤"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["😀","😀"],"error":"invalid character 'ð' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["hello world","./x/**/*.json"],"error":"invalid character 'h' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["line1\nline2tab\tseparated","tab\tseparateda.b.c"],"error":"invalid character 'l' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":[":","a😀b😀c"],"error":"invalid character ':' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["a:b:c","hello world"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":[".leading","leadi"],"error":"invalid character '.' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["line1\nline2key_name-1","ns:key.path"],"error":"invalid character 'l' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["éé","İstanbul"],"error":"invalid character 'e' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["straße","ns:key.path"],"error":"invalid character 's' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["key_name-1﻿bom","İstanbul:"],"error":"invalid character 'k' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["line1\nline2","key_name-1"],"error":"invalid character 'l' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["a..b","straße"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["ünïcödé",":"],"error":"invalid character 'Ã' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["ésrc/a/b.ts","a:b:cΣΊΣΥΦΟΣ"],"error":"invalid character 'e' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["hello","ll"],"error":"invalid character 'h' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["a:b:ckey_name-1",""],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["SS","straße"],"error":"invalid character 'S' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["a","a😀b😀c"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["o","﻿bom"],"error":"invalid character 'o' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["th","ns:key.path"],"error":"invalid character 'h' in literal true (expecting 'r')","fn":"SerializeWriteFlat"}
+{"args":["é","abc"],"error":"invalid character 'e' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["  padded  ","straße"],"error":"invalid character 'p' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["HELLO","İstanbul﻿bom"],"error":"invalid character 'H' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["ns:key.pathé","key_name-1"],"error":"invalid character 's' in literal null (expecting 'u')","fn":"SerializeWriteFlat"}
+{"args":["ünïcödé","日本語のテキスト"],"error":"invalid character 'Ã' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["./x/**/*.jsona..b","line1\nline2"],"error":"invalid character '.' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["a:b:c","abc"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["abc","ab"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["c","a.b.c"],"error":"invalid character 'c' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["a:b:c","{name} has {count} items"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["﻿bom","﻿bom"],"error":"invalid character 'ï' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["  padded  ","ed"],"error":"invalid character 'p' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["テ","日本語のテキスト"],"error":"invalid character 'ã' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":[":key.pat","a:b:cns:key.path"],"error":"invalid character ':' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["😀","tab\tseparated"],"error":"invalid character 'ð' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["","HELLOkey_name-1"],"error":"unexpected end of JSON input","fn":"SerializeWriteFlat"}
+{"args":["ab","日本語のテキスト"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":[" ","Hello World"],"error":"unexpected end of JSON input","fn":"SerializeWriteFlat"}
+{"args":["HELLO","O"],"error":"invalid character 'H' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["Hello World","İstanbul"],"error":"invalid character 'H' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["ünïcödé","a"],"error":"invalid character 'Ã' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["abc","  padded  "],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["ns:key.path","a..b"],"error":"invalid character 's' in literal null (expecting 'u')","fn":"SerializeWriteFlat"}
+{"args":["abc","abc"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["a😀b😀c./x/**/*.json","ns:key.path"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["a..b","."],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["ab","  padded  "],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["B😀","a😀b😀c"],"error":"invalid character 'B' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["hello worldhello","日本語のテキスト"],"error":"invalid character 'h' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["","Hello World"],"error":"unexpected end of JSON input","fn":"SerializeWriteFlat"}
+{"args":["so","./x/**/*.json"],"error":"invalid character 's' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":[":",":"],"error":"invalid character ':' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["src/a/b.ts","tab\tseparated"],"error":"invalid character 's' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["{name} has {count} items","éa😀b😀c"],"error":"invalid character 'n' looking for beginning of object key string","fn":"SerializeWriteFlat"}
+{"args":["😀",""],"error":"invalid character 'ð' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":[":","line1\nline2"],"error":"invalid character ':' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":[".","a.b.c"],"error":"invalid character '.' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["./x/**/*.json","a..b.leading"],"error":"invalid character '.' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["😀","a"],"error":"invalid character 'ð' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["ld","Hello World"],"error":"invalid character 'l' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["日本語のテキスト","ab"],"error":"invalid character 'æ' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["😀","HELLOstraße"],"error":"invalid character 'ð' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["日本語のテキストHello World","ΣΊΣΥΦΟΣ"],"error":"invalid character 'æ' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["e","{name} has {count} itemsstraße"],"error":"invalid character 'e' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["hello world","src/a/b.ts"],"error":"invalid character 'h' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["emoji 👍🏽 mix","src/a/b.ts"],"error":"invalid character 'e' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["İstanbul","UL"],"error":"invalid character 'Ä' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":[":","é"],"error":"invalid character ':' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["trailing.","a.b.ckey_name-1"],"error":"invalid character 'a' in literal true (expecting 'u')","fn":"SerializeWriteFlat"}
+{"args":["emoji 👍🏽 mix","IX"],"error":"invalid character 'e' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":[".b.cH","a.b.cHELLO"],"error":"invalid character '.' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["emoji 👍🏽 mixİstanbul","ab"],"error":"invalid character 'e' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["line1\nline2","tab\tseparated"],"error":"invalid character 'l' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["﻿bom","{name} has {count} items"],"error":"invalid character 'ï' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["straße","emoji 👍🏽 mix"],"error":"invalid character 's' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["straße","ünïcödé"],"error":"invalid character 's' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":[".leading","abc"],"error":"invalid character '.' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["é","é"],"error":"invalid character 'e' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["g.","trailing."],"error":"invalid character 'g' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["a..bhello","key_name-1"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["{name} has {count} items","ab"],"error":"invalid character 'n' looking for beginning of object key string","fn":"SerializeWriteFlat"}
+{"args":["tanbul","İstanbul"],"error":"invalid character 'a' in literal true (expecting 'r')","fn":"SerializeWriteFlat"}
+{"args":[":日本語のテキスト",""],"error":"invalid character ':' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["😀","line1\nline2"],"error":"invalid character 'ð' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["a..b","src/a/b.ts"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["hello","é"],"error":"invalid character 'h' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["","hello world"],"error":"unexpected end of JSON input","fn":"SerializeWriteFlat"}
+{"args":["emoji 👍🏽 mixemoji 👍🏽 mix","a..b"],"error":"invalid character 'e' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["a","./x/**/*.json"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["é","́"],"error":"invalid character 'e' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["日本語のテキスト","テキスト"],"error":"invalid character 'æ' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["straße",":a😀b😀c"],"error":"invalid character 's' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["HELLO","a..b"],"error":"invalid character 'H' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["straße","a"],"error":"invalid character 's' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["ab",".leading"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["İstanbul﻿bom","日本語のテキスト"],"error":"invalid character 'Ä' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["ab","src/a/b.ts"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["line1\nline2","﻿bom"],"error":"invalid character 'l' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["a:b:c","straße"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["L","hello world"],"error":"invalid character 'L' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["😀","İstanbul"],"error":"invalid character 'ð' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["é","e"],"error":"invalid character 'e' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["ELLO WORL","Hello World"],"error":"invalid character 'E' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["ΣΊΣΥΦΟΣ","ns:key.path"],"error":"invalid character 'Î' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["İstanbulkey_name-1","ünïcödékey_name-1"],"error":"invalid character 'Ä' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["hello","key_name-1hello world"],"error":"invalid character 'h' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["abc","HELLO"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["trailing.","src/a/b.ts"],"error":"invalid character 'a' in literal true (expecting 'u')","fn":"SerializeWriteFlat"}
+{"args":[":","Hello WorldHello World"],"error":"invalid character ':' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["./x/**/*.json",".leading"],"error":"invalid character '.' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["日本語のテキスト","a:b:chello world"],"error":"invalid character 'æ' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":[":","a..b"],"error":"invalid character ':' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["﻿bom","o"],"error":"invalid character 'ï' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["hello","emoji 👍🏽 mix"],"error":"invalid character 'h' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["a..b.leading","a..b"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["{name} has {count} items","Hello World"],"error":"invalid character 'n' looking for beginning of object key string","fn":"SerializeWriteFlat"}
+{"args":["{name} has {count} items","ΣΊΣΥΦΟΣHello World"],"error":"invalid character 'n' looking for beginning of object key string","fn":"SerializeWriteFlat"}
+{"args":["trailing.hello","ing.hello"],"error":"invalid character 'a' in literal true (expecting 'u')","fn":"SerializeWriteFlat"}
+{"args":["HELLO","trailing."],"error":"invalid character 'H' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["anbu","İstanbul"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["a","trailing."],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["emoji 👍🏽 mix","🏽 M"],"error":"invalid character 'e' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["Hello World","./x/**/*.jsonİstanbul"],"error":"invalid character 'H' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["{name} has {count} items","straße"],"error":"invalid character 'n' looking for beginning of object key string","fn":"SerializeWriteFlat"}
+{"args":["./x/**/*.json","key_name-1a.b.c"],"error":"invalid character '.' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["a.b.c","a:b:cünïcödé"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["hello","ΣΊΣΥΦΟΣ"],"error":"invalid character 'h' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["ab","key_name-1"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["a.b.c","line1\nline2"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["key_name-1","é"],"error":"invalid character 'k' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["ΣΊΣΥΦΟΣ","straße"],"error":"invalid character 'Î' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["ns:key.path./x/**/*.json","hello"],"error":"invalid character 's' in literal null (expecting 'u')","fn":"SerializeWriteFlat"}
+{"args":["Hello World","a.b.ca😀b😀c"],"error":"invalid character 'H' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["straße","é﻿bom"],"error":"invalid character 's' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":[".leading","ing"],"error":"invalid character '.' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["﻿bomabc","ab"],"error":"invalid character 'ï' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["Σ","ΣΊΣΥΦΟΣ"],"error":"invalid character 'Î' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["a😀b😀c","abc"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["emoji 👍🏽 mix./x/**/*.json","emoji 👍🏽 mix"],"error":"invalid character 'e' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["İstanbul","nbu"],"error":"invalid character 'Ä' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["ünïcödé","ïcödé"],"error":"invalid character 'Ã' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["trailing.","  padded  "],"error":"invalid character 'a' in literal true (expecting 'u')","fn":"SerializeWriteFlat"}
+{"args":["src/a/b.ts","ünïcödé"],"error":"invalid character 's' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["l","hello"],"error":"invalid character 'l' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["tab\tseparated","ATED"],"error":"invalid character 'a' in literal true (expecting 'r')","fn":"SerializeWriteFlat"}
+{"args":["é","😀  padded  "],"error":"invalid character 'e' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["straße{name} has {count} items","ns:key.path"],"error":"invalid character 's' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["é","ab"],"error":"invalid character 'e' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["Hello World  padded  ","{name} has {count} itemsa:b:c"],"error":"invalid character 'H' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":[":ΣΊΣΥΦΟΣ","ΣΊΣΥΦΟΣ"],"error":"invalid character ':' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":[":","😀"],"error":"invalid character ':' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["abcé","ce"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["a","line1\nline2"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["ab","ns:key.path"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["a","HELLO"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["src/a/b.tssrc/a/b.ts","line1\nline2"],"error":"invalid character 's' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["İstanbul","trailing."],"error":"invalid character 'Ä' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["hello",""],"error":"invalid character 'h' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["a..b",":"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["ASSE","straße"],"error":"invalid character 'A' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["line1\nline2","İstanbul"],"error":"invalid character 'l' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["nïcö","ünïcödé"],"error":"invalid character 'Ã' in literal null (expecting 'u')","fn":"SerializeWriteFlat"}
+{"args":["😀","a😀b😀c"],"error":"invalid character 'ð' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["a:b:cstraße","hello"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["ns:key.path","key_name-1"],"error":"invalid character 's' in literal null (expecting 'u')","fn":"SerializeWriteFlat"}
+{"args":["a😀b😀ca.b.c","Hello World"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["ame","trailing.key_name-1"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["a:b:c",":b:c"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["straßehello","ll"],"error":"invalid character 's' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["abctrailing.","日本語のテキスト"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["aa","a"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["a:","a"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["emoji 👍🏽 mix","﻿bom"],"error":"invalid character 'e' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["Hello World","key_name-1ns:key.path"],"error":"invalid character 'H' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":[".leading","İstanbul"],"error":"invalid character '.' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["  padded  ","d  "],"error":"invalid character 'p' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["Hello Worldemoji 👍🏽 mix","RLDEMOJI 👍🏽 M"],"error":"invalid character 'H' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["straße","A"],"error":"invalid character 's' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["./x/**/*.json日本語のテキスト","{name} has {count} items"],"error":"invalid character '.' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["ΣΊΣΥΦΟΣ","Σ"],"error":"invalid character 'Î' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["ns:key.path","a😀b😀c"],"error":"invalid character 's' in literal null (expecting 'u')","fn":"SerializeWriteFlat"}
+{"args":["line1\nline2key_name-1",".leadingHello World"],"error":"invalid character 'l' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["İstanbula..b","{name} has {count} items"],"error":"invalid character 'Ä' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["日本語のテキスト","./x/**/*.json"],"error":"invalid character 'æ' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["İstanbul","key_name-1"],"error":"invalid character 'Ä' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["HELLO","straße"],"error":"invalid character 'H' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["a😀b😀c","  padded  "],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["ünïcödé","d"],"error":"invalid character 'Ã' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["ΣΊΣΥΦΟΣ","abc"],"error":"invalid character 'Î' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["a..bΣΊΣΥΦΟΣ","Hello World"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["emoji 👍🏽 mix","ünïcödé"],"error":"invalid character 'e' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["b.c","a.b.c"],"error":"invalid character 'b' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["straßesrc/a/b.ts","İstanbul"],"error":"invalid character 's' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["{name} has {count} items","emoji 👍🏽 mix"],"error":"invalid character 'n' looking for beginning of object key string","fn":"SerializeWriteFlat"}
+{"args":["a","é"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["key_name-1  padded  ",":"],"error":"invalid character 'k' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["a:b:c","HELLO"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["  padded  ","a..b"],"error":"invalid character 'p' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["ΣΊΣΥΦΟΣ","日本語のテキスト"],"error":"invalid character 'Î' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["́","é"],"error":"invalid character 'Ì' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["héllo wörld","😀"],"error":"invalid character 'h' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["👍🏽 thumbs","😀"],"error":"invalid character 'ð' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["日本語","😀"],"error":"invalid character 'æ' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["","😀"],"error":"unexpected end of JSON input","fn":"SerializeWriteFlat"}
+{"args":["é","😀"],"error":"invalid character 'e' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["İstanbul","😀"],"error":"invalid character 'Ä' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["straße","😀"],"error":"invalid character 's' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["ılık ırmak","😀"],"error":"invalid character 'Ä' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["👨‍👩‍👧 family","😀"],"error":"invalid character 'ð' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["a b","😀"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["ΣΊΣΥΦΟΣ","😀"],"error":"invalid character 'Î' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["a😀b","😀"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["﻿bom","😀"],"error":"invalid character 'ï' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["a²b x½ y①","😀"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["aⅠb Ⅻ","😀"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["a𐐀b 𝐀bc","😀"],"error":"invalid character 'a' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["कि ٣٤","😀"],"error":"invalid character 'à' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["😀","héllo wörld"],"error":"invalid character 'ð' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["😀","👍🏽 thumbs"],"error":"invalid character 'ð' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["😀","日本語"],"error":"invalid character 'ð' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["😀","é"],"error":"invalid character 'ð' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["😀","straße"],"error":"invalid character 'ð' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["😀","ılık ırmak"],"error":"invalid character 'ð' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["😀","👨‍👩‍👧 family"],"error":"invalid character 'ð' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["😀","a b"],"error":"invalid character 'ð' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["😀","ΣΊΣΥΦΟΣ"],"error":"invalid character 'ð' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["😀","a😀b"],"error":"invalid character 'ð' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["😀","﻿bom"],"error":"invalid character 'ð' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["😀","a²b x½ y①"],"error":"invalid character 'ð' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["😀","aⅠb Ⅻ"],"error":"invalid character 'ð' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["😀","a𐐀b 𝐀bc"],"error":"invalid character 'ð' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["😀","कि ٣٤"],"error":"invalid character 'ð' looking for beginning of value","fn":"SerializeWriteFlat"}
+{"args":["﻿bom"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["ns:key.path"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["{name} has {count} items"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["line1\nline2"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["a😀b😀ca:b:c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["trailing."],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["a😀b😀c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["😀"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["ΣΊΣΥΦΟΣ{name} has {count} items"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["HELLO"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["hello"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["Hello World"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["é"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":[".leading"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["hellokey_name-1"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["emoji 👍🏽 mix"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["trailing.a:b:c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["hello world"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["tab\tseparated"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":[":a😀b😀c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["src/a/b.tsabc"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["a.b.c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["ünïcödé"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["a..b"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["ünïcödé./x/**/*.json"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["  padded  "],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":[""],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["src/a/b.ts"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["ΣΊΣΥΦΟΣ"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["a:b:c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["key_name-1"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":[":"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["İstanbula"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":[":key_name-1"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["ns:key.path./x/**/*.json"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["a"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["straße"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["./x/**/*.jsonhello world"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["日本語のテキスト"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["ünïcödé﻿bom"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":[".leadinga😀b😀c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["./x/**/*.json"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["ünïcödéa"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["İstanbul.leading"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["İstanbul"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["emoji 👍🏽 mix﻿bom"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["abc"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["ab"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["ns:key.pathab"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["tab\tseparatedkey_name-1"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["  padded  a😀b😀c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["aa.b.c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["emoji 👍🏽 mixa😀b😀c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["straßens:key.path"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["a😀b😀ca..b"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["日本語のテキストtrailing."],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["a..bline1\nline2"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["a:b:cab"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["ünïcödéΣΊΣΥΦΟΣ"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":[".leadinghello"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["﻿bom  padded  "],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["src/a/b.tsline1\nline2"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["ΣΊΣΥΦΟΣemoji 👍🏽 mix"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["😀a.b.c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["./x/**/*.json:"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["hello😀"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["hello world﻿bom"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["hello.leading"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["abkey_name-1"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["ünïcödéHELLO"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["hello worldhello"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["hello worldline1\nline2"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["src/a/b.ts.leading"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["  padded  :"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["HELLOünïcödé"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["key_name-1a..b"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["./x/**/*.jsonΣΊΣΥΦΟΣ"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["a..bhello world"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["İstanbul😀"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["aé"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["ünïcödé日本語のテキスト"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["line1\nline2tab\tseparated"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["ésrc/a/b.ts"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["HELLOstraße"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["a:b:ca😀b😀c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["abcstraße"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["line1\nline2line1\nline2"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["😀straße"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["ΣΊΣΥΦΟΣΣΊΣΥΦΟΣ"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["line1\nline2a😀b😀c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["emoji 👍🏽 mixa:b:c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["trailing../x/**/*.json"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["a:b:cstraße"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["﻿bomhello"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["hellosrc/a/b.ts"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["hellohello world"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["src/a/b.tsstraße"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["ΣΊΣΥΦΟΣhello"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["hello world.leading"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["src/a/b.tsİstanbul"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["a😀b😀ctab\tseparated"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["  padded  src/a/b.ts"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["a😀b😀chello world"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["trailing.:"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["straßea.b.c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["hello worlda.b.c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["line1\nline2hello world"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["日本語のテキスト.leading"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["ns:key.pathtrailing."],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["abc日本語のテキスト"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["😀ns:key.path"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["straße  padded  "],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["HELLO:"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["key_name-1ab"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["abcemoji 👍🏽 mix"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["İstanbulemoji 👍🏽 mix"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["astraße"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["Hello WorldHello World"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["﻿bom日本語のテキスト"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["key_name-1İstanbul"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["a😀b😀cHello World"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":[".leadingHELLO"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["a:b:ca"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["a..ba:b:c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["éa😀b😀c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["hello日本語のテキスト"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["a.b.cünïcödé"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["a..ba..b"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["İstanbulab"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["a.b.chello world"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["日本語のテキストHello World"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["﻿bomtab\tseparated"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["abca😀b😀c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["a:b:c{name} has {count} items"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["emoji 👍🏽 mixhello"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["{name} has {count} itemsabc"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":[".leadingtrailing."],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["ΣΊΣΥΦΟΣsrc/a/b.ts"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["abé"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["./x/**/*.jsonHELLO"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["src/a/b.tsHello World"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["line1\nline2ünïcödé"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":[":é"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["emoji 👍🏽 mixhello world"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["a.b.cns:key.path"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["ΣΊΣΥΦΟΣstraße"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["hello worldHello World"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["hello worldsrc/a/b.ts"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["atrailing."],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["key_name-1HELLO"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["a:b:cHello World"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":[":ab"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["éabc"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["﻿boma"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["a.b.c.leading"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["Hello Worlda:b:c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["éa..b"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["tab\tseparatedtrailing."],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["a😀b😀ckey_name-1"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["abca.b.c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["key_name-1Hello World"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":[".leadingtab\tseparated"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["hello worldstraße"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["trailing.{name} has {count} items"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["emoji 👍🏽 mixab"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["{name} has {count} items:"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["line1\nline2  padded  "],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["a:b:cé"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["Hello World:"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["ünïcödé  padded  "],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["aba😀b😀c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["a:b:c:"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["{name} has {count} itemssrc/a/b.ts"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["key_name-1trailing."],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["straße./x/**/*.json"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["hello worldİstanbul"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["İstanbulhello"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["ünïcödéabc"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["a:b:ca..b"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["HELLOé"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":[".leadinga..b"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["HELLO.leading"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["helloemoji 👍🏽 mix"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["trailing.ns:key.path"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["abc:"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["HELLOtrailing."],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["HELLO﻿bom"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["helloab"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["line1\nline2key_name-1"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":[":emoji 👍🏽 mix"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["trailing.tab\tseparated"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":[":HELLO"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["{name} has {count} itemsns:key.path"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["abcline1\nline2"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["日本語のテキストa.b.c"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["key_name-1key_name-1"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["emoji 👍🏽 mixtrailing."],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["line1\nline2a"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":[".leading.leading"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["line1\nline2HELLO"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["héllo wörld"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["👍🏽 thumbs"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["日本語"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["ılık ırmak"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["👨‍👩‍👧 family"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["a b"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["a😀b"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["a²b x½ y①"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["aⅠb Ⅻ"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["a𐐀b 𝐀bc"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["कि ٣٤"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["rust/oracles/serialize-flat/fixture.json"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["rust/oracles/serialize-flat/fixture.json"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeLoadFlat"}
+{"args":["rust/oracles/serialize-flat/missing.json"],"error":"ipfs not initialized, please run 'ipfs init'","fn":"SerializeReadFlat"}
+{"args":["{\"z\":1,\"a\":\"Σ😀\",\"array\":[true,null]}","rust/oracles/serialize-flat/generated/nested/config.json"],"fn":"SerializeWriteFlat","ok":null}
+{"args":["rust/oracles/serialize-flat/generated/nested/config.json"],"fn":"SerializeLoadFlat","ok":"{\"a\":\"Σ😀\",\"array\":[true,null],\"z\":1}"}
+{"args":["[1,2,3]","rust/oracles/serialize-flat/generated/array.json"],"fn":"SerializeWriteFlat","ok":null}
+{"args":["rust/oracles/serialize-flat/generated/array.json"],"fn":"SerializeReadFlat","ok":"[1,2,3]"}
+{"args":["null","rust/oracles/serialize-flat/generated/null.json"],"fn":"SerializeWriteFlat","ok":null}
+{"args":["rust/oracles/serialize-flat/generated/null.json"],"fn":"SerializeReadFlat","ok":"null"}
+{"args":["{\"a\":1}","rust/oracles/serialize-flat/no-such-dir/file.json"],"fn":"SerializeWriteFlat","ok":null}
+{"args":["not json","rust/oracles/serialize-flat/generated/bad.json"],"error":"invalid character 'o' in literal null (expecting 'u')","fn":"SerializeWriteFlat"}
