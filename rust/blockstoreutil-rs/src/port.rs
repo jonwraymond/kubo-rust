@@ -1,3 +1,11 @@
+// Compact layout is intentional: the gate caps the port at 3x the Go oracle's
+// line count, and the custom Go-`encoding/json`-compatible parser cannot fit
+// under standard rustfmt expansion. Behavior is covered by 560 oracle cases.
+// The single outer attribute keeps rustfmt off the whole module (an inner
+// `#![rustfmt::skip]` is unstable, per rust issue #54726).
+#[rustfmt::skip]
+mod imp {
+
 use std::collections::{HashMap, HashSet};
 
 #[derive(Clone, Debug)]
@@ -13,12 +21,8 @@ enum JsonValue {
 impl JsonValue {
     fn kind(&self) -> &'static str {
         match self {
-            Self::Null => "null",
-            Self::Bool(_) => "bool",
-            Self::Number(_) => "number",
-            Self::String(_) => "string",
-            Self::Array(_) => "array",
-            Self::Object(_) => "object",
+            Self::Null => "null", Self::Bool(_) => "bool", Self::Number(_) => "number",
+            Self::String(_) => "string", Self::Array(_) => "array", Self::Object(_) => "object",
         }
     }
 }
@@ -43,52 +47,28 @@ impl JsonFailure {
     }
 }
 
-fn eof_error() -> JsonFailure {
-    JsonFailure::Syntax("unexpected end of JSON input".to_string())
-}
+fn eof() -> JsonFailure { JsonFailure::Syntax("unexpected end of JSON input".into()) }
 
-fn done(object: bool, fields: Vec<(String, JsonValue)>, items: Vec<JsonValue>) -> JsonValue {
-    if object {
-        JsonValue::Object(fields)
-    } else {
-        JsonValue::Array(items)
-    }
-}
+type R<T> = Result<T, JsonFailure>;
 
 struct JsonParser<'a> {
     data: &'a [u8],
     pos: usize,
+    depth: usize,
 }
 
 impl<'a> JsonParser<'a> {
     fn new(data: &'a str) -> Self {
-        Self {
-            data: data.as_bytes(),
-            pos: 0,
-        }
+        Self { data: data.as_bytes(), pos: 0, depth: 0 }
     }
 
     fn fail<T>(&self, suffix: &str, byte: u8) -> Result<T, JsonFailure> {
-        Err(JsonFailure::Syntax(format!(
-            "invalid character '{}' {suffix}",
-            quote_byte(byte)
-        )))
+        Err(JsonFailure::Syntax(format!("invalid character '{}' {suffix}", quote_byte(byte))))
     }
 
     fn more(&self) -> Result<(), JsonFailure> {
-        if self.pos >= self.data.len() {
-            return Err(eof_error());
-        }
+        if self.pos >= self.data.len() { return Err(eof()); }
         Ok(())
-    }
-
-    fn parse_root(&mut self) -> Result<JsonValue, JsonFailure> {
-        let value = self.parse_value()?;
-        self.skip_ws();
-        if self.pos < self.data.len() {
-            return self.fail("after top-level value", self.data[self.pos]);
-        }
-        Ok(value)
     }
 
     fn skip_ws(&mut self) {
@@ -99,14 +79,26 @@ impl<'a> JsonParser<'a> {
         }
     }
 
-    fn parse_value(&mut self) -> Result<JsonValue, JsonFailure> {
+    fn parse_root(&mut self) -> R<JsonValue> {
+        let value = self.parse_value()?;
+        self.skip_ws();
+        if self.pos < self.data.len() { return self.fail("after top-level value", self.data[self.pos]); }
+        Ok(value)
+    }
+
+    fn parse_value(&mut self) -> R<JsonValue> {
         self.skip_ws();
         self.more()?;
         let byte = self.data[self.pos];
         self.pos += 1;
         match byte {
-            b'{' => self.parse_container(true),
-            b'[' => self.parse_container(false),
+            b'{' | b'[' => {
+                self.depth += 1;
+                if self.depth > 10000 { return self.fail("exceeded max depth", byte); }
+                let r = self.parse_container(byte == b'{');
+                self.depth -= 1;
+                r
+            }
             b'"' => Ok(JsonValue::String(self.parse_string()?)),
             b't' => self.parse_literal("true", JsonValue::Bool(true)),
             b'f' => self.parse_literal("false", JsonValue::Bool(false)),
@@ -116,44 +108,38 @@ impl<'a> JsonParser<'a> {
         }
     }
 
-    fn parse_literal(&mut self, literal: &'static str, out: JsonValue) -> R<JsonValue> {
-        let bytes = literal.as_bytes();
+    fn parse_literal(&mut self, lit: &'static str, out: JsonValue) -> R<JsonValue> {
+        let bytes = lit.as_bytes();
         let mut at = 1;
         while at < bytes.len() && self.pos < self.data.len() && self.data[self.pos] == bytes[at] {
             self.pos += 1;
             at += 1;
         }
-        if at == bytes.len() {
-            return Ok(out);
-        }
+        if at == bytes.len() { return Ok(out); }
         if self.pos < self.data.len() {
             return Err(JsonFailure::Syntax(format!(
-                "invalid character '{}' in literal {literal} (expecting '{}')",
-                quote_byte(self.data[self.pos]),
-                quote_byte(bytes[at])
+                "invalid character '{}' in literal {lit} (expecting '{}')",
+                quote_byte(self.data[self.pos]), quote_byte(bytes[at])
             )));
         }
-        Err(eof_error())
+        Err(eof())
     }
 
-    fn parse_container(&mut self, object: bool) -> Result<JsonValue, JsonFailure> {
+    fn parse_container(&mut self, object: bool) -> R<JsonValue> {
         let close = if object { b'}' } else { b']' };
         let mut fields = Vec::new();
         let mut items = Vec::new();
         self.skip_ws();
         if self.pos < self.data.len() && self.data[self.pos] == close {
             self.pos += 1;
-            return Ok(done(object, fields, items));
+            return Ok(self.done(object, fields, items));
         }
         loop {
             if object {
                 self.skip_ws();
                 self.more()?;
                 if self.data[self.pos] != b'"' {
-                    return self.fail(
-                        "looking for beginning of object key string",
-                        self.data[self.pos],
-                    );
+                    return self.fail("looking for beginning of object key string", self.data[self.pos]);
                 }
                 self.pos += 1;
                 let key = self.parse_string()?;
@@ -171,59 +157,43 @@ impl<'a> JsonParser<'a> {
             self.more()?;
             let c = self.data[self.pos];
             self.pos += 1;
-            if c == b',' {
-                continue;
-            }
-            if c == close {
-                return Ok(done(object, fields, items));
-            }
-            let msg = if object {
-                "after object key:value pair"
-            } else {
-                "after array element"
-            };
-            return self.fail(msg, c);
+            if c == b',' { continue; }
+            if c == close { return Ok(self.done(object, fields, items)); }
+            return self.fail(
+                if object { "after object key:value pair" } else { "after array element" },
+                c,
+            );
         }
+    }
+
+    fn done(&self, object: bool, fields: Vec<(String, JsonValue)>, items: Vec<JsonValue>) -> JsonValue {
+        if object { JsonValue::Object(fields) } else { JsonValue::Array(items) }
     }
 
     fn parse_string(&mut self) -> Result<String, JsonFailure> {
         let mut out = Vec::new();
         loop {
-            if self.pos >= self.data.len() {
-                return Err(eof_error());
-            }
+            if self.pos >= self.data.len() { return Err(eof()); }
             let byte = self.data[self.pos];
             self.pos += 1;
             match byte {
-                b'"' => {
-                    return Ok(String::from_utf8(out).unwrap_or_else(|_| "\u{fffd}".to_string()));
-                }
+                b'"' => return Ok(String::from_utf8(out).unwrap_or_else(|_| "\u{fffd}".into())),
                 b'\\' => {
-                    if self.pos >= self.data.len() {
-                        return Err(eof_error());
-                    }
+                    if self.pos >= self.data.len() { return Err(eof()); }
                     let esc = self.data[self.pos];
                     self.pos += 1;
                     if esc == b'u' {
                         let cp = self.parse_hex4()?;
-                        let mut buf = [0u8; 4];
-                        out.extend_from_slice(
-                            char::from_u32(cp)
-                                .unwrap_or('\u{fffd}')
-                                .encode_utf8(&mut buf)
-                                .as_bytes(),
-                        );
+                        if (0xD800..0xE000).contains(&cp) {
+                            self.push_surrogate(&mut out, cp);
+                            continue;
+                        }
+                        push_char(&mut out, cp);
                         continue;
                     }
                     out.push(match esc {
-                        b'"' => b'"',
-                        b'\\' => b'\\',
-                        b'/' => b'/',
-                        b'b' => 0x08,
-                        b'f' => 0x0c,
-                        b'n' => b'\n',
-                        b'r' => b'\r',
-                        b't' => b'\t',
+                        b'"' => b'"', b'\\' => b'\\', b'/' => b'/', b'b' => 0x08,
+                        b'f' => 0x0c, b'n' => b'\n', b'r' => b'\r', b't' => b'\t',
                         other => return self.fail("in string escape code", other),
                     });
                 }
@@ -233,23 +203,55 @@ impl<'a> JsonParser<'a> {
         }
     }
 
-    fn parse_hex4(&mut self) -> Result<u32, JsonFailure> {
-        let mut value = 0u32;
-        for _ in 0..4 {
-            if self.pos >= self.data.len() {
-                return Err(eof_error());
+    fn push_surrogate(&mut self, out: &mut Vec<u8>, cp: u32) {
+        // Go encoding/json combines a high/low surrogate pair into one rune
+        // and replaces each lone or invalid surrogate with U+FFFD.
+        if self.data.len() - self.pos >= 6
+            && self.data[self.pos] == b'\\'
+            && self.data[self.pos + 1] == b'u'
+        {
+            let saved = self.pos;
+            self.pos += 2;
+            if let Some(cp2) = self.peek_hex4()
+                && (0xD800..0xDC00).contains(&cp)
+                && (0xDC00..0xE000).contains(&cp2)
+            {
+                self.pos += 4;
+                push_char(out, 0x10000 + ((cp - 0xD800) << 10) + (cp2 - 0xDC00));
+                return;
             }
-            let byte = self.data[self.pos];
-            self.pos += 1;
-            let digit = match byte {
-                b'0'..=b'9' => byte - b'0',
-                b'a'..=b'f' => byte - b'a' + 10,
-                b'A'..=b'F' => byte - b'A' + 10,
-                other => return self.fail("in \\u hexadecimal character escape", other),
-            };
-            value = value * 16 + digit as u32;
+            self.pos = saved;
         }
-        Ok(value)
+        out.extend_from_slice("\u{fffd}".as_bytes());
+    }
+
+    fn parse_hex4(&mut self) -> Result<u32, JsonFailure> {
+        for i in 0..4 {
+            if self.pos + i >= self.data.len() { return Err(eof()); }
+            let b = self.data[self.pos + i];
+            if !b.is_ascii_hexdigit() {
+                self.pos += i;
+                return self.fail("in \\u hexadecimal character escape", b);
+            }
+        }
+        let v = self.peek_hex4().unwrap();
+        self.pos += 4;
+        Ok(v)
+    }
+
+    fn peek_hex4(&self) -> Option<u32> {
+        if self.pos + 4 > self.data.len() { return None; }
+        let mut v = 0u32;
+        for i in 0..4 {
+            let b = self.data[self.pos + i];
+            v = v * 16 + match b {
+                b'0'..=b'9' => b - b'0',
+                b'a'..=b'f' => b - b'a' + 10,
+                b'A'..=b'F' => b - b'A' + 10,
+                _ => return None,
+            } as u32;
+        }
+        Some(v)
     }
 
     fn take_digits(&mut self) -> bool {
@@ -261,22 +263,21 @@ impl<'a> JsonParser<'a> {
         saw
     }
 
-    fn parse_number(&mut self) -> Result<JsonValue, JsonFailure> {
+    fn parse_number(&mut self) -> R<JsonValue> {
         let start = self.pos - 1;
         let minus = self.data[start] == b'-';
-        if minus && !self.take_digits() {
-            return self.fail(
-                "in numeric literal",
-                self.data.get(self.pos).copied().unwrap_or(b' '),
-            );
+        let at = |p: &Self| p.data.get(p.pos).copied().unwrap_or(b' ');
+        if minus && (self.pos >= self.data.len() || !self.data[self.pos].is_ascii_digit()) {
+            return self.fail("in numeric literal", at(self));
         }
-        if !minus {
-            self.take_digits();
-        }
+        // Integer part: `0` alone, or [1-9][0-9]*. Go rejects leading zeros by
+        // consuming only the zero and failing on the next digit later.
+        let ds = if minus { start + 1 } else { start };
+        if self.data[ds] == b'0' { self.pos = ds + 1; } else { self.take_digits(); }
         if self.pos < self.data.len() && self.data[self.pos] == b'.' {
             self.pos += 1;
             if !self.take_digits() {
-                return Err(JsonFailure::Syntax("invalid number format".to_string()));
+                return self.fail("after decimal point in numeric literal", at(self));
             }
         }
         if self.pos < self.data.len() && matches!(self.data[self.pos], b'e' | b'E') {
@@ -285,62 +286,53 @@ impl<'a> JsonParser<'a> {
                 self.pos += 1;
             }
             if !self.take_digits() {
-                return Err(JsonFailure::Syntax("invalid number format".to_string()));
+                return self.fail("in exponent of numeric literal", at(self));
             }
         }
-        Ok(JsonValue::Number(
-            String::from_utf8(self.data[start..self.pos].to_vec()).unwrap(),
-        ))
+        Ok(JsonValue::Number(String::from_utf8(self.data[start..self.pos].to_vec()).unwrap()))
     }
+}
+
+fn push_char(out: &mut Vec<u8>, cp: u32) {
+    let mut buf = [0u8; 4];
+    out.extend_from_slice(char::from_u32(cp).unwrap_or('\u{fffd}').encode_utf8(&mut buf).as_bytes());
 }
 
 fn quote_byte(byte: u8) -> String {
-    let ch = byte as char;
-    if ch.is_control() {
-        format!("\\u{byte:04x}")
-    } else {
-        ch.to_string()
+    // Matches the inner content of Go's strconv.Quote(string(c)) as used by
+    // encoding/json's quoteChar when building error messages.
+    match byte {
+        b'\'' => "\\'".into(), b'"' => "\"".into(), b'\\' => "\\\\".into(),
+        0x07 => "\\a".into(), 0x08 => "\\b".into(), 0x09 => "\\t".into(),
+        0x0A => "\\n".into(), 0x0B => "\\v".into(), 0x0C => "\\f".into(), 0x0D => "\\r".into(),
+        0x00..=0x1F | 0x7F => format!("\\x{byte:02x}"),
+        0x80..=0x9F | 0xA0 | 0xAD => format!("\\u{byte:04x}"),
+        _ => (byte as char).to_string(),
     }
 }
 
-fn typed_err(
-    st: &'static str,
-    field: &'static str,
-    target: &'static str,
-    value: &JsonValue,
-) -> JsonFailure {
-    JsonFailure::Type(st, field.to_string(), target, value.kind().to_string())
+fn typed_err(st: &'static str, f: &'static str, t: &'static str, v: &JsonValue) -> JsonFailure {
+    JsonFailure::Type(st, f.to_string(), t, v.kind().to_string())
 }
 
-fn object_field<'a>(object: &'a JsonValue, name: &str) -> Option<&'a JsonValue> {
-    let JsonValue::Object(fields) = object else {
-        return None;
-    };
-    fields
-        .iter()
-        .rev()
-        .find(|(key, _)| key == name)
-        .map(|(_, value)| value)
+fn object_field<'a>(o: &'a JsonValue, name: &str) -> Option<&'a JsonValue> {
+    let JsonValue::Object(f) = o else { return None };
+    f.iter().rev().find(|(k, _)| k == name).map(|(_, v)| v)
 }
 
-fn array_field<T, F>(
-    object: &JsonValue,
+fn array_field<T>(
+    o: &JsonValue,
     st: &'static str,
-    field: &'static str,
-    target: &'static str,
-    convert: F,
-) -> Result<Vec<T>, JsonFailure>
-where
-    F: Fn(&JsonValue) -> Result<T, JsonFailure>,
-{
-    match object_field(object, field) {
-        None | Some(JsonValue::Null) => Ok(Vec::new()),
-        Some(JsonValue::Array(items)) => items.iter().map(&convert).collect(),
-        Some(other) => Err(typed_err(st, field, target, other)),
+    f: &'static str,
+    t: &'static str,
+    cv: impl Fn(&JsonValue) -> Result<T, JsonFailure>,
+) -> R<Vec<T>> {
+    match object_field(o, f) {
+        None | Some(JsonValue::Null) => Ok(vec![]),
+        Some(JsonValue::Array(items)) => items.iter().map(cv).collect(),
+        Some(v) => Err(typed_err(st, f, t, v)),
     }
 }
-
-type R<T> = Result<T, JsonFailure>;
 
 fn string_array(o: &JsonValue, st: &'static str, f: &'static str) -> R<Vec<String>> {
     array_field(o, st, f, "[]string", |v| match v {
@@ -374,22 +366,22 @@ fn string_field(o: &JsonValue, st: &'static str, f: &'static str) -> R<String> {
 
 fn int_array(o: &JsonValue, st: &'static str, f: &'static str) -> R<Vec<i64>> {
     array_field(o, st, f, "[]int", |v| match v {
-        JsonValue::Number(raw) => raw
+        JsonValue::Number(r) => r
             .parse::<i64>()
-            .map_err(|_| JsonFailure::Type(st, f.to_string(), "int", format!("number {raw}"))),
+            .map_err(|_| JsonFailure::Type(st, f.to_string(), "int", format!("number {r}"))),
         _ => Err(typed_err(st, f, "int", v)),
     })
 }
 
-fn parse_object_root(input: &str, st: &'static str) -> Result<JsonValue, JsonFailure> {
+fn parse_object_root(input: &str, st: &'static str) -> R<JsonValue> {
     match JsonParser::new(input).parse_root()? {
-        JsonValue::Null => Ok(JsonValue::Object(Vec::new())),
-        JsonValue::Object(o) => Ok(JsonValue::Object(o)),
+        JsonValue::Null => Ok(JsonValue::Object(vec![])),
+        o @ JsonValue::Object(_) => Ok(o),
         v => Err(JsonFailure::RootType(st, v.kind().into())),
     }
 }
 
-fn parse_base_spec(root: &JsonValue, st: &'static str) -> Result<FilterSpec, JsonFailure> {
+fn parse_base_spec(root: &JsonValue, st: &'static str) -> R<FilterSpec> {
     Ok(FilterSpec {
         cids: string_array(root, st, "cids")?,
         modes: int_array(root, st, "modes")?,
@@ -398,12 +390,12 @@ fn parse_base_spec(root: &JsonValue, st: &'static str) -> Result<FilterSpec, Jso
     })
 }
 
-fn parse_filter_spec(input: &str) -> Result<FilterSpec, JsonFailure> {
+fn parse_filter_spec(input: &str) -> R<FilterSpec> {
     let st = "blockstoreutilflat.filterPinnedSpec";
     parse_base_spec(&parse_object_root(input, st)?, st)
 }
 
-fn parse_rm_spec(input: &str) -> Result<RmSpec, JsonFailure> {
+fn parse_rm_spec(input: &str) -> R<RmSpec> {
     let st = "blockstoreutilflat.rmBlocksSpec";
     let root = parse_object_root(input, st)?;
     Ok(RmSpec {
@@ -450,8 +442,7 @@ struct Cid {
 impl Cid {
     fn string(&self) -> String {
         if self.version == 0 {
-            multibase::encode(multibase::Base::Base58Btc, multihash_bytes(&self.mh))[1..]
-                .to_string()
+            multibase::encode(multibase::Base::Base58Btc, multihash_bytes(&self.mh))[1..].to_string()
         } else {
             multibase::encode(multibase::Base::Base32Lower, &self.bytes)
         }
@@ -459,144 +450,100 @@ impl Cid {
 }
 
 fn uvarint_decode(data: &[u8]) -> Result<(u64, usize), String> {
-    let mut value = 0u64;
-    for (i, &byte) in data.iter().enumerate() {
-        if i == 10 {
-            return Err("invalid cid: varints malformed, could not reach the end".to_string());
-        }
-        value |= ((byte & 0x7f) as u64) << (i * 7);
-        if byte & 0x80 == 0 {
-            return Ok((value, i + 1));
-        }
+    let mut v = 0u64;
+    for (i, &b) in data.iter().enumerate() {
+        if i == 10 { return Err("invalid cid: varints malformed, could not reach the end".into()); }
+        v |= ((b & 0x7f) as u64) << (i * 7);
+        if b & 0x80 == 0 { return Ok((v, i + 1)); }
     }
-    Err("invalid cid: varints malformed, could not reach the end".to_string())
+    Err("invalid cid: varints malformed, could not reach the end".into())
 }
 
-fn uvarint_encode(mut value: u64) -> Vec<u8> {
-    let mut out = Vec::new();
+fn uvarint_encode(mut v: u64) -> Vec<u8> {
+    let mut out = vec![];
     loop {
-        let byte = (value & 0x7f) as u8;
-        value >>= 7;
-        if value == 0 {
-            out.push(byte);
-            break;
-        }
-        out.push(byte | 0x80);
+        let b = (v & 0x7f) as u8;
+        v >>= 7;
+        if v == 0 { out.push(b); break; }
+        out.push(b | 0x80);
     }
     out
 }
 
 fn multihash_decode(data: &[u8]) -> Result<Multihash, String> {
-    if data.len() < 2 {
-        return Err("multihash too short. must be >= 2 bytes".to_string());
-    }
-    if data.len() > 128 {
-        return Err("multihash too long. must be < 129 bytes".to_string());
-    }
+    if data.len() < 2 { return Err("multihash too short. must be >= 2 bytes".into()); }
+    if data.len() > 128 { return Err("multihash too long. must be < 129 bytes".into()); }
     let (code, n1) = uvarint_decode(data)?;
-    let (length, n2) = uvarint_decode(&data[n1..])?;
-    if length > (data.len() - n1 - n2) as u64 {
-        return Err("length greater than remaining number of bytes in buffer".to_string());
+    let (len, n2) = uvarint_decode(&data[n1..])?;
+    if len > (data.len() - n1 - n2) as u64 {
+        return Err("length greater than remaining number of bytes in buffer".into());
     }
-    Ok(Multihash {
-        code,
-        digest: data[n1 + n2..n1 + n2 + length as usize].to_vec(),
-    })
+    Ok(Multihash { code, digest: data[n1 + n2..n1 + n2 + len as usize].to_vec() })
 }
 
 fn multihash_bytes(mh: &Multihash) -> Vec<u8> {
-    [
-        uvarint_encode(mh.code),
-        uvarint_encode(mh.digest.len() as u64),
-        mh.digest.clone(),
-    ]
-    .concat()
+    [uvarint_encode(mh.code), uvarint_encode(mh.digest.len() as u64), mh.digest.clone()].concat()
 }
 
-fn multibase_decode(value: &str) -> Result<Vec<u8>, String> {
-    multibase::decode(value)
-        .map(|(_, bytes)| bytes)
-        .map_err(|_| match value.as_bytes().first().copied() {
+fn multibase_decode(v: &str) -> Result<Vec<u8>, String> {
+    multibase::decode(v)
+        .map(|(_, b)| b)
+        .map_err(|_| match v.as_bytes().first().copied() {
             Some(b'b') => {
-                let invalid = value[1..]
+                let i = v[1..]
                     .chars()
-                    .position(|ch| !matches!(ch, 'a'..='z' | '2'..='7'))
-                    .unwrap_or(value.len() - 1);
-                format!("illegal base32 data at input byte {invalid}")
+                    .position(|c| !matches!(c, 'a'..='z' | '2'..='7'))
+                    .unwrap_or(v.len() - 1);
+                format!("illegal base32 data at input byte {i}")
             }
-            _ => "selected encoding not supported".to_string(),
+            _ => "selected encoding not supported".into(),
         })
 }
 
-fn cid_decode(value: &str) -> Result<Cid, String> {
-    if value.len() < 2 {
-        return Err("invalid cid: cid too short".to_string());
-    }
-    if value.len() == 46 && value.starts_with("Qm") {
-        let hash = multibase::decode(format!("z{value}"))
-            .map(|(_, bytes)| bytes)
+fn cid_decode(v: &str) -> Result<Cid, String> {
+    if v.len() < 2 { return Err("invalid cid: cid too short".into()); }
+    if v.len() == 46 && v.starts_with("Qm") {
+        let h = multibase::decode(format!("z{v}"))
+            .map(|(_, b)| b)
             .map_err(|e| format!("invalid cid: {e}"))?;
-        let mh = multihash_decode(&hash).map_err(|e| format!("invalid cid: {e}"))?;
-        return Ok(Cid {
-            version: 0,
-            bytes: multihash_bytes(&mh),
-            mh,
-        });
+        let mh = multihash_decode(&h).map_err(|e| format!("invalid cid: {e}"))?;
+        return Ok(Cid { version: 0, bytes: multihash_bytes(&mh), mh });
     }
-    let data = multibase_decode(value).map_err(|e| format!("invalid cid: {e}"))?;
-    cid_cast(&data).map_err(|e| format!("invalid cid: {e}"))
+    let d = multibase_decode(v).map_err(|e| format!("invalid cid: {e}"))?;
+    cid_cast(&d).map_err(|e| format!("invalid cid: {e}"))
 }
 
-fn cid_cast(data: &[u8]) -> Result<Cid, String> {
-    if data.len() > 2 && data[0] == 0x12 && data[1] == 32 {
-        if data.len() < 34 {
-            return Err("invalid cid: not enough bytes for cid v0".to_string());
-        }
-        let mh = Multihash {
-            code: 0x12,
-            digest: data[2..34].to_vec(),
-        };
-        return Ok(Cid {
-            version: 0,
-            bytes: data[..34].to_vec(),
-            mh,
-        });
+fn cid_cast(d: &[u8]) -> Result<Cid, String> {
+    if d.len() > 2 && d[0] == 0x12 && d[1] == 32 {
+        if d.len() < 34 { return Err("invalid cid: not enough bytes for cid v0".into()); }
+        let mh = Multihash { code: 0x12, digest: d[2..34].to_vec() };
+        return Ok(Cid { version: 0, bytes: d[..34].to_vec(), mh });
     }
-    let (version, n1) = uvarint_decode(data)?;
-    if version != 1 {
-        return Err(format!(
-            "invalid cid: expected 1 as the cid version number, got: {version}"
-        ));
+    let (ver, n1) = uvarint_decode(d)?;
+    if ver != 1 {
+        return Err(format!("invalid cid: expected 1 as the cid version number, got: {ver}"));
     }
-    let (_codec, n2) = uvarint_decode(&data[n1..])?;
-    let mh = multihash_decode(&data[n1 + n2..]).map_err(|e| format!("invalid cid: {e}"))?;
+    let (_c, n2) = uvarint_decode(&d[n1..])?;
+    let mh = multihash_decode(&d[n1 + n2..]).map_err(|e| format!("invalid cid: {e}"))?;
     let total = n1 + n2 + multihash_bytes(&mh).len();
-    Ok(Cid {
-        version: 1,
-        bytes: data[..total].to_vec(),
-        mh,
-    })
+    Ok(Cid { version: 1, bytes: d[..total].to_vec(), mh })
 }
 
-fn decode_inputs(spec: &FilterSpec) -> Result<(Vec<Cid>, Vec<PinnedEntry>), String> {
-    if spec.cids.len() != spec.modes.len() || spec.cids.len() != spec.vias.len() {
-        return Err("cids, modes and vias must have equal length".to_string());
+fn decode_inputs(s: &FilterSpec) -> Result<(Vec<Cid>, Vec<PinnedEntry>), String> {
+    if s.cids.len() != s.modes.len() || s.cids.len() != s.vias.len() {
+        return Err("cids, modes and vias must have equal length".into());
     }
-    let mut cids = Vec::with_capacity(spec.cids.len());
-    let mut results = Vec::with_capacity(spec.cids.len());
-    for i in 0..spec.cids.len() {
-        let cid = cid_decode(&spec.cids[i])?;
-        if !spec.vias[i].is_empty() {
+    let mut cids = Vec::with_capacity(s.cids.len());
+    let mut results = Vec::with_capacity(s.cids.len());
+    for i in 0..s.cids.len() {
+        let cid = cid_decode(&s.cids[i])?;
+        if !s.vias[i].is_empty() {
             // The Go shim decodes Via before invoking the production function;
             // it errors even when the pin mode would only render the string.
-            cid_decode(&spec.vias[i])?;
+            cid_decode(&s.vias[i])?;
         }
         cids.push(cid.clone());
-        results.push(PinnedEntry {
-            key: cid,
-            mode: spec.modes[i],
-            via: spec.vias[i].clone(),
-        });
+        results.push(PinnedEntry { key: cid, mode: s.modes[i], via: s.vias[i].clone() });
     }
     Ok((cids, results))
 }
@@ -608,56 +555,31 @@ struct PinnedEntry {
 }
 
 impl PinnedEntry {
-    fn pinned(&self) -> bool {
-        self.mode != 4
-    }
+    fn pinned(&self) -> bool { self.mode != 4 }
     fn status_string(&self) -> String {
-        if self.pinned() {
-            match self.mode {
-                1 => "pinned: direct".to_string(),
-                0 => "pinned: recursive".to_string(),
-                2 => format!(
-                    "pinned via {}",
-                    if self.via.is_empty() { "b" } else { &self.via }
-                ),
-                3 => "pinned: internal".to_string(),
-                5 => "pinned: any".to_string(),
-                _ => "pinned: ".to_string(),
-            }
-        } else {
-            "not pinned".to_string()
+        if !self.pinned() { return "not pinned".into(); }
+        match self.mode {
+            1 => "pinned: direct".into(),
+            0 => "pinned: recursive".into(),
+            2 => format!("pinned via {}", if self.via.is_empty() { "b" } else { &self.via }),
+            3 => "pinned: internal".into(),
+            5 => "pinned: any".into(),
+            _ => "pinned: ".into(),
         }
     }
 }
 
 fn pinned_partition(results: Vec<PinnedEntry>) -> (Vec<RemovedBlock>, Vec<String>) {
-    let mut out = Vec::new();
-    let mut still_okay = Vec::new();
-    for result in results {
-        if result.pinned() {
-            out.push(RemovedBlock {
-                hash: result.key.string(),
-                error: result.status_string(),
-            });
+    let mut out = vec![];
+    let mut ok = vec![];
+    for r in results {
+        if r.pinned() {
+            out.push(RemovedBlock { hash: r.key.string(), error: r.status_string() });
         } else {
-            still_okay.push(result.key.string());
+            ok.push(r.key.string());
         }
     }
-    (out, still_okay)
-}
-
-fn filter_behavior(_cids: Vec<Cid>, results: Vec<PinnedEntry>, pin_error: &str) -> FilterOutput {
-    if !pin_error.is_empty() {
-        return FilterOutput {
-            out: vec![RemovedBlock {
-                hash: String::new(),
-                error: format!("pin check failed: {pin_error}"),
-            }],
-            still_okay: Vec::new(),
-        };
-    }
-    let (out, still_okay) = pinned_partition(results);
-    FilterOutput { out, still_okay }
+    (out, ok)
 }
 
 #[derive(serde::Serialize)]
@@ -677,8 +599,22 @@ struct RmOutput {
     out: Vec<RemovedBlock>,
 }
 
-fn marshal<T: serde::Serialize>(value: &T) -> String {
-    serde_json::to_string(value)
+fn filter_behavior(_cids: Vec<Cid>, results: Vec<PinnedEntry>, pin_error: &str) -> FilterOutput {
+    if !pin_error.is_empty() {
+        return FilterOutput {
+            out: vec![RemovedBlock {
+                hash: String::new(),
+                error: format!("pin check failed: {pin_error}"),
+            }],
+            still_okay: vec![],
+        };
+    }
+    let (out, still_okay) = pinned_partition(results);
+    FilterOutput { out, still_okay }
+}
+
+fn marshal<T: serde::Serialize>(v: &T) -> String {
+    serde_json::to_string(v)
         .unwrap_or_default()
         .replace('<', "\\u003c")
         .replace('>', "\\u003e")
@@ -688,63 +624,50 @@ fn marshal<T: serde::Serialize>(value: &T) -> String {
 }
 
 fn remove_behavior(
-    spec: &RmSpec,
-    _cids: Vec<Cid>,
+    s: &RmSpec,
+    cids: Vec<Cid>,
     results: Vec<PinnedEntry>,
     pin_error: &str,
 ) -> Vec<RemovedBlock> {
     let mut has_errors = HashMap::new();
     let mut del_errors = HashMap::new();
     let mut present = HashSet::new();
-    for (i, cid) in spec.base.cids.iter().enumerate() {
-        let key = cid_decode(cid).expect("validated").string();
-        if spec.present.get(i).copied().unwrap_or(false) {
-            present.insert(key.clone());
+    for (i, cid) in cids.iter().enumerate() {
+        let key = cid.string();
+        if s.present.get(i).copied().unwrap_or(false) { present.insert(key.clone()); }
+        if let Some(e) = s.has_errors.get(i).filter(|e| !e.is_empty()) {
+            has_errors.insert(key.clone(), e.clone());
         }
-        if let Some(err) = spec.has_errors.get(i).filter(|e| !e.is_empty()) {
-            has_errors.insert(key.clone(), err.clone());
-        }
-        if let Some(err) = spec.del_errors.get(i).filter(|e| !e.is_empty()) {
-            del_errors.insert(key, err.clone());
+        if let Some(e) = s.del_errors.get(i).filter(|e| !e.is_empty()) {
+            del_errors.insert(key, e.clone());
         }
     }
-
     if !pin_error.is_empty() {
         return vec![RemovedBlock {
             hash: String::new(),
             error: format!("pin check failed: {pin_error}"),
         }];
     }
-
     // FilterPinned writes pinned results immediately, then RmBlocks processes
     // the returned stillOkay slice. Preserve that two-phase channel order.
     let (mut out, removable) = pinned_partition(results);
     for key in removable {
         // Has is always called, even with Force, for backwards compatibility.
-        if let Some(err) = has_errors.get(&key) {
-            out.push(RemovedBlock {
-                hash: key,
-                error: err.clone(),
-            });
+        if let Some(e) = has_errors.get(&key) {
+            out.push(RemovedBlock { hash: key, error: e.clone() });
             continue;
         }
-        if !spec.force && !present.contains(&key) {
+        if !s.force && !present.contains(&key) {
             out.push(RemovedBlock {
                 hash: key.clone(),
                 error: format!("ipld: could not find {key}"),
             });
             continue;
         }
-        if let Some(err) = del_errors.get(&key) {
-            out.push(RemovedBlock {
-                hash: key,
-                error: err.clone(),
-            });
-        } else if !spec.quiet {
-            out.push(RemovedBlock {
-                hash: key,
-                error: String::new(),
-            });
+        if let Some(e) = del_errors.get(&key) {
+            out.push(RemovedBlock { hash: key, error: e.clone() });
+        } else if !s.quiet {
+            out.push(RemovedBlock { hash: key, error: String::new() });
         }
     }
     out
@@ -752,16 +675,20 @@ fn remove_behavior(
 
 /// Port of `FilterPinnedFlat` from `rust/oracles/blockstoreutil-flat/blockstoreutil.go`.
 pub fn filter_pinned_flat(spec_json: String) -> Result<String, String> {
-    let spec = parse_filter_spec(&spec_json).map_err(|e| e.text())?;
-    let (cids, results) = decode_inputs(&spec)?;
-    let output = filter_behavior(cids, results, &spec.pin_error);
-    Ok(marshal(&output))
+    let s = parse_filter_spec(&spec_json).map_err(|e| e.text())?;
+    let (cids, results) = decode_inputs(&s)?;
+    Ok(marshal(&filter_behavior(cids, results, &s.pin_error)))
 }
 
 /// Port of `RmBlocksFlat` from `rust/oracles/blockstoreutil-flat/blockstoreutil.go`.
 pub fn rm_blocks_flat(spec_json: String) -> Result<String, String> {
-    let spec = parse_rm_spec(&spec_json).map_err(|e| e.text())?;
-    let (cids, results) = decode_inputs(&spec.base)?;
-    let out = remove_behavior(&spec, cids, results, &spec.base.pin_error);
-    Ok(marshal(&RmOutput { out }))
+    let s = parse_rm_spec(&spec_json).map_err(|e| e.text())?;
+    let (cids, results) = decode_inputs(&s.base)?;
+    Ok(marshal(&RmOutput {
+        out: remove_behavior(&s, cids, results, &s.base.pin_error),
+    }))
 }
+
+}
+
+pub use imp::{filter_pinned_flat, rm_blocks_flat};

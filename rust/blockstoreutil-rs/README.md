@@ -10,9 +10,21 @@ Rust port of `rust/oracles/blockstoreutil-flat/blockstoreutil.go`, bridged with 
 ## Loop
 
 ```sh
-rust-anything record .   # record what the TS code does
+rust-anything record .   # record what the Go code does
 rust-anything build .    # build the a JSON dispatcher module
 rust-anything diff .     # run the recorded cases against Rust
 rust-anything shadow .   # run both in the app, log mismatches
 rust-anything gate .     # fmt, clippy, tests, unsafe, API, diff
 ```
+
+## Residual limitation: invalid UTF-8 at the FFI boundary
+
+The FFI entry point (`go_str` in `src/lib.rs`) uses `String::from_utf8_lossy`
+to convert the incoming Go string to a Rust `String`.  Invalid UTF-8 byte
+sequences are replaced with U+FFFD before the JSON parser sees them.  Go's
+`encoding/json` accepts arbitrary bytes inside string values and performs the
+same U+FFFD replacement during unquoting, so for *string values* the result is
+identical.  However, Go's scanner can report the exact byte offset of an
+invalid byte in an error message; the Rust port cannot because the bytes have
+already been replaced.  Since `cases.jsonl` must contain valid UTF-8, truly
+invalid UTF-8 input cannot be exercised through the oracle corpus.
