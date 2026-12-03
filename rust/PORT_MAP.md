@@ -1,6 +1,6 @@
 # Port map: kubo-upstream
 
-23 of 111 units have a Rust port; no original changed since it was recorded.
+24 of 111 units have a Rust port; no original changed since it was recorded.
 
 ## Ports
 
@@ -25,10 +25,20 @@
 | `rust/oracles/common-json/common.go` | `rust/repair-repo-common` | `Apply` | - | 544 | 544/544 | unchanged |
 | `rust/oracles/common-json/common.go` | `rust/repo-common-rs` | `Apply` | - | 544 | 544/544 | unchanged |
 | `rust/oracles/e-scalar/e.go` | `rust/e-scalar-rs` | `TypeErrFlat`, `HandlerErrorFlat`, `TypeErrUnknown` | - | 706 | 706/706 | unchanged |
+| `rust/oracles/go-sleep/go-sleep.go` | `rust/go-sleep-rs` | `Run` | - | 279 | 279/279 | unchanged |
 | `rust/oracles/helpers-scalar/helpers.go` | `rust/helpers-scalar-rs` | `LifecycleCancelledFlat` | - | 1 | 1/1 | unchanged |
 | `rust/oracles/ipfswatch-checks/checks.go` | `rust/ipfswatch-checks-rs` | `IsDirectory`, `IsHidden` | - | 422 | 422/422 | unchanged |
 | `rust/oracles/unit-format/unit.go` | `rust/unit-rs` | `Format` | - | 45 | 45/45 | unchanged |
 | `version.go` | `rust/version-rs` | `GetUserAgentVersion`, `SetUserAgentSuffix`, `ImplicitAgentSuffix` | `GetVersionInfo` | 213 | 213/213 | unchanged |
+
+`rust/oracles/go-sleep/go-sleep.go` is a scalar-only adapter for the package-main
+helper `test/dependencies/go-sleep`, which has no exported functions and no
+corresponding Kubo CLI command; the oracle flattens the helper's observable
+behavior (argv length, Go `time.ParseDuration` semantics, stderr text, exit
+status, sleep duration) into a deterministic envelope instead of sleeping. The
+real FFI boundary is proven separately by `rust/go-sleep-rs/ffi-proof/` through
+the statically linked Rust archive and 279/279 recorded cases. The port is
+therefore intentionally not wired into `rust/app`.
 
 `rust/oracles/blockstoreutil-flat/blockstoreutil.go` is a test-only JSON adapter for
 `blocks/blockstoreutil` and has no corresponding Kubo CLI command. The port is
@@ -75,7 +85,6 @@ In the order `analyze` suggests.
 | `fuse/mfs/` | 66 | 2 | 74 |
 | `plugin/loader/` | 425 | 2 | 43 |
 | `plugin/plugins/pebbleds/` | 171 | 0 | 54 |
-| `test/dependencies/go-sleep/` | 23 | 0 | 97 |
 | `test/cli/testutils/` | 300 | 20 | 28 |
 | `test/dependencies/go-timeout/` | 52 | 0 | 82 |
 | `core/mock/` | 90 | 4 | 51 |

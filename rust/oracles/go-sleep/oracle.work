@@ -1,0 +1,6 @@
+go 1.26.0
+
+use (
+ /root/work/go-sleep-port-20261203
+ /root/work/go-sleep-port-20261203/rust/go-sleep-rs/.rust-anything/go-original
+)

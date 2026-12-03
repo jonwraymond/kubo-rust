@@ -1,0 +1,47 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/work/go-sleep-port-20261203",
+  "unit": "rust/oracles/go-sleep/go-sleep.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "go-sleep-rs",
+  "exports": [
+    {
+      "name": "Run",
+      "file": "rust/oracles/go-sleep/go-sleep.go",
+      "line": 15,
+      "params": [
+        {
+          "name": "argv0",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "duration",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "argc",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int64"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func Run(argv0 string, duration string, argc int64) string"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}
