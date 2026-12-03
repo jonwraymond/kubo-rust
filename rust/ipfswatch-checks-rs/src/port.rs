@@ -55,3 +55,31 @@ pub fn is_hidden(path: String) -> Result<bool, String> {
     }
     Ok(base.as_bytes().first() == Some(&b'.'))
 }
+
+#[cfg(test)]
+mod tests {
+    use super::{is_directory, is_hidden};
+
+    #[test]
+    fn is_directory_matches_test_data() {
+        assert_eq!(is_directory(".".to_string()), Ok(true));
+        assert_eq!(is_directory("Cargo.toml".to_string()), Ok(false));
+        assert!(is_directory("rust-anything-ipfswatch-missing".to_string()).is_err());
+    }
+
+    #[test]
+    fn is_hidden_matches_filepath_base_edges() {
+        let cases = [
+            ("bar/.git", true),
+            (".", false),
+            ("", false),
+            ("bar/baz", false),
+            ("bar/.", false),
+            ("bar//.cache", true),
+            ("/", false),
+        ];
+        for (path, expected) in cases {
+            assert_eq!(is_hidden(path.to_string()), Ok(expected), "{path:?}");
+        }
+    }
+}
