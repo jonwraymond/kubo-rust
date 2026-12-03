@@ -1,0 +1,145 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/home/hermes-exec/workspace/engineer/kubo-rust-core-e-real",
+  "unit": "rust/oracles/e-real/e.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "e-real-rs",
+  "exports": [
+    {
+      "name": "TypeErrFlat",
+      "file": "rust/oracles/e-real/e.go",
+      "line": 83,
+      "params": [
+        {
+          "name": "expectedType",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "actualType",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func TypeErrFlat(expectedType, actualType string) string"
+    },
+    {
+      "name": "TypeErrUnknown",
+      "file": "rust/oracles/e-real/e.go",
+      "line": 88,
+      "params": [
+        {
+          "name": "expectedType",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "actualType",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func TypeErrUnknown(expectedType, actualType string) string"
+    },
+    {
+      "name": "HandlerErrorFlat",
+      "file": "rust/oracles/e-real/e.go",
+      "line": 93,
+      "params": [
+        {
+          "name": "message",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "stack",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func HandlerErrorFlat(message, stack string) string"
+    },
+    {
+      "name": "NewFlat",
+      "file": "rust/oracles/e-real/e.go",
+      "line": 101,
+      "params": [
+        {
+          "name": "message",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "stack",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func NewFlat(message, stack string) string"
+    },
+    {
+      "name": "HandlerErrorNilFlat",
+      "file": "rust/oracles/e-real/e.go",
+      "line": 109,
+      "params": [
+        {
+          "name": "stack",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func HandlerErrorNilFlat(stack string) string"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

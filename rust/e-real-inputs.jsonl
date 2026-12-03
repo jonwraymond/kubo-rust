@@ -1,0 +1,23 @@
+{"fn":"TypeErrFlat","args":["nil","string"]}
+{"fn":"TypeErrFlat","args":["bool","int"]}
+{"fn":"TypeErrFlat","args":["int8","int16"]}
+{"fn":"TypeErrFlat","args":["int32","int64"]}
+{"fn":"TypeErrFlat","args":["uint","uint8"]}
+{"fn":"TypeErrFlat","args":["uint16","uint32"]}
+{"fn":"TypeErrFlat","args":["uint64","uintptr"]}
+{"fn":"TypeErrFlat","args":["float32","float64"]}
+{"fn":"TypeErrFlat","args":["complex64","complex128"]}
+{"fn":"TypeErrFlat","args":["string","[]byte"]}
+{"fn":"TypeErrFlat","args":["[]string","map"]}
+{"fn":"TypeErrFlat","args":["struct","named"]}
+{"fn":"TypeErrFlat","args":["pointer","func"]}
+{"fn":"TypeErrFlat","args":["error","named-error"]}
+{"fn":"TypeErrFlat","args":["日本語👍🏽","é\n\t"]}
+{"fn":"TypeErrFlat","args":["","unsupported"]}
+{"fn":"TypeErrUnknown","args":["anything","other"]}
+{"fn":"TypeErrUnknown","args":["日本語","👍🏽"]}
+{"fn":"HandlerErrorFlat","args":["boom","goroutine 1 [running]:\nmain.main()\n"]}
+{"fn":"HandlerErrorFlat","args":["","\n"]}
+{"fn":"HandlerErrorFlat","args":["unicode 日本語👍🏽","line1\nline2"]}
+{"fn":"HandlerErrorFlat","args":["percent %s","%!s(MISSING)"]}
+{"fn":"NewFlat","args":["new-error","captured stack\n"]}

@@ -25,6 +25,7 @@
 | `rust/oracles/common-json/common.go` | `rust/repair-repo-common` | `Apply` | - | 544 | 544/544 | unchanged |
 | `rust/oracles/common-json/common.go` | `rust/repo-common-rs` | `Apply` | - | 544 | 544/544 | unchanged |
 | `rust/oracles/e-scalar/e.go` | `rust/e-scalar-rs` | `TypeErrFlat`, `HandlerErrorFlat`, `TypeErrUnknown` | - | 706 | 706/706 | unchanged |
+| `rust/oracles/e-real/e.go` | `rust/e-real-rs` | `TypeErrFlat`, `TypeErrUnknown`, `HandlerErrorFlat`, `NewFlat`, `HandlerErrorNilFlat` | - | 467 | 467/467 | unchanged |
 | `rust/oracles/helpers-scalar/helpers.go` | `rust/helpers-scalar-rs` | `LifecycleCancelledFlat` | - | 1 | 1/1 | unchanged |
 | `rust/oracles/ipfswatch-checks/checks.go` | `rust/ipfswatch-checks-rs` | `IsDirectory`, `IsHidden` | - | 422 | 422/422 | unchanged |
 | `rust/oracles/unit-format/unit.go` | `rust/unit-rs` | `Format` | - | 45 | 45/45 | unchanged |
@@ -37,6 +38,13 @@ therefore intentionally not wired into `rust/app`; exposing a synthetic
 Its real FFI boundary is proven separately by the cgo wrapper and 539/539
 recorded cases. The whole-app replay remains 221/571 with 99.5% fallback,
 unchanged for this library-only unit.
+
+`rust/oracles/e-real/e.go` ports the real `core/commands/e` package (`TypeErr`,
+`HandlerError.Error`, `New`, and the nil-`Err` panic) with dynamic values
+flattened to type tags at the FFI boundary; `debug.Stack()` stays on the Go
+side and is replaced by deterministic stack bytes in the oracle. The earlier
+`rust/e-scalar-rs` remains as a bridge-pattern reference only; `e-real-rs`
+supersedes it as the `core/commands/e` port (467/467 cases, gate passed).
 ## Not ported yet
 
 In the order `analyze` suggests.

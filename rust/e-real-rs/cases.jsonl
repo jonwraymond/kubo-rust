@@ -1,0 +1,467 @@
+{"args":["日本語のテキスト","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["hellotrailing.","HELLO"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["a.b.c","  padded  "],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["NAME-","key_name-1"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["Hello World.leading","HELLO"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["İstanbul","İstanbul"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["emoji 👍🏽 mixhello","trailing."],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["é","日本語のテキストns:key.path"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["O","HELLO"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["HELLO","ns:key.path"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["éhello world","o "],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["İstanbul","tanbul"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["HELLO","a..b"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["./x/**/*.json",".leading"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["{name} has {count} items","﻿bom"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["ated","tab\tseparated"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["İstanbul","key_name-1"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["é","﻿bom"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["straße","﻿bom"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["ünïcödé","a"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["ab","src/a/b.ts"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["line1\nline2","e2"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["rated","tab\tseparated"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["ns:key.path","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["straßeHELLO","ünïcödé"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["straße","emoji 👍🏽 mix"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["straße","straße"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["a","{name} has {count} items"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["İstanbul","src/a/b.ts"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["straße","a..b"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["tab\tseparateda😀b😀c","straße"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["HELLO","éΣΊΣΥΦΟΣ"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["Hello World","llo "],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["\nline2","a😀b😀cline1\nline2"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["emoji 👍🏽 mix","a😀b😀c"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["a😀b😀c","hello"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["./x/**/*.json","ns:key.path"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["́","é"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["tab\tseparated","日本語のテキスト"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":[".leading","{name} has {count} items"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["Hello World{name} has {count} items","ΣΊΣΥΦΟΣ"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["日本語のテキスト","HELLO"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["tab\tseparated","  padded  "],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["ünïcödé","{name} has {count} items"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["src/a/b.ts",".leading"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["İstanbultab\tseparated","e"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["tab\tseparated","﻿bom"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["ns:key.path{name} has {count} items","ΣΊΣΥΦΟΣ"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["{name} has {count} items","ame} has {co"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["İstanbul","a:b:c"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["straße","ns:key.path"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":[":","HELLOİstanbul"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["ns:key.pathHELLO",".leading"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["a..b","ab  padded  "],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["İstanbul","ta"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["ns:key.path","HELLO"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["hello worldtrailing.","abc"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["a..b",".."],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["😀","😀"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["src/a/b.ts","a.b.c"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["héllo wörld","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["👍🏽 thumbs","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["日本語","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["é","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["İstanbul","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["straße","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["ılık ırmak","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["👨‍👩‍👧 family","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["a b","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["ΣΊΣΥΦΟΣ","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["a😀b","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["﻿bom","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["a²b x½ y①","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["aⅠb Ⅻ","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["a𐐀b 𝐀bc","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["कि ٣٤","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["日本語のテキスト","héllo wörld"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["日本語のテキスト","👍🏽 thumbs"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["日本語のテキスト","日本語"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["日本語のテキスト",""],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["日本語のテキスト","é"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["日本語のテキスト","İstanbul"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["日本語のテキスト","straße"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["日本語のテキスト","ılık ırmak"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["日本語のテキスト","👨‍👩‍👧 family"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["日本語のテキスト","a b"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["日本語のテキスト","ΣΊΣΥΦΟΣ"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["日本語のテキスト","a😀b"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["日本語のテキスト","﻿bom"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["日本語のテキスト","a²b x½ y①"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["日本語のテキスト","aⅠb Ⅻ"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["日本語のテキスト","a𐐀b 𝐀bc"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["日本語のテキスト","कि ٣٤"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["﻿bom","src/a/b.ts"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["./x/**/*.json","/*.J"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["﻿bom","tab\tseparated"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":[":Hello World","ORL"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["a","  padded  Hello World"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["{name} has {count} items","ΣΊΣΥΦΟΣ"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["hello","a😀b😀c"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["  padded  ","d"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["a..b",".b"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["abcemoji 👍🏽 mix","line1\nline2"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["traß","straße"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["{name} has {count} items","{name} has {count} itemsab"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["a日本語のテキスト","{name} has {count} items"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["ΣΊΣΥΦΟΣ","Hello World"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["straße","straße"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["straße","src/a/b.ts"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["{name} has {count} items","key_name-1a:b:c"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["ス","日本語のテキスト"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["ab","ΣΊΣΥΦΟΣ﻿bom"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["tab\tseparatedabc",":"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["key_name-1line1\nline2","straße:"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["a:b:c",":c"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["hello","ΣΊΣΥΦΟΣ"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":[":a.b.c","emoji 👍🏽 mix"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["./x/**/*.json","./x/**/*.json"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["a..b","  padded  "],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["  padded  "," "],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["key_name-1","日本語のテキスト"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["a..b","a..b"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["ab","{name} has {count} items"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["hello world"," world"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["a😀b😀c","c"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["{name} has {count} items","emoji 👍🏽 mix"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["a😀b😀c","./x/**/*.json"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["nbu","İstanbul"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["a😀b😀c日本語のテキスト","trailing."],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["{name} has {count} items","trailing."],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":[".leading",".leading"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":[".leading","a..b"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["﻿bom","trailing.key_name-1"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":[" has {count} items","😀{name} has {count} items"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["Hello World","{name} has {count} items"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["HELLO","Hello World"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["emoji 👍🏽 mix","  padded  "],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":[":",":"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["日本語のテキスト","  padded  "],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["ab","ünïcödé"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["é","e"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["ab","日本語のテキスト"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["c","a.b.c"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["trailing.","ünïcödéé"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["a:b:c","src/a/b.ts"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["line1\nline2","﻿bom"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["abc","emoji 👍🏽 mix"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["Hello Worldns:key.path","./x/**/*.json"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["straße",":"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["  padded  ","ab"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["tab\tseparated","é  padded  "],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["line1\nline2./x/**/*.json","HELLO"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["😀HELLO","HELLO"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["héllo wörld","src/a/b.ts"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["👍🏽 thumbs","src/a/b.ts"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["日本語","src/a/b.ts"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["","src/a/b.ts"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["é","src/a/b.ts"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["İstanbul","src/a/b.ts"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["ılık ırmak","src/a/b.ts"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["👨‍👩‍👧 family","src/a/b.ts"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["a b","src/a/b.ts"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["ΣΊΣΥΦΟΣ","src/a/b.ts"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["a😀b","src/a/b.ts"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["a²b x½ y①","src/a/b.ts"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["aⅠb Ⅻ","src/a/b.ts"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["a𐐀b 𝐀bc","src/a/b.ts"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["कि ٣٤","src/a/b.ts"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["﻿bom","héllo wörld"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["﻿bom","👍🏽 thumbs"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["﻿bom","日本語"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["﻿bom",""],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["﻿bom","é"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["﻿bom","İstanbul"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["﻿bom","straße"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["﻿bom","ılık ırmak"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["﻿bom","👨‍👩‍👧 family"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["﻿bom","a b"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["﻿bom","ΣΊΣΥΦΟΣ"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["﻿bom","a😀b"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["﻿bom","﻿bom"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["﻿bom","a²b x½ y①"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["﻿bom","aⅠb Ⅻ"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["﻿bom","a𐐀b 𝐀bc"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["﻿bom","कि ٣٤"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["./x/**/*.json","a😀b😀cünïcödé"],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\na😀b😀cünïcödé"}
+{"args":["ab","abca:b:c"],"fn":"HandlerErrorFlat","ok":"ab in:\nabca:b:c"}
+{"args":["{name} has {count} itemsline1\nline2","AS {COUNT} ITEMSLINE1\nLINE2"],"fn":"HandlerErrorFlat","ok":"{name} has {count} itemsline1\nline2 in:\nAS {COUNT} ITEMSLINE1\nLINE2"}
+{"args":["tab\tseparated","😀"],"fn":"HandlerErrorFlat","ok":"tab\tseparated in:\n😀"}
+{"args":["😀",""],"fn":"HandlerErrorFlat","ok":"😀 in:\n"}
+{"args":["Hello World","hello world"],"fn":"HandlerErrorFlat","ok":"Hello World in:\nhello world"}
+{"args":[":","ns:key.path"],"fn":"HandlerErrorFlat","ok":": in:\nns:key.path"}
+{"args":["ünïcödé日本語のテキスト","emoji 👍🏽 mix"],"fn":"HandlerErrorFlat","ok":"ünïcödé日本語のテキスト in:\nemoji 👍🏽 mix"}
+{"args":["a.b.c","é"],"fn":"HandlerErrorFlat","ok":"a.b.c in:\né"}
+{"args":["İSTA","İstanbul"],"fn":"HandlerErrorFlat","ok":"İSTA in:\nİstanbul"}
+{"args":["{name} has {count} items",":"],"fn":"HandlerErrorFlat","ok":"{name} has {count} items in:\n:"}
+{"args":["😀","😀"],"fn":"HandlerErrorFlat","ok":"😀 in:\n😀"}
+{"args":["a.b.csrc/a/b.ts","t"],"fn":"HandlerErrorFlat","ok":"a.b.csrc/a/b.ts in:\nt"}
+{"args":["src/a/b.ts","{name} has {count} items"],"fn":"HandlerErrorFlat","ok":"src/a/b.ts in:\n{name} has {count} items"}
+{"args":["日本語のテキスト",".leading"],"fn":"HandlerErrorFlat","ok":"日本語のテキスト in:\n.leading"}
+{"args":["bom","﻿bom"],"fn":"HandlerErrorFlat","ok":"bom in:\n﻿bom"}
+{"args":["",""],"fn":"HandlerErrorFlat","ok":" in:\n"}
+{"args":["ns:key.path","ath"],"fn":"HandlerErrorFlat","ok":"ns:key.path in:\nath"}
+{"args":["r","trailing."],"fn":"HandlerErrorFlat","ok":"r in:\ntrailing."}
+{"args":["key_name-1","straßeİstanbul"],"fn":"HandlerErrorFlat","ok":"key_name-1 in:\nstraßeİstanbul"}
+{"args":["a:b:c","日本語のテキスト"],"fn":"HandlerErrorFlat","ok":"a:b:c in:\n日本語のテキスト"}
+{"args":[".leading","a:b:c"],"fn":"HandlerErrorFlat","ok":".leading in:\na:b:c"}
+{"args":["İstanbul","ΣΊΣΥΦΟΣ"],"fn":"HandlerErrorFlat","ok":"İstanbul in:\nΣΊΣΥΦΟΣ"}
+{"args":["key_name-1","trailing."],"fn":"HandlerErrorFlat","ok":"key_name-1 in:\ntrailing."}
+{"args":["abc","BC"],"fn":"HandlerErrorFlat","ok":"abc in:\nBC"}
+{"args":["İstanbulns:key.path","İstanbul./x/**/*.json"],"fn":"HandlerErrorFlat","ok":"İstanbulns:key.path in:\nİstanbul./x/**/*.json"}
+{"args":["İstanbul",".leading:"],"fn":"HandlerErrorFlat","ok":"İstanbul in:\n.leading:"}
+{"args":["tab\tseparated","a.b.c"],"fn":"HandlerErrorFlat","ok":"tab\tseparated in:\na.b.c"}
+{"args":["ΣΊΣΥΦΟΣ","hello world"],"fn":"HandlerErrorFlat","ok":"ΣΊΣΥΦΟΣ in:\nhello world"}
+{"args":["HELLO",":"],"fn":"HandlerErrorFlat","ok":"HELLO in:\n:"}
+{"args":["a:b:c","b"],"fn":"HandlerErrorFlat","ok":"a:b:c in:\nb"}
+{"args":["hello world","D"],"fn":"HandlerErrorFlat","ok":"hello world in:\nD"}
+{"args":["d","tab\tseparated"],"fn":"HandlerErrorFlat","ok":"d in:\ntab\tseparated"}
+{"args":["src/a/b.ts","a😀b😀c"],"fn":"HandlerErrorFlat","ok":"src/a/b.ts in:\na😀b😀c"}
+{"args":["﻿bom","﻿bomstraße"],"fn":"HandlerErrorFlat","ok":"﻿bom in:\n﻿bomstraße"}
+{"args":["","abc"],"fn":"HandlerErrorFlat","ok":" in:\nabc"}
+{"args":["ünïcödé","日本語のテキスト"],"fn":"HandlerErrorFlat","ok":"ünïcödé in:\n日本語のテキスト"}
+{"args":["bo","﻿bom"],"fn":"HandlerErrorFlat","ok":"bo in:\n﻿bom"}
+{"args":["ΣΊΣΥΦΟΣ","日本語のテキスト"],"fn":"HandlerErrorFlat","ok":"ΣΊΣΥΦΟΣ in:\n日本語のテキスト"}
+{"args":["","HELLO"],"fn":"HandlerErrorFlat","ok":" in:\nHELLO"}
+{"args":["ab","ΣΊΣΥΦΟΣ"],"fn":"HandlerErrorFlat","ok":"ab in:\nΣΊΣΥΦΟΣ"}
+{"args":["line1\nline2","abc"],"fn":"HandlerErrorFlat","ok":"line1\nline2 in:\nabc"}
+{"args":["Hello Worlda..b","ab"],"fn":"HandlerErrorFlat","ok":"Hello Worlda..b in:\nab"}
+{"args":["straße",".leading"],"fn":"HandlerErrorFlat","ok":"straße in:\n.leading"}
+{"args":["line1\nline2","E1\nLINE"],"fn":"HandlerErrorFlat","ok":"line1\nline2 in:\nE1\nLINE"}
+{"args":["é","emoji 👍🏽 mix"],"fn":"HandlerErrorFlat","ok":"é in:\nemoji 👍🏽 mix"}
+{"args":["/X/**/*","./x/**/*.json"],"fn":"HandlerErrorFlat","ok":"/X/**/* in:\n./x/**/*.json"}
+{"args":["İstanbul","éstraße"],"fn":"HandlerErrorFlat","ok":"İstanbul in:\néstraße"}
+{"args":["a:b:c","a"],"fn":"HandlerErrorFlat","ok":"a:b:c in:\na"}
+{"args":["日本語のテキスト","{name} has {count} items"],"fn":"HandlerErrorFlat","ok":"日本語のテキスト in:\n{name} has {count} items"}
+{"args":["line1\nline2","hello world"],"fn":"HandlerErrorFlat","ok":"line1\nline2 in:\nhello world"}
+{"args":[".TS","ΣΊΣΥΦΟΣsrc/a/b.ts"],"fn":"HandlerErrorFlat","ok":".TS in:\nΣΊΣΥΦΟΣsrc/a/b.ts"}
+{"args":["abc","AB"],"fn":"HandlerErrorFlat","ok":"abc in:\nAB"}
+{"args":["ΣΊΣΥΦΟΣ","é"],"fn":"HandlerErrorFlat","ok":"ΣΊΣΥΦΟΣ in:\né"}
+{"args":["{name} has {count} items",""],"fn":"HandlerErrorFlat","ok":"{name} has {count} items in:\n"}
+{"args":[".leading","src/a/b.ts"],"fn":"HandlerErrorFlat","ok":".leading in:\nsrc/a/b.ts"}
+{"args":["a..bsrc/a/b.ts","straße"],"fn":"HandlerErrorFlat","ok":"a..bsrc/a/b.ts in:\nstraße"}
+{"args":["HELLO",".leadingünïcödé"],"fn":"HandlerErrorFlat","ok":"HELLO in:\n.leadingünïcödé"}
+{"args":["a","a"],"fn":"HandlerErrorFlat","ok":"a in:\na"}
+{"args":["ünïcödé","a😀b😀c"],"fn":"HandlerErrorFlat","ok":"ünïcödé in:\na😀b😀c"}
+{"args":["héllo wörld","a😀b😀cünïcödé"],"fn":"HandlerErrorFlat","ok":"héllo wörld in:\na😀b😀cünïcödé"}
+{"args":["👍🏽 thumbs","a😀b😀cünïcödé"],"fn":"HandlerErrorFlat","ok":"👍🏽 thumbs in:\na😀b😀cünïcödé"}
+{"args":["日本語","a😀b😀cünïcödé"],"fn":"HandlerErrorFlat","ok":"日本語 in:\na😀b😀cünïcödé"}
+{"args":["","a😀b😀cünïcödé"],"fn":"HandlerErrorFlat","ok":" in:\na😀b😀cünïcödé"}
+{"args":["é","a😀b😀cünïcödé"],"fn":"HandlerErrorFlat","ok":"é in:\na😀b😀cünïcödé"}
+{"args":["İstanbul","a😀b😀cünïcödé"],"fn":"HandlerErrorFlat","ok":"İstanbul in:\na😀b😀cünïcödé"}
+{"args":["straße","a😀b😀cünïcödé"],"fn":"HandlerErrorFlat","ok":"straße in:\na😀b😀cünïcödé"}
+{"args":["ılık ırmak","a😀b😀cünïcödé"],"fn":"HandlerErrorFlat","ok":"ılık ırmak in:\na😀b😀cünïcödé"}
+{"args":["👨‍👩‍👧 family","a😀b😀cünïcödé"],"fn":"HandlerErrorFlat","ok":"👨‍👩‍👧 family in:\na😀b😀cünïcödé"}
+{"args":["a b","a😀b😀cünïcödé"],"fn":"HandlerErrorFlat","ok":"a b in:\na😀b😀cünïcödé"}
+{"args":["ΣΊΣΥΦΟΣ","a😀b😀cünïcödé"],"fn":"HandlerErrorFlat","ok":"ΣΊΣΥΦΟΣ in:\na😀b😀cünïcödé"}
+{"args":["a😀b","a😀b😀cünïcödé"],"fn":"HandlerErrorFlat","ok":"a😀b in:\na😀b😀cünïcödé"}
+{"args":["﻿bom","a😀b😀cünïcödé"],"fn":"HandlerErrorFlat","ok":"﻿bom in:\na😀b😀cünïcödé"}
+{"args":["a²b x½ y①","a😀b😀cünïcödé"],"fn":"HandlerErrorFlat","ok":"a²b x½ y① in:\na😀b😀cünïcödé"}
+{"args":["aⅠb Ⅻ","a😀b😀cünïcödé"],"fn":"HandlerErrorFlat","ok":"aⅠb Ⅻ in:\na😀b😀cünïcödé"}
+{"args":["a𐐀b 𝐀bc","a😀b😀cünïcödé"],"fn":"HandlerErrorFlat","ok":"a𐐀b 𝐀bc in:\na😀b😀cünïcödé"}
+{"args":["कि ٣٤","a😀b😀cünïcödé"],"fn":"HandlerErrorFlat","ok":"कि ٣٤ in:\na😀b😀cünïcödé"}
+{"args":["./x/**/*.json","héllo wörld"],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\nhéllo wörld"}
+{"args":["./x/**/*.json","👍🏽 thumbs"],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\n👍🏽 thumbs"}
+{"args":["./x/**/*.json","日本語"],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\n日本語"}
+{"args":["./x/**/*.json",""],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\n"}
+{"args":["./x/**/*.json","é"],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\né"}
+{"args":["./x/**/*.json","İstanbul"],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\nİstanbul"}
+{"args":["./x/**/*.json","straße"],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\nstraße"}
+{"args":["./x/**/*.json","ılık ırmak"],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\nılık ırmak"}
+{"args":["./x/**/*.json","👨‍👩‍👧 family"],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\n👨‍👩‍👧 family"}
+{"args":["./x/**/*.json","a b"],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\na b"}
+{"args":["./x/**/*.json","ΣΊΣΥΦΟΣ"],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\nΣΊΣΥΦΟΣ"}
+{"args":["./x/**/*.json","a😀b"],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\na😀b"}
+{"args":["./x/**/*.json","﻿bom"],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\n﻿bom"}
+{"args":["./x/**/*.json","a²b x½ y①"],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\na²b x½ y①"}
+{"args":["./x/**/*.json","aⅠb Ⅻ"],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\naⅠb Ⅻ"}
+{"args":["./x/**/*.json","a𐐀b 𝐀bc"],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\na𐐀b 𝐀bc"}
+{"args":["./x/**/*.json","कि ٣٤"],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\nकि ٣٤"}
+{"args":["a:b:c","{name} has {count} itemstab\tseparated"],"fn":"NewFlat","ok":"a:b:c in:\n{name} has {count} itemstab\tseparated"}
+{"args":["tab\tseparated","a.b.c"],"fn":"NewFlat","ok":"tab\tseparated in:\na.b.c"}
+{"args":["trailing.","ling"],"fn":"NewFlat","ok":"trailing. in:\nling"}
+{"args":["﻿boma😀b😀c","tab\tseparated./x/**/*.json"],"fn":"NewFlat","ok":"﻿boma😀b😀c in:\ntab\tseparated./x/**/*.json"}
+{"args":["hello","ünïcödé"],"fn":"NewFlat","ok":"hello in:\nünïcödé"}
+{"args":["trailing.","abc"],"fn":"NewFlat","ok":"trailing. in:\nabc"}
+{"args":["  padded  ",".leading"],"fn":"NewFlat","ok":"  padded   in:\n.leading"}
+{"args":["abc","ab"],"fn":"NewFlat","ok":"abc in:\nab"}
+{"args":["﻿bom","﻿bom"],"fn":"NewFlat","ok":"﻿bom in:\n﻿bom"}
+{"args":["A.","a..babc"],"fn":"NewFlat","ok":"A. in:\na..babc"}
+{"args":["src/a/b.ts","ab"],"fn":"NewFlat","ok":"src/a/b.ts in:\nab"}
+{"args":["emoji 👍🏽 mix","ab"],"fn":"NewFlat","ok":"emoji 👍🏽 mix in:\nab"}
+{"args":["é","{name} has {count} items"],"fn":"NewFlat","ok":"é in:\n{name} has {count} items"}
+{"args":["HELLO","emoji 👍🏽 mix"],"fn":"NewFlat","ok":"HELLO in:\nemoji 👍🏽 mix"}
+{"args":["abc","key_name-1"],"fn":"NewFlat","ok":"abc in:\nkey_name-1"}
+{"args":["abc","line1\nline2"],"fn":"NewFlat","ok":"abc in:\nline1\nline2"}
+{"args":["ab","ΣΊΣΥΦΟΣ"],"fn":"NewFlat","ok":"ab in:\nΣΊΣΥΦΟΣ"}
+{"args":["a..b","😀"],"fn":"NewFlat","ok":"a..b in:\n😀"}
+{"args":["src/a/b.ts","trailing.ab"],"fn":"NewFlat","ok":"src/a/b.ts in:\ntrailing.ab"}
+{"args":["ns:key.path","abc"],"fn":"NewFlat","ok":"ns:key.path in:\nabc"}
+{"args":["日本語のテキスト","日本語のテ"],"fn":"NewFlat","ok":"日本語のテキスト in:\n日本語のテ"}
+{"args":["ΣΊΣΥΦΟΣ","hello world"],"fn":"NewFlat","ok":"ΣΊΣΥΦΟΣ in:\nhello world"}
+{"args":["  padded  ","a.b.c"],"fn":"NewFlat","ok":"  padded   in:\na.b.c"}
+{"args":["ns:key.pathHELLO",":"],"fn":"NewFlat","ok":"ns:key.pathHELLO in:\n:"}
+{"args":["a.b.c","emoji 👍🏽 mix"],"fn":"NewFlat","ok":"a.b.c in:\nemoji 👍🏽 mix"}
+{"args":["ns:key.path","hello"],"fn":"NewFlat","ok":"ns:key.path in:\nhello"}
+{"args":["ünïcödéabc","abc"],"fn":"NewFlat","ok":"ünïcödéabc in:\nabc"}
+{"args":["m","﻿bom"],"fn":"NewFlat","ok":"m in:\n﻿bom"}
+{"args":["ünïcödé","key_name-1{name} has {count} items"],"fn":"NewFlat","ok":"ünïcödé in:\nkey_name-1{name} has {count} items"}
+{"args":["./x/**/*.json",":"],"fn":"NewFlat","ok":"./x/**/*.json in:\n:"}
+{"args":["a","tab\tseparatedhello world"],"fn":"NewFlat","ok":"a in:\ntab\tseparatedhello world"}
+{"args":["abc","😀"],"fn":"NewFlat","ok":"abc in:\n😀"}
+{"args":["ünïcödé","tab\tseparatedabc"],"fn":"NewFlat","ok":"ünïcödé in:\ntab\tseparatedabc"}
+{"args":["o","hello"],"fn":"NewFlat","ok":"o in:\nhello"}
+{"args":["line1\nline2","1\nLI"],"fn":"NewFlat","ok":"line1\nline2 in:\n1\nLI"}
+{"args":["﻿bom","m"],"fn":"NewFlat","ok":"﻿bom in:\nm"}
+{"args":["éİstanbul","straße"],"fn":"NewFlat","ok":"éİstanbul in:\nstraße"}
+{"args":["straße","Hello World"],"fn":"NewFlat","ok":"straße in:\nHello World"}
+{"args":["key_name-1","é"],"fn":"NewFlat","ok":"key_name-1 in:\né"}
+{"args":["ns:key.pathkey_name-1","😀key_name-1"],"fn":"NewFlat","ok":"ns:key.pathkey_name-1 in:\n😀key_name-1"}
+{"args":["key_name-1","AME-1"],"fn":"NewFlat","ok":"key_name-1 in:\nAME-1"}
+{"args":["ünïcödé","src/a/b.ts"],"fn":"NewFlat","ok":"ünïcödé in:\nsrc/a/b.ts"}
+{"args":["","日本語のテキスト"],"fn":"NewFlat","ok":" in:\n日本語のテキスト"}
+{"args":["straßehello world","trailing."],"fn":"NewFlat","ok":"straßehello world in:\ntrailing."}
+{"args":["  padded  ","  p"],"fn":"NewFlat","ok":"  padded   in:\n  p"}
+{"args":["straßeİstanbul","t"],"fn":"NewFlat","ok":"straßeİstanbul in:\nt"}
+{"args":["ünïcödé","tab\tseparated"],"fn":"NewFlat","ok":"ünïcödé in:\ntab\tseparated"}
+{"args":["emoji 👍🏽 mix","é"],"fn":"NewFlat","ok":"emoji 👍🏽 mix in:\né"}
+{"args":["hello world",":"],"fn":"NewFlat","ok":"hello world in:\n:"}
+{"args":["straße","src/a/b.ts"],"fn":"NewFlat","ok":"straße in:\nsrc/a/b.ts"}
+{"args":[".leading.leading","ns:key.path"],"fn":"NewFlat","ok":".leading.leading in:\nns:key.path"}
+{"args":["ab","a"],"fn":"NewFlat","ok":"ab in:\na"}
+{"args":["é","a.b.ckey_name-1"],"fn":"NewFlat","ok":"é in:\na.b.ckey_name-1"}
+{"args":["ns:key.patha","a..b"],"fn":"NewFlat","ok":"ns:key.patha in:\na..b"}
+{"args":["a:b:c","İstanbul"],"fn":"NewFlat","ok":"a:b:c in:\nİstanbul"}
+{"args":["a.b.c","HELLO"],"fn":"NewFlat","ok":"a.b.c in:\nHELLO"}
+{"args":["a","a"],"fn":"NewFlat","ok":"a in:\na"}
+{"args":["emoji 👍🏽 mix"," mix"],"fn":"NewFlat","ok":"emoji 👍🏽 mix in:\n mix"}
+{"args":["a😀b😀c",":"],"fn":"NewFlat","ok":"a😀b😀c in:\n:"}
+{"args":["ünïcödéhello","ns:key.path"],"fn":"NewFlat","ok":"ünïcödéhello in:\nns:key.path"}
+{"args":["héllo wörld","{name} has {count} itemstab\tseparated"],"fn":"NewFlat","ok":"héllo wörld in:\n{name} has {count} itemstab\tseparated"}
+{"args":["👍🏽 thumbs","{name} has {count} itemstab\tseparated"],"fn":"NewFlat","ok":"👍🏽 thumbs in:\n{name} has {count} itemstab\tseparated"}
+{"args":["日本語","{name} has {count} itemstab\tseparated"],"fn":"NewFlat","ok":"日本語 in:\n{name} has {count} itemstab\tseparated"}
+{"args":["","{name} has {count} itemstab\tseparated"],"fn":"NewFlat","ok":" in:\n{name} has {count} itemstab\tseparated"}
+{"args":["é","{name} has {count} itemstab\tseparated"],"fn":"NewFlat","ok":"é in:\n{name} has {count} itemstab\tseparated"}
+{"args":["İstanbul","{name} has {count} itemstab\tseparated"],"fn":"NewFlat","ok":"İstanbul in:\n{name} has {count} itemstab\tseparated"}
+{"args":["straße","{name} has {count} itemstab\tseparated"],"fn":"NewFlat","ok":"straße in:\n{name} has {count} itemstab\tseparated"}
+{"args":["ılık ırmak","{name} has {count} itemstab\tseparated"],"fn":"NewFlat","ok":"ılık ırmak in:\n{name} has {count} itemstab\tseparated"}
+{"args":["👨‍👩‍👧 family","{name} has {count} itemstab\tseparated"],"fn":"NewFlat","ok":"👨‍👩‍👧 family in:\n{name} has {count} itemstab\tseparated"}
+{"args":["a b","{name} has {count} itemstab\tseparated"],"fn":"NewFlat","ok":"a b in:\n{name} has {count} itemstab\tseparated"}
+{"args":["ΣΊΣΥΦΟΣ","{name} has {count} itemstab\tseparated"],"fn":"NewFlat","ok":"ΣΊΣΥΦΟΣ in:\n{name} has {count} itemstab\tseparated"}
+{"args":["a😀b","{name} has {count} itemstab\tseparated"],"fn":"NewFlat","ok":"a😀b in:\n{name} has {count} itemstab\tseparated"}
+{"args":["﻿bom","{name} has {count} itemstab\tseparated"],"fn":"NewFlat","ok":"﻿bom in:\n{name} has {count} itemstab\tseparated"}
+{"args":["a²b x½ y①","{name} has {count} itemstab\tseparated"],"fn":"NewFlat","ok":"a²b x½ y① in:\n{name} has {count} itemstab\tseparated"}
+{"args":["aⅠb Ⅻ","{name} has {count} itemstab\tseparated"],"fn":"NewFlat","ok":"aⅠb Ⅻ in:\n{name} has {count} itemstab\tseparated"}
+{"args":["a𐐀b 𝐀bc","{name} has {count} itemstab\tseparated"],"fn":"NewFlat","ok":"a𐐀b 𝐀bc in:\n{name} has {count} itemstab\tseparated"}
+{"args":["कि ٣٤","{name} has {count} itemstab\tseparated"],"fn":"NewFlat","ok":"कि ٣٤ in:\n{name} has {count} itemstab\tseparated"}
+{"args":["a:b:c","héllo wörld"],"fn":"NewFlat","ok":"a:b:c in:\nhéllo wörld"}
+{"args":["a:b:c","👍🏽 thumbs"],"fn":"NewFlat","ok":"a:b:c in:\n👍🏽 thumbs"}
+{"args":["a:b:c","日本語"],"fn":"NewFlat","ok":"a:b:c in:\n日本語"}
+{"args":["a:b:c",""],"fn":"NewFlat","ok":"a:b:c in:\n"}
+{"args":["a:b:c","é"],"fn":"NewFlat","ok":"a:b:c in:\né"}
+{"args":["a:b:c","straße"],"fn":"NewFlat","ok":"a:b:c in:\nstraße"}
+{"args":["a:b:c","ılık ırmak"],"fn":"NewFlat","ok":"a:b:c in:\nılık ırmak"}
+{"args":["a:b:c","👨‍👩‍👧 family"],"fn":"NewFlat","ok":"a:b:c in:\n👨‍👩‍👧 family"}
+{"args":["a:b:c","a b"],"fn":"NewFlat","ok":"a:b:c in:\na b"}
+{"args":["a:b:c","ΣΊΣΥΦΟΣ"],"fn":"NewFlat","ok":"a:b:c in:\nΣΊΣΥΦΟΣ"}
+{"args":["a:b:c","a😀b"],"fn":"NewFlat","ok":"a:b:c in:\na😀b"}
+{"args":["a:b:c","﻿bom"],"fn":"NewFlat","ok":"a:b:c in:\n﻿bom"}
+{"args":["a:b:c","a²b x½ y①"],"fn":"NewFlat","ok":"a:b:c in:\na²b x½ y①"}
+{"args":["a:b:c","aⅠb Ⅻ"],"fn":"NewFlat","ok":"a:b:c in:\naⅠb Ⅻ"}
+{"args":["a:b:c","a𐐀b 𝐀bc"],"fn":"NewFlat","ok":"a:b:c in:\na𐐀b 𝐀bc"}
+{"args":["a:b:c","कि ٣٤"],"fn":"NewFlat","ok":"a:b:c in:\nकि ٣٤"}
+{"args":["﻿bom"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["ns:key.path"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["./x/**/*.json"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["helloa"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["straße"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["{name} has {count} items"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["line1\nline2"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["a:b:c"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["日本語のテキスト"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["HELLO"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["hello"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["日本語のテキストİstanbul"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":[".leadinghello world"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["a"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":[""],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["ab"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":[":"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["a..b"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["a.b.c"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["key_name-1"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["trailing."],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["Hello Worldns:key.path"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["abc.leading"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["a😀b😀c"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["Hello World"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["ünïcödéHello World"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["src/a/b.tsab"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["ünïcödé"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["  padded  "],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["abc"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["tab\tseparated"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["😀"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":[":ns:key.path"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["hello world"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["é"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["src/a/b.ts"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["İstanbulİstanbul"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["src/a/b.tsé"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["İstanbul"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["ΣΊΣΥΦΟΣ"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["emoji 👍🏽 mixsrc/a/b.ts"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["key_name-1{name} has {count} items"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["Hello Worldé"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":[".leading"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["ns:key.pathhello"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["./x/**/*.jsonünïcödé"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["a:b:chello"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["ns:key.patha..b"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["abc😀"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["  padded  line1\nline2"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["helloünïcödé"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["HELLOa..b"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["a.b.c😀"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["éstraße"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["abcé"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["😀line1\nline2"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":[".leadinga"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["éΣΊΣΥΦΟΣ"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["src/a/b.ts:"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["straße.leading"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["héllo wörld"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["👍🏽 thumbs"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["日本語"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["ılık ırmak"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["👨‍👩‍👧 family"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["a b"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["a😀b"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["a²b x½ y①"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["aⅠb Ⅻ"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["a𐐀b 𝐀bc"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["कि ٣٤"],"fn":"HandlerErrorNilFlat","panic":"runtime error: invalid memory address or nil pointer dereference"}
+{"args":["nil","string"],"fn":"TypeErrFlat","ok":"expected type \u003cnil\u003e, got string"}
+{"args":["bool","int"],"fn":"TypeErrFlat","ok":"expected type bool, got int"}
+{"args":["int8","int16"],"fn":"TypeErrFlat","ok":"expected type int8, got int16"}
+{"args":["int32","int64"],"fn":"TypeErrFlat","ok":"expected type int32, got int64"}
+{"args":["uint","uint8"],"fn":"TypeErrFlat","ok":"expected type uint, got uint8"}
+{"args":["uint16","uint32"],"fn":"TypeErrFlat","ok":"expected type uint16, got uint32"}
+{"args":["uint64","uintptr"],"fn":"TypeErrFlat","ok":"expected type uint64, got uintptr"}
+{"args":["float32","float64"],"fn":"TypeErrFlat","ok":"expected type float32, got float64"}
+{"args":["complex64","complex128"],"fn":"TypeErrFlat","ok":"expected type complex64, got complex128"}
+{"args":["string","[]byte"],"fn":"TypeErrFlat","ok":"expected type string, got []uint8"}
+{"args":["[]string","map"],"fn":"TypeErrFlat","ok":"expected type []string, got map[string]interface {}"}
+{"args":["struct","named"],"fn":"TypeErrFlat","ok":"expected type struct {}, got ereal.namedValue"}
+{"args":["pointer","func"],"fn":"TypeErrFlat","ok":"expected type *ereal.namedPointer, got func()"}
+{"args":["error","named-error"],"fn":"TypeErrFlat","ok":"expected type *errors.errorString, got ereal.namedError"}
+{"args":["日本語👍🏽","é\n\t"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["","unsupported"],"fn":"TypeErrFlat","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["anything","other"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["日本語","👍🏽"],"fn":"TypeErrUnknown","ok":"expected type ereal.namedValue, got ereal.namedValue"}
+{"args":["boom","goroutine 1 [running]:\nmain.main()\n"],"fn":"HandlerErrorFlat","ok":"boom in:\ngoroutine 1 [running]:\nmain.main()\n"}
+{"args":["","\n"],"fn":"HandlerErrorFlat","ok":" in:\n\n"}
+{"args":["unicode 日本語👍🏽","line1\nline2"],"fn":"HandlerErrorFlat","ok":"unicode 日本語👍🏽 in:\nline1\nline2"}
+{"args":["percent %s","%!s(MISSING)"],"fn":"HandlerErrorFlat","ok":"percent %s in:\n%!s(MISSING)"}
+{"args":["new-error","captured stack\n"],"fn":"NewFlat","ok":"new-error in:\ncaptured stack\n"}
