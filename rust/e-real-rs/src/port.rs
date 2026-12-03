@@ -1,7 +1,6 @@
 //! The Rust port of `rust/oracles/e-real/`.
 //!
-//! Replace each `unimplemented!` with the port of the source function. Return `Err` where
-//! the source throws or raises: the caller gets an error there too. After changing a
+//! Each function below returns `Err` where the source throws or raises: the caller gets an error there too. After changing a
 //! signature, run `rust-anything refresh` to regenerate the bindings. `rust-anything diff` checks
 //! behavior against what the source recorded.
 
