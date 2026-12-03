@@ -9,6 +9,32 @@ use std::fs;
 use std::io;
 use std::path::Path;
 
+/// Renders an `io::Error` the way Go renders the underlying syscall
+/// error (`syscall.Errno.Error()`), so wrapped messages match Go's
+/// byte-for-byte.
+fn go_syscall_string(e: &io::Error) -> String {
+    match e.raw_os_error() {
+        Some(2) => "no such file or directory".to_string(),
+        Some(13) => "permission denied".to_string(),
+        Some(17) => "file exists".to_string(),
+        Some(20) => "not a directory".to_string(),
+        Some(21) => "is a directory".to_string(),
+        Some(28) => "no space left on device".to_string(),
+        Some(30) => "read-only file system".to_string(),
+        Some(36) => "file name too long".to_string(),
+        Some(40) => "too many levels of symbolic links".to_string(),
+        _ => {
+            if e.kind() == io::ErrorKind::InvalidInput {
+                // Go's syscall layer returns EINVAL for paths containing a
+                // NUL byte; render it the same way.
+                "invalid argument".to_string()
+            } else {
+                e.to_string()
+            }
+        }
+    }
+}
+
 /// Port of `DirWritable` (`misc/fsutil/fsutil.go:13`).
 ///
 /// Checks if a directory is writable. If the directory does not exist,
@@ -31,9 +57,9 @@ pub fn dir_writable(dir: String) -> Result<(), String> {
                 Ok(f) => f,
                 Err(e) => {
                     let msg = if e.kind() == io::ErrorKind::PermissionDenied {
-                        "permission denied"
+                        "permission denied".to_string()
                     } else {
-                        "unknown error"
+                        go_syscall_string(&e)
                     };
                     return Err(format!("directory not writable: {}: {}", dir, msg));
                 }
@@ -41,26 +67,31 @@ pub fn dir_writable(dir: String) -> Result<(), String> {
             drop(tmp); // tempfile is deleted on drop
             Ok(())
         }
-        Err(e) => {
-            match e.kind() {
-                io::ErrorKind::NotFound => {
-                    // Directory does not exist, so create it.
-                    fs::create_dir_all(path).map_err(|e| {
-                        let msg = if e.kind() == io::ErrorKind::PermissionDenied {
-                            "permission denied"
-                        } else {
-                            "unknown error"
-                        };
-                        format!("directory not writable: {}: {}", dir, msg)
-                    })
+        Err(e) => match e.kind() {
+            io::ErrorKind::NotFound => {
+                // Directory does not exist, so create it — single level only,
+                // matching Go's `os.Mkdir` (fails when a parent is missing).
+                match fs::create_dir(path) {
+                    Ok(()) => Ok(()),
+                    Err(mk) => Err(format!(
+                        "directory not writable: {}: mkdir {}: {}",
+                        dir,
+                        dir,
+                        go_syscall_string(&mk)
+                    )),
                 }
-                io::ErrorKind::PermissionDenied => Err(format!(
-                    "directory not writable: {}: permission denied",
-                    dir
-                )),
-                _ => Err(format!("directory not writable: {}: {}", dir, e)),
             }
-        }
+            io::ErrorKind::PermissionDenied => Err(format!(
+                "directory not writable: {}: permission denied",
+                dir
+            )),
+            _ => Err(format!(
+                "directory not writable: {}: stat {}: {}",
+                dir,
+                dir,
+                go_syscall_string(&e)
+            )),
+        },
     }
 }
 

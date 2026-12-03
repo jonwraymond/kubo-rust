@@ -1,0 +1,3 @@
+{"fn": "ExpandHome", "args": ["~root/x"]}
+{"fn": "ExpandHome", "args": ["~user"]}
+{"fn": "ExpandHome", "args": ["~somebody/very/deep/path"]}

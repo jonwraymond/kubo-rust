@@ -631,3 +631,6 @@
 {"args":["aⅠb Ⅻ"],"fn":"FileExists","ok":true}
 {"args":["a𐐀b 𝐀bc"],"fn":"FileExists","ok":true}
 {"args":["कि ٣٤"],"fn":"FileExists","ok":true}
+{"args":["~root/x"],"error":"cannot expand user-specific home dir","fn":"ExpandHome"}
+{"args":["~user"],"error":"cannot expand user-specific home dir","fn":"ExpandHome"}
+{"args":["~somebody/very/deep/path"],"error":"cannot expand user-specific home dir","fn":"ExpandHome"}
