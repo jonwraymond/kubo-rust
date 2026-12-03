@@ -1,0 +1,539 @@
+{"args":["trailing."],"error":"invalid character 'a' in literal true (expecting 'u')","fn":"FilterPinnedFlat"}
+{"args":["HELLO"],"error":"invalid character 'H' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["Hello World"],"error":"invalid character 'H' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["straße"],"error":"invalid character 's' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["emoji 👍🏽 mix"],"error":"invalid character 'e' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["﻿bom"],"error":"invalid character 'ï' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["src/a/b.ts"],"error":"invalid character 's' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["  padded  "],"error":"invalid character 'p' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["line1\nline2"],"error":"invalid character 'l' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["src/a/b.tssrc/a/b.ts"],"error":"invalid character 's' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["line1\nline2a..b"],"error":"invalid character 'l' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["trailing.  padded  "],"error":"invalid character 'a' in literal true (expecting 'u')","fn":"FilterPinnedFlat"}
+{"args":["abc"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["ab"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["key_name-1"],"error":"invalid character 'k' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["a..b./x/**/*.json"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["a.b.c"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["hello world"],"error":"invalid character 'h' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["😀a.b.c"],"error":"invalid character 'ð' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["hello"],"error":"invalid character 'h' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["HELLOtab\tseparated"],"error":"invalid character 'H' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":[".leading"],"error":"invalid character '.' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["İstanbul"],"error":"invalid character 'Ä' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["a:b:c"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["éHELLO"],"error":"invalid character 'e' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["a😀b😀c"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["a..bstraße"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["./x/**/*.json"],"error":"invalid character '.' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["Hello WorldΣΊΣΥΦΟΣ"],"error":"invalid character 'H' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["tab\tseparated"],"error":"invalid character 'a' in literal true (expecting 'r')","fn":"FilterPinnedFlat"}
+{"args":["a"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["a..b"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["é:"],"error":"invalid character 'e' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["ünïcödé"],"error":"invalid character 'Ã' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["日本語のテキストa.b.c"],"error":"invalid character 'æ' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["./x/**/*.jsoné"],"error":"invalid character '.' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["日本語のテキスト"],"error":"invalid character 'æ' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["{name} has {count} itemshello"],"error":"invalid character 'n' looking for beginning of object key string","fn":"FilterPinnedFlat"}
+{"args":["{name} has {count} items"],"error":"invalid character 'n' looking for beginning of object key string","fn":"FilterPinnedFlat"}
+{"args":[":"],"error":"invalid character ':' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["é"],"error":"invalid character 'e' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["aline1\nline2"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["😀"],"error":"invalid character 'ð' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["abhello"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["{name} has {count} items:"],"error":"invalid character 'n' looking for beginning of object key string","fn":"FilterPinnedFlat"}
+{"args":["ns:key.path"],"error":"invalid character 's' in literal null (expecting 'u')","fn":"FilterPinnedFlat"}
+{"args":["hello./x/**/*.json"],"error":"invalid character 'h' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["abé"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["ΣΊΣΥΦΟΣ"],"error":"invalid character 'Î' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["İstanbulHello World"],"error":"invalid character 'Ä' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["a😀b😀c  padded  "],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["ΣΊΣΥΦΟΣa:b:c"],"error":"invalid character 'Î' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["abHELLO"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["key_name-1.leading"],"error":"invalid character 'k' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":[""],"error":"unexpected end of JSON input","fn":"FilterPinnedFlat"}
+{"args":["tab\tseparatedé"],"error":"invalid character 'a' in literal true (expecting 'r')","fn":"FilterPinnedFlat"}
+{"args":["src/a/b.ts{name} has {count} items"],"error":"invalid character 's' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["ns:key.pathsrc/a/b.ts"],"error":"invalid character 's' in literal null (expecting 'u')","fn":"FilterPinnedFlat"}
+{"args":["Hello Worldhello"],"error":"invalid character 'H' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["ünïcödéab"],"error":"invalid character 'Ã' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["absrc/a/b.ts"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["line1\nline2Hello World"],"error":"invalid character 'l' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["a:b:ca..b"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["hello world:"],"error":"invalid character 'h' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["abca😀b😀c"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["key_name-1:"],"error":"invalid character 'k' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["﻿bomsrc/a/b.ts"],"error":"invalid character 'ï' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["abckey_name-1"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["emoji 👍🏽 mixé"],"error":"invalid character 'e' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["  padded  ./x/**/*.json"],"error":"invalid character 'p' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["abctab\tseparated"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["{name} has {count} items﻿bom"],"error":"invalid character 'n' looking for beginning of object key string","fn":"FilterPinnedFlat"}
+{"args":["a..btrailing."],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["İstanbulline1\nline2"],"error":"invalid character 'Ä' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["ünïcödéabc"],"error":"invalid character 'Ã' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["😀src/a/b.ts"],"error":"invalid character 'ð' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["tab\tseparatedstraße"],"error":"invalid character 'a' in literal true (expecting 'r')","fn":"FilterPinnedFlat"}
+{"args":["abcab"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":[":src/a/b.ts"],"error":"invalid character ':' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["key_name-1a:b:c"],"error":"invalid character 'k' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["  padded  .leading"],"error":"invalid character 'p' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["abca:b:c"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["Hello Worldline1\nline2"],"error":"invalid character 'H' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["a.b.c  padded  "],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["trailing.key_name-1"],"error":"invalid character 'a' in literal true (expecting 'u')","fn":"FilterPinnedFlat"}
+{"args":["straße  padded  "],"error":"invalid character 's' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["src/a/b.tsa.b.c"],"error":"invalid character 's' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["😀ab"],"error":"invalid character 'ð' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["{name} has {count} items😀"],"error":"invalid character 'n' looking for beginning of object key string","fn":"FilterPinnedFlat"}
+{"args":["éa😀b😀c"],"error":"invalid character 'e' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["abc﻿bom"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":[":ns:key.path"],"error":"invalid character ':' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":[".leadinga"],"error":"invalid character '.' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["a😀b😀ctrailing."],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["{name} has {count} itemsHello World"],"error":"invalid character 'n' looking for beginning of object key string","fn":"FilterPinnedFlat"}
+{"args":["日本語のテキスト:"],"error":"invalid character 'æ' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["a..ba:b:c"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["src/a/b.tsHELLO"],"error":"invalid character 's' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["./x/**/*.jsona"],"error":"invalid character '.' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["﻿boma:b:c"],"error":"invalid character 'ï' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["key_name-1ns:key.path"],"error":"invalid character 'k' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["tab\tseparatedHELLO"],"error":"invalid character 'a' in literal true (expecting 'r')","fn":"FilterPinnedFlat"}
+{"args":[".leadingemoji 👍🏽 mix"],"error":"invalid character '.' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["straßea:b:c"],"error":"invalid character 's' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["日本語のテキストabc"],"error":"invalid character 'æ' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["line1\nline2abc"],"error":"invalid character 'l' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["ünïcödétab\tseparated"],"error":"invalid character 'Ã' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["a.b.c﻿bom"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":[".leadinghello world"],"error":"invalid character '.' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["trailing.a😀b😀c"],"error":"invalid character 'a' in literal true (expecting 'u')","fn":"FilterPinnedFlat"}
+{"args":["﻿bomline1\nline2"],"error":"invalid character 'ï' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["a:"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["éabc"],"error":"invalid character 'e' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["abcabc"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["é😀"],"error":"invalid character 'e' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["tab\tseparateda..b"],"error":"invalid character 'a' in literal true (expecting 'r')","fn":"FilterPinnedFlat"}
+{"args":["aba"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["ünïcödéünïcödé"],"error":"invalid character 'Ã' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["abcsrc/a/b.ts"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["./x/**/*.jsona😀b😀c"],"error":"invalid character '.' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["ünïcödétrailing."],"error":"invalid character 'Ã' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["src/a/b.ts./x/**/*.json"],"error":"invalid character 's' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["ns:key.patha..b"],"error":"invalid character 's' in literal null (expecting 'u')","fn":"FilterPinnedFlat"}
+{"args":[":ünïcödé"],"error":"invalid character ':' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":[".leadingabc"],"error":"invalid character '.' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":[":﻿bom"],"error":"invalid character ':' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["a.b.c./x/**/*.json"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["line1\nline2ünïcödé"],"error":"invalid character 'l' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["abİstanbul"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["İstanbul日本語のテキスト"],"error":"invalid character 'Ä' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["İstanbula"],"error":"invalid character 'Ä' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["./x/**/*.json日本語のテキスト"],"error":"invalid character '.' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["tab\tseparatedline1\nline2"],"error":"invalid character 'a' in literal true (expecting 'r')","fn":"FilterPinnedFlat"}
+{"args":["a..babc"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["a:b:chello world"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["étab\tseparated"],"error":"invalid character 'e' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["İstanbula😀b😀c"],"error":"invalid character 'Ä' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["a..bünïcödé"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["Hello World:"],"error":"invalid character 'H' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":[".leadinga..b"],"error":"invalid character '.' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["key_name-1key_name-1"],"error":"invalid character 'k' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["hello world﻿bom"],"error":"invalid character 'h' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["abcünïcödé"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["😀abc"],"error":"invalid character 'ð' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["HELLOa😀b😀c"],"error":"invalid character 'H' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["straßeİstanbul"],"error":"invalid character 's' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["ns:key.path:"],"error":"invalid character 's' in literal null (expecting 'u')","fn":"FilterPinnedFlat"}
+{"args":["a😀b😀ca:b:c"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":[":tab\tseparated"],"error":"invalid character ':' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["İstanbulİstanbul"],"error":"invalid character 'Ä' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["ns:key.pathline1\nline2"],"error":"invalid character 's' in literal null (expecting 'u')","fn":"FilterPinnedFlat"}
+{"args":["  padded  ΣΊΣΥΦΟΣ"],"error":"invalid character 'p' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["ΣΊΣΥΦΟΣtab\tseparated"],"error":"invalid character 'Î' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["Hello Worlda"],"error":"invalid character 'H' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["trailing.abc"],"error":"invalid character 'a' in literal true (expecting 'u')","fn":"FilterPinnedFlat"}
+{"args":["hello worlda..b"],"error":"invalid character 'h' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["straßens:key.path"],"error":"invalid character 's' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["a..bline1\nline2"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":[".leading:"],"error":"invalid character '.' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["trailing.ab"],"error":"invalid character 'a' in literal true (expecting 'u')","fn":"FilterPinnedFlat"}
+{"args":["tab\tseparatedemoji 👍🏽 mix"],"error":"invalid character 'a' in literal true (expecting 'r')","fn":"FilterPinnedFlat"}
+{"args":["abca.b.c"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["straßeΣΊΣΥΦΟΣ"],"error":"invalid character 's' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["a.b.ctrailing."],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["abc  padded  "],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["éHello World"],"error":"invalid character 'e' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["  padded  ab"],"error":"invalid character 'p' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["line1\nline2line1\nline2"],"error":"invalid character 'l' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["İstanbulstraße"],"error":"invalid character 'Ä' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["a:b:cab"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["éΣΊΣΥΦΟΣ"],"error":"invalid character 'e' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["Hello Worldİstanbul"],"error":"invalid character 'H' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":[":trailing."],"error":"invalid character ':' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["./x/**/*.jsontab\tseparated"],"error":"invalid character '.' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["ünïcödéa..b"],"error":"invalid character 'Ã' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["./x/**/*.jsontrailing."],"error":"invalid character '.' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["hello worldhello world"],"error":"invalid character 'h' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["HELLOa..b"],"error":"invalid character 'H' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["trailing.ünïcödé"],"error":"invalid character 'a' in literal true (expecting 'u')","fn":"FilterPinnedFlat"}
+{"args":["src/a/b.ts日本語のテキスト"],"error":"invalid character 's' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["aa..b"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["aba😀b😀c"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["日本語のテキスト日本語のテキスト"],"error":"invalid character 'æ' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["line1\nline2src/a/b.ts"],"error":"invalid character 'l' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["straßeHello World"],"error":"invalid character 's' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["a..bİstanbul"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":[":a😀b😀c"],"error":"invalid character ':' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["é.leading"],"error":"invalid character 'e' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["./x/**/*.jsonabc"],"error":"invalid character '.' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["Hello Worlda:b:c"],"error":"invalid character 'H' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["ns:key.pathHello World"],"error":"invalid character 's' in literal null (expecting 'u')","fn":"FilterPinnedFlat"}
+{"args":["a.b.ca..b"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["日本語のテキストstraße"],"error":"invalid character 'æ' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["aa😀b😀c"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["日本語のテキストab"],"error":"invalid character 'æ' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["﻿bomtab\tseparated"],"error":"invalid character 'ï' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":[".leadinga:b:c"],"error":"invalid character '.' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["a:b:c😀"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["日本語のテキストİstanbul"],"error":"invalid character 'æ' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["Hello Worldns:key.path"],"error":"invalid character 'H' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["héllo wörld"],"error":"invalid character 'h' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["👍🏽 thumbs"],"error":"invalid character 'ð' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["日本語"],"error":"invalid character 'æ' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["ılık ırmak"],"error":"invalid character 'Ä' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["👨‍👩‍👧 family"],"error":"invalid character 'ð' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["a b"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["a😀b"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["a²b x½ y①"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["aⅠb Ⅻ"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["a𐐀b 𝐀bc"],"error":"invalid character 'a' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["कि ٣٤"],"error":"invalid character 'à' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["a..b"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["straße"],"error":"invalid character 's' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["hello"],"error":"invalid character 'h' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":[""],"error":"unexpected end of JSON input","fn":"RmBlocksFlat"}
+{"args":["a.b.c"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["hello worldtrailing."],"error":"invalid character 'h' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["ünïcödé"],"error":"invalid character 'Ã' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["trailing."],"error":"invalid character 'a' in literal true (expecting 'u')","fn":"RmBlocksFlat"}
+{"args":["İstanbul"],"error":"invalid character 'Ä' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["abns:key.path"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["﻿bom"],"error":"invalid character 'ï' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["a"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["é"],"error":"invalid character 'e' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["tab\tseparateda..b"],"error":"invalid character 'a' in literal true (expecting 'r')","fn":"RmBlocksFlat"}
+{"args":["hello world"],"error":"invalid character 'h' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["./x/**/*.json"],"error":"invalid character '.' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["Hello World"],"error":"invalid character 'H' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["src/a/b.tsa"],"error":"invalid character 's' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["a😀b😀c"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["ünïcödé./x/**/*.json"],"error":"invalid character 'Ã' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["  padded  :"],"error":"invalid character 'p' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["😀tab\tseparated"],"error":"invalid character 'ð' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["trailing.ns:key.path"],"error":"invalid character 'a' in literal true (expecting 'u')","fn":"RmBlocksFlat"}
+{"args":["日本語のテキスト"],"error":"invalid character 'æ' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":[".leading"],"error":"invalid character '.' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["line1\nline2"],"error":"invalid character 'l' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["HELLOa:b:c"],"error":"invalid character 'H' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["  padded  "],"error":"invalid character 'p' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["a.b.chello world"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["étrailing."],"error":"invalid character 'e' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["tab\tseparated"],"error":"invalid character 'a' in literal true (expecting 'r')","fn":"RmBlocksFlat"}
+{"args":["HELLO"],"error":"invalid character 'H' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["key_name-1"],"error":"invalid character 'k' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["abc"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["ΣΊΣΥΦΟΣ"],"error":"invalid character 'Î' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["😀"],"error":"invalid character 'ð' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["{name} has {count} items"],"error":"invalid character 'n' looking for beginning of object key string","fn":"RmBlocksFlat"}
+{"args":["ünïcödé:"],"error":"invalid character 'Ã' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["﻿boma.b.c"],"error":"invalid character 'ï' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":[":"],"error":"invalid character ':' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["src/a/b.ts"],"error":"invalid character 's' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["hellokey_name-1"],"error":"invalid character 'h' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["{name} has {count} itemsline1\nline2"],"error":"invalid character 'n' looking for beginning of object key string","fn":"RmBlocksFlat"}
+{"args":["ns:key.path"],"error":"invalid character 's' in literal null (expecting 'u')","fn":"RmBlocksFlat"}
+{"args":["src/a/b.tsHello World"],"error":"invalid character 's' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["abcHELLO"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["helloHello World"],"error":"invalid character 'h' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["a:b:c"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["{name} has {count} items  padded  "],"error":"invalid character 'n' looking for beginning of object key string","fn":"RmBlocksFlat"}
+{"args":["straßeHello World"],"error":"invalid character 's' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["﻿bomHello World"],"error":"invalid character 'ï' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["ns:key.path😀"],"error":"invalid character 's' in literal null (expecting 'u')","fn":"RmBlocksFlat"}
+{"args":["tab\tseparatedline1\nline2"],"error":"invalid character 'a' in literal true (expecting 'r')","fn":"RmBlocksFlat"}
+{"args":["ahello"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["ab"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["trailing.é"],"error":"invalid character 'a' in literal true (expecting 'u')","fn":"RmBlocksFlat"}
+{"args":["emoji 👍🏽 mix"],"error":"invalid character 'e' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["a:b:c日本語のテキスト"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["﻿bomtrailing."],"error":"invalid character 'ï' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["ΣΊΣΥΦΟΣ😀"],"error":"invalid character 'Î' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["hellons:key.path"],"error":"invalid character 'h' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["src/a/b.ts{name} has {count} items"],"error":"invalid character 's' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["{name} has {count} itemsHello World"],"error":"invalid character 'n' looking for beginning of object key string","fn":"RmBlocksFlat"}
+{"args":["{name} has {count} items😀"],"error":"invalid character 'n' looking for beginning of object key string","fn":"RmBlocksFlat"}
+{"args":["trailing.:"],"error":"invalid character 'a' in literal true (expecting 'u')","fn":"RmBlocksFlat"}
+{"args":["hello world﻿bom"],"error":"invalid character 'h' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["hello worlda..b"],"error":"invalid character 'h' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["a.b.cİstanbul"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["hello./x/**/*.json"],"error":"invalid character 'h' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["ünïcödéHELLO"],"error":"invalid character 'Ã' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["tab\tseparated{name} has {count} items"],"error":"invalid character 'a' in literal true (expecting 'r')","fn":"RmBlocksFlat"}
+{"args":["trailing.a.b.c"],"error":"invalid character 'a' in literal true (expecting 'u')","fn":"RmBlocksFlat"}
+{"args":["abc﻿bom"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["ΣΊΣΥΦΟΣns:key.path"],"error":"invalid character 'Î' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["日本語のテキスト:"],"error":"invalid character 'æ' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["a..bab"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["straßetrailing."],"error":"invalid character 's' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["😀:"],"error":"invalid character 'ð' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["line1\nline2a:b:c"],"error":"invalid character 'l' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["tab\tseparated./x/**/*.json"],"error":"invalid character 'a' in literal true (expecting 'r')","fn":"RmBlocksFlat"}
+{"args":["src/a/b.tsstraße"],"error":"invalid character 's' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["  padded  {name} has {count} items"],"error":"invalid character 'p' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["a:b:cstraße"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["line1\nline2ab"],"error":"invalid character 'l' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["abstraße"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["ünïcödé﻿bom"],"error":"invalid character 'Ã' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["emoji 👍🏽 mixhello"],"error":"invalid character 'e' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["{name} has {count} itemsünïcödé"],"error":"invalid character 'n' looking for beginning of object key string","fn":"RmBlocksFlat"}
+{"args":["key_name-1line1\nline2"],"error":"invalid character 'k' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":[".leadingünïcödé"],"error":"invalid character '.' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["{name} has {count} itemskey_name-1"],"error":"invalid character 'n' looking for beginning of object key string","fn":"RmBlocksFlat"}
+{"args":["a..btrailing."],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["trailing.ab"],"error":"invalid character 'a' in literal true (expecting 'u')","fn":"RmBlocksFlat"}
+{"args":["ab{name} has {count} items"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["﻿bomemoji 👍🏽 mix"],"error":"invalid character 'ï' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["a..ba:b:c"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["日本語のテキストab"],"error":"invalid character 'æ' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["key_name-1a.b.c"],"error":"invalid character 'k' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["a.b.cab"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["😀ab"],"error":"invalid character 'ð' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":[".leadingΣΊΣΥΦΟΣ"],"error":"invalid character '.' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["hello worldHello World"],"error":"invalid character 'h' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["line1\nline2a"],"error":"invalid character 'l' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["Hello World  padded  "],"error":"invalid character 'H' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["line1\nline2trailing."],"error":"invalid character 'l' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["ünïcödéünïcödé"],"error":"invalid character 'Ã' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["😀  padded  "],"error":"invalid character 'ð' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["./x/**/*.json😀"],"error":"invalid character '.' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["a:b:cé"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["{name} has {count} items{name} has {count} items"],"error":"invalid character 'n' looking for beginning of object key string","fn":"RmBlocksFlat"}
+{"args":["a😀b😀cstraße"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["straße😀"],"error":"invalid character 's' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["日本語のテキストa:b:c"],"error":"invalid character 'æ' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["helloa:b:c"],"error":"invalid character 'h' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["{name} has {count} itemstrailing."],"error":"invalid character 'n' looking for beginning of object key string","fn":"RmBlocksFlat"}
+{"args":["{name} has {count} itemsns:key.path"],"error":"invalid character 'n' looking for beginning of object key string","fn":"RmBlocksFlat"}
+{"args":["  padded  ab"],"error":"invalid character 'p' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["key_name-1hello world"],"error":"invalid character 'k' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["hellotrailing."],"error":"invalid character 'h' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["HELLO./x/**/*.json"],"error":"invalid character 'H' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["é:"],"error":"invalid character 'e' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["😀😀"],"error":"invalid character 'ð' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["line1\nline2ns:key.path"],"error":"invalid character 'l' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["a😀b😀chello"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["a:b:chello"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["a:b:c./x/**/*.json"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":[":ΣΊΣΥΦΟΣ"],"error":"invalid character ':' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["😀HELLO"],"error":"invalid character 'ð' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["😀emoji 👍🏽 mix"],"error":"invalid character 'ð' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["aΣΊΣΥΦΟΣ"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["a.b.cé"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["日本語のテキスト./x/**/*.json"],"error":"invalid character 'æ' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["😀İstanbul"],"error":"invalid character 'ð' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["straßeab"],"error":"invalid character 's' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["a.b.chello"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["a😀b😀csrc/a/b.ts"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["tab\tseparatedİstanbul"],"error":"invalid character 'a' in literal true (expecting 'r')","fn":"RmBlocksFlat"}
+{"args":["日本語のテキストa..b"],"error":"invalid character 'æ' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["trailing.hello world"],"error":"invalid character 'a' in literal true (expecting 'u')","fn":"RmBlocksFlat"}
+{"args":["﻿bom:"],"error":"invalid character 'ï' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["HELLOHello World"],"error":"invalid character 'H' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["line1\nline2{name} has {count} items"],"error":"invalid character 'l' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["key_name-1./x/**/*.json"],"error":"invalid character 'k' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["straße./x/**/*.json"],"error":"invalid character 's' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["éa..b"],"error":"invalid character 'e' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":[":tab\tseparated"],"error":"invalid character ':' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["key_name-1:"],"error":"invalid character 'k' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["İstanbulhello world"],"error":"invalid character 'Ä' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["line1\nline2İstanbul"],"error":"invalid character 'l' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["  padded  é"],"error":"invalid character 'p' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["﻿boma😀b😀c"],"error":"invalid character 'ï' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["a:b:chello world"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["  padded  src/a/b.ts"],"error":"invalid character 'p' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["emoji 👍🏽 mix{name} has {count} items"],"error":"invalid character 'e' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["ünïcödéns:key.path"],"error":"invalid character 'Ã' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["straßens:key.path"],"error":"invalid character 's' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["abab"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["a:b:c  padded  "],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["a日本語のテキスト"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["ab😀"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["line1\nline2emoji 👍🏽 mix"],"error":"invalid character 'l' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["ünïcödéa"],"error":"invalid character 'Ã' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["ns:key.path﻿bom"],"error":"invalid character 's' in literal null (expecting 'u')","fn":"RmBlocksFlat"}
+{"args":["tab\tseparated  padded  "],"error":"invalid character 'a' in literal true (expecting 'r')","fn":"RmBlocksFlat"}
+{"args":["tab\tseparatedHello World"],"error":"invalid character 'a' in literal true (expecting 'r')","fn":"RmBlocksFlat"}
+{"args":["ésrc/a/b.ts"],"error":"invalid character 'e' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["ns:key.pathsrc/a/b.ts"],"error":"invalid character 's' in literal null (expecting 'u')","fn":"RmBlocksFlat"}
+{"args":["src/a/b.ts  padded  "],"error":"invalid character 's' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["é﻿bom"],"error":"invalid character 'e' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["a😀b😀cünïcödé"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["{name} has {count} itemsabc"],"error":"invalid character 'n' looking for beginning of object key string","fn":"RmBlocksFlat"}
+{"args":["éΣΊΣΥΦΟΣ"],"error":"invalid character 'e' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":[".leadinga😀b😀c"],"error":"invalid character '.' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["{name} has {count} itemsa.b.c"],"error":"invalid character 'n' looking for beginning of object key string","fn":"RmBlocksFlat"}
+{"args":["abca:b:c"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["aab"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["ns:key.patha"],"error":"invalid character 's' in literal null (expecting 'u')","fn":"RmBlocksFlat"}
+{"args":[".leading.leading"],"error":"invalid character '.' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["straßekey_name-1"],"error":"invalid character 's' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["tab\tseparatedstraße"],"error":"invalid character 'a' in literal true (expecting 'r')","fn":"RmBlocksFlat"}
+{"args":["﻿bomns:key.path"],"error":"invalid character 'ï' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["éhello"],"error":"invalid character 'e' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["line1\nline2key_name-1"],"error":"invalid character 'l' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["日本語のテキストstraße"],"error":"invalid character 'æ' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["İstanbulé"],"error":"invalid character 'Ä' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["aé"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":[".leadingtab\tseparated"],"error":"invalid character '.' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["tab\tseparateda"],"error":"invalid character 'a' in literal true (expecting 'r')","fn":"RmBlocksFlat"}
+{"args":["{name} has {count} itemsé"],"error":"invalid character 'n' looking for beginning of object key string","fn":"RmBlocksFlat"}
+{"args":["İstanbul  padded  "],"error":"invalid character 'Ä' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["straßeline1\nline2"],"error":"invalid character 's' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["ünïcödéa.b.c"],"error":"invalid character 'Ã' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["emoji 👍🏽 mixa😀b😀c"],"error":"invalid character 'e' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["key_name-1{name} has {count} items"],"error":"invalid character 'k' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["a.b.ca"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["abcabc"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["abca.b.c"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":[":trailing."],"error":"invalid character ':' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["hello worldé"],"error":"invalid character 'h' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["é.leading"],"error":"invalid character 'e' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["héllo wörld"],"error":"invalid character 'h' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["👍🏽 thumbs"],"error":"invalid character 'ð' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["日本語"],"error":"invalid character 'æ' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["ılık ırmak"],"error":"invalid character 'Ä' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["👨‍👩‍👧 family"],"error":"invalid character 'ð' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["a b"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["a😀b"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["a²b x½ y①"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["aⅠb Ⅻ"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["a𐐀b 𝐀bc"],"error":"invalid character 'a' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["कि ٣٤"],"error":"invalid character 'à' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["{\"cids\":[],\"modes\":[],\"vias\":[],\"pin_error\":\"\",\"res_limit\":-1}"],"fn":"FilterPinnedFlat","ok":"{\"out\":[],\"still_okay\":[]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[4],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1}"],"fn":"FilterPinnedFlat","ok":"{\"out\":[],\"still_okay\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[0],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1}"],"fn":"FilterPinnedFlat","ok":"{\"out\":[{\"hash\":\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"error\":\"pinned: recursive\"}],\"still_okay\":[]}"}
+{"args":["{\"cids\":[\"QmYwAPJzv5CZsnA625s3Xf2nemtYgPpHdWEz79ojWnPbdG\"],\"modes\":[1],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1}"],"fn":"FilterPinnedFlat","ok":"{\"out\":[{\"hash\":\"QmYwAPJzv5CZsnA625s3Xf2nemtYgPpHdWEz79ojWnPbdG\",\"error\":\"pinned: direct\"}],\"still_okay\":[]}"}
+{"args":["{\"cids\":[\"Qmb8wsGZNFt5jVvB5QQnBmPTbA6dNpfAANhovJCF6T5qav\"],\"modes\":[2],\"vias\":[\"QmRAQBaaYaGNBJdQ4X3oM3yWcMBa6hgD5xTF1iHwLVrJe4\"],\"pin_error\":\"\",\"res_limit\":-1}"],"fn":"FilterPinnedFlat","ok":"{\"out\":[{\"hash\":\"Qmb8wsGZNFt5jVvB5QQnBmPTbA6dNpfAANhovJCF6T5qav\",\"error\":\"pinned via QmRAQBaaYaGNBJdQ4X3oM3yWcMBa6hgD5xTF1iHwLVrJe4\"}],\"still_okay\":[]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[2],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1}"],"fn":"FilterPinnedFlat","ok":"{\"out\":[{\"hash\":\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"error\":\"pinned via b\"}],\"still_okay\":[]}"}
+{"args":["{\"cids\":[\"QmS4ustL54uo8FzR9455qaxZwuMiUhyvMcX9Ba8nUH4uVv\"],\"modes\":[3],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1}"],"fn":"FilterPinnedFlat","ok":"{\"out\":[{\"hash\":\"QmS4ustL54uo8FzR9455qaxZwuMiUhyvMcX9Ba8nUH4uVv\",\"error\":\"pinned: internal\"}],\"still_okay\":[]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[5],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1}"],"fn":"FilterPinnedFlat","ok":"{\"out\":[{\"hash\":\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"error\":\"pinned: any\"}],\"still_okay\":[]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[6],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1}"],"fn":"FilterPinnedFlat","ok":"{\"out\":[{\"hash\":\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"error\":\"pinned: \"}],\"still_okay\":[]}"}
+{"args":["{\"cids\":[\"QmYwAPJzv5CZsnA625s3Xf2nemtYgPpHdWEz79ojWnPbdG\"],\"modes\":[7],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1}"],"fn":"FilterPinnedFlat","ok":"{\"out\":[{\"hash\":\"QmYwAPJzv5CZsnA625s3Xf2nemtYgPpHdWEz79ojWnPbdG\",\"error\":\"pinned: \"}],\"still_okay\":[]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[-1],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1}"],"fn":"FilterPinnedFlat","ok":"{\"out\":[{\"hash\":\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"error\":\"pinned: \"}],\"still_okay\":[]}"}
+{"args":["{\"cids\":[\"Qmb8wsGZNFt5jVvB5QQnBmPTbA6dNpfAANhovJCF6T5qav\"],\"modes\":[999],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1}"],"fn":"FilterPinnedFlat","ok":"{\"out\":[{\"hash\":\"Qmb8wsGZNFt5jVvB5QQnBmPTbA6dNpfAANhovJCF6T5qav\",\"error\":\"pinned: \"}],\"still_okay\":[]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"QmYwAPJzv5CZsnA625s3Xf2nemtYgPpHdWEz79ojWnPbdG\",\"Qmb8wsGZNFt5jVvB5QQnBmPTbA6dNpfAANhovJCF6T5qav\",\"QmS4ustL54uo8FzR9455qaxZwuMiUhyvMcX9Ba8nUH4uVv\",\"bafkreifzjut3te2nhyekklss27nh3k72ysco7y32koao5eei66wof36n5e\",\"zdj7WnRp5EQYEDsQ7gSj2d4JmNhHHu6U6GUiKKk5x5v7sFZR9\"],\"modes\":[4,0,1,2,3,5],\"vias\":[\"\",\"\",\"\",\"QmRAQBaaYaGNBJdQ4X3oM3yWcMBa6hgD5xTF1iHwLVrJe4\",\"\",\"\"],\"pin_error\":\"\",\"res_limit\":-1}"],"fn":"FilterPinnedFlat","ok":"{\"out\":[{\"hash\":\"QmYwAPJzv5CZsnA625s3Xf2nemtYgPpHdWEz79ojWnPbdG\",\"error\":\"pinned: recursive\"},{\"hash\":\"Qmb8wsGZNFt5jVvB5QQnBmPTbA6dNpfAANhovJCF6T5qav\",\"error\":\"pinned: direct\"},{\"hash\":\"QmS4ustL54uo8FzR9455qaxZwuMiUhyvMcX9Ba8nUH4uVv\",\"error\":\"pinned via QmRAQBaaYaGNBJdQ4X3oM3yWcMBa6hgD5xTF1iHwLVrJe4\"},{\"hash\":\"bafkreifzjut3te2nhyekklss27nh3k72ysco7y32koao5eei66wof36n5e\",\"error\":\"pinned: internal\"},{\"hash\":\"bafybeih4seckxx63qr3qu6wdxmqjgblqgy7zq7fufqyqqnps4x73ir6xja\",\"error\":\"pinned: any\"}],\"still_okay\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[4,4],\"vias\":[\"\",\"\"],\"pin_error\":\"\",\"res_limit\":-1}"],"fn":"FilterPinnedFlat","ok":"{\"out\":[],\"still_okay\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[4,0],\"vias\":[\"\",\"\"],\"pin_error\":\"\",\"res_limit\":-1}"],"fn":"FilterPinnedFlat","ok":"{\"out\":[{\"hash\":\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"error\":\"pinned: recursive\"}],\"still_okay\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"QmYwAPJzv5CZsnA625s3Xf2nemtYgPpHdWEz79ojWnPbdG\",\"Qmb8wsGZNFt5jVvB5QQnBmPTbA6dNpfAANhovJCF6T5qav\",\"QmS4ustL54uo8FzR9455qaxZwuMiUhyvMcX9Ba8nUH4uVv\",\"bafkreifzjut3te2nhyekklss27nh3k72ysco7y32koao5eei66wof36n5e\"],\"modes\":[4,4,4,4,4],\"vias\":[\"\",\"\",\"\",\"\",\"\"],\"pin_error\":\"\",\"res_limit\":-1}"],"fn":"FilterPinnedFlat","ok":"{\"out\":[],\"still_okay\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"QmYwAPJzv5CZsnA625s3Xf2nemtYgPpHdWEz79ojWnPbdG\",\"Qmb8wsGZNFt5jVvB5QQnBmPTbA6dNpfAANhovJCF6T5qav\",\"QmS4ustL54uo8FzR9455qaxZwuMiUhyvMcX9Ba8nUH4uVv\",\"bafkreifzjut3te2nhyekklss27nh3k72ysco7y32koao5eei66wof36n5e\"]}"}
+{"args":["{\"cids\":[\"bafkreifzjut3te2nhyekklss27nh3k72ysco7y32koao5eei66wof36n5e\"],\"modes\":[1],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1}"],"fn":"FilterPinnedFlat","ok":"{\"out\":[{\"hash\":\"bafkreifzjut3te2nhyekklss27nh3k72ysco7y32koao5eei66wof36n5e\",\"error\":\"pinned: direct\"}],\"still_okay\":[]}"}
+{"args":["{\"cids\":[\"zdj7WnRp5EQYEDsQ7gSj2d4JmNhHHu6U6GUiKKk5x5v7sFZR9\"],\"modes\":[0],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1}"],"fn":"FilterPinnedFlat","ok":"{\"out\":[{\"hash\":\"bafybeih4seckxx63qr3qu6wdxmqjgblqgy7zq7fufqyqqnps4x73ir6xja\",\"error\":\"pinned: recursive\"}],\"still_okay\":[]}"}
+{"args":["{\"cids\":[\"k51qzi5uqu5dj1okqp7h94qxopx6l8mdkki32vtby6gxw0mxzw99gh7lxn3ub1\"],\"modes\":[2],\"vias\":[\"QmRAQBaaYaGNBJdQ4X3oM3yWcMBa6hgD5xTF1iHwLVrJe4\"],\"pin_error\":\"\",\"res_limit\":-1}"],"fn":"FilterPinnedFlat","ok":"{\"out\":[{\"hash\":\"bafzaajaiaejca4xf2vuvz62yd3nixdmc3i44xoi5zigu4tbzsuz7njmjpfewazzn\",\"error\":\"pinned via QmRAQBaaYaGNBJdQ4X3oM3yWcMBa6hgD5xTF1iHwLVrJe4\"}],\"still_okay\":[]}"}
+{"args":["{\"cids\":[\"BAFKREIFZJUT3TE2NHYEKKLSS27NH3K72YSCO7Y32KOAO5EEI66WOF36N5E\"],\"modes\":[1],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1}"],"fn":"FilterPinnedFlat","ok":"{\"out\":[{\"hash\":\"bafkreifzjut3te2nhyekklss27nh3k72ysco7y32koao5eei66wof36n5e\",\"error\":\"pinned: direct\"}],\"still_okay\":[]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"QmYwAPJzv5CZsnA625s3Xf2nemtYgPpHdWEz79ojWnPbdG\",\"Qmb8wsGZNFt5jVvB5QQnBmPTbA6dNpfAANhovJCF6T5qav\"],\"modes\":[4,0,4],\"vias\":[\"\",\"\",\"\"],\"pin_error\":\"\",\"res_limit\":1}"],"fn":"FilterPinnedFlat","ok":"{\"out\":[{\"hash\":\"QmYwAPJzv5CZsnA625s3Xf2nemtYgPpHdWEz79ojWnPbdG\",\"error\":\"pinned: recursive\"}],\"still_okay\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"Qmb8wsGZNFt5jVvB5QQnBmPTbA6dNpfAANhovJCF6T5qav\"]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"QmYwAPJzv5CZsnA625s3Xf2nemtYgPpHdWEz79ojWnPbdG\",\"Qmb8wsGZNFt5jVvB5QQnBmPTbA6dNpfAANhovJCF6T5qav\"],\"modes\":[4,0,4],\"vias\":[\"\",\"\",\"\"],\"pin_error\":\"\",\"res_limit\":0}"],"fn":"FilterPinnedFlat","ok":"{\"out\":[{\"hash\":\"QmYwAPJzv5CZsnA625s3Xf2nemtYgPpHdWEz79ojWnPbdG\",\"error\":\"pinned: recursive\"}],\"still_okay\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"Qmb8wsGZNFt5jVvB5QQnBmPTbA6dNpfAANhovJCF6T5qav\"]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"QmYwAPJzv5CZsnA625s3Xf2nemtYgPpHdWEz79ojWnPbdG\"],\"modes\":[4,4],\"vias\":[\"\",\"\"],\"pin_error\":\"pins down\",\"res_limit\":-1}"],"fn":"FilterPinnedFlat","ok":"{\"out\":[{\"hash\":\"\",\"error\":\"pin check failed: pins down\"}],\"still_okay\":[]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[0],\"vias\":[\"\"],\"pin_error\":\"pin \u003ccheck\u003e \u0026 \\\"broken\\\"\",\"res_limit\":-1}"],"fn":"FilterPinnedFlat","ok":"{\"out\":[{\"hash\":\"\",\"error\":\"pin check failed: pin \\u003ccheck\\u003e \\u0026 \\\"broken\\\"\"}],\"still_okay\":[]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[4],\"vias\":[\"\"],\"pin_error\":\"pins déjà ✓ — ✂\",\"res_limit\":-1}"],"fn":"FilterPinnedFlat","ok":"{\"out\":[{\"hash\":\"\",\"error\":\"pin check failed: pins déjà ✓ — ✂\"}],\"still_okay\":[]}"}
+{"args":["{\"cids\":[],\"modes\":[],\"vias\":[],\"pin_error\":\"store gone\",\"res_limit\":-1}"],"fn":"FilterPinnedFlat","ok":"{\"out\":[{\"hash\":\"\",\"error\":\"pin check failed: store gone\"}],\"still_okay\":[]}"}
+{"args":["{\"cids\":null,\"modes\":null,\"vias\":null}"],"fn":"FilterPinnedFlat","ok":"{\"out\":[],\"still_okay\":[]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[4],\"vias\":[\"\"],\"unknown\":true}"],"fn":"FilterPinnedFlat","ok":"{\"out\":[],\"still_okay\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"]}"}
+{"args":["{\"cids\":[],\"modes\":[],\"vias\":[],\"pin_error\":\"\",\"res_limit\":-1,\"present\":[],\"has_errors\":[],\"del_errors\":[],\"quiet\":false,\"force\":false}"],"fn":"RmBlocksFlat","ok":"{\"out\":[]}"}
+{"args":["{\"cids\":[],\"modes\":[],\"vias\":[],\"pin_error\":\"\",\"res_limit\":-1,\"present\":[],\"has_errors\":[],\"del_errors\":[],\"quiet\":true,\"force\":false}"],"fn":"RmBlocksFlat","ok":"{\"out\":[]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[4],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1,\"present\":[true],\"has_errors\":[\"\"],\"del_errors\":[\"\"],\"quiet\":false,\"force\":false}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"error\":\"\"}]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[4],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1,\"present\":[true],\"has_errors\":[\"\"],\"del_errors\":[\"\"],\"quiet\":true,\"force\":false}"],"fn":"RmBlocksFlat","ok":"{\"out\":[]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[0],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1,\"present\":[true],\"has_errors\":[\"\"],\"del_errors\":[\"\"],\"quiet\":false,\"force\":false}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"error\":\"pinned: recursive\"}]}"}
+{"args":["{\"cids\":[\"QmYwAPJzv5CZsnA625s3Xf2nemtYgPpHdWEz79ojWnPbdG\"],\"modes\":[1],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1,\"present\":[true],\"has_errors\":[\"\"],\"del_errors\":[\"\"],\"quiet\":false,\"force\":false}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"QmYwAPJzv5CZsnA625s3Xf2nemtYgPpHdWEz79ojWnPbdG\",\"error\":\"pinned: direct\"}]}"}
+{"args":["{\"cids\":[\"Qmb8wsGZNFt5jVvB5QQnBmPTbA6dNpfAANhovJCF6T5qav\"],\"modes\":[2],\"vias\":[\"QmRAQBaaYaGNBJdQ4X3oM3yWcMBa6hgD5xTF1iHwLVrJe4\"],\"pin_error\":\"\",\"res_limit\":-1,\"present\":[true],\"has_errors\":[\"\"],\"del_errors\":[\"\"],\"quiet\":false,\"force\":false}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"Qmb8wsGZNFt5jVvB5QQnBmPTbA6dNpfAANhovJCF6T5qav\",\"error\":\"pinned via QmRAQBaaYaGNBJdQ4X3oM3yWcMBa6hgD5xTF1iHwLVrJe4\"}]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[2],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1,\"present\":[true],\"has_errors\":[\"\"],\"del_errors\":[\"\"],\"quiet\":false,\"force\":false}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"error\":\"pinned via b\"}]}"}
+{"args":["{\"cids\":[\"QmS4ustL54uo8FzR9455qaxZwuMiUhyvMcX9Ba8nUH4uVv\"],\"modes\":[3],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1,\"present\":[true],\"has_errors\":[\"\"],\"del_errors\":[\"\"],\"quiet\":false,\"force\":false}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"QmS4ustL54uo8FzR9455qaxZwuMiUhyvMcX9Ba8nUH4uVv\",\"error\":\"pinned: internal\"}]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[5],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1,\"present\":[true],\"has_errors\":[\"\"],\"del_errors\":[\"\"],\"quiet\":false,\"force\":false}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"error\":\"pinned: any\"}]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[6],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1,\"present\":[true],\"has_errors\":[\"\"],\"del_errors\":[\"\"],\"quiet\":false,\"force\":false}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"error\":\"pinned: \"}]}"}
+{"args":["{\"cids\":[\"QmYwAPJzv5CZsnA625s3Xf2nemtYgPpHdWEz79ojWnPbdG\"],\"modes\":[7],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1,\"present\":[true],\"has_errors\":[\"\"],\"del_errors\":[\"\"],\"quiet\":false,\"force\":false}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"QmYwAPJzv5CZsnA625s3Xf2nemtYgPpHdWEz79ojWnPbdG\",\"error\":\"pinned: \"}]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[-1],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1,\"present\":[true],\"has_errors\":[\"\"],\"del_errors\":[\"\"],\"quiet\":false,\"force\":false}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"error\":\"pinned: \"}]}"}
+{"args":["{\"cids\":[\"Qmb8wsGZNFt5jVvB5QQnBmPTbA6dNpfAANhovJCF6T5qav\"],\"modes\":[999],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1,\"present\":[true],\"has_errors\":[\"\"],\"del_errors\":[\"\"],\"quiet\":false,\"force\":false}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"Qmb8wsGZNFt5jVvB5QQnBmPTbA6dNpfAANhovJCF6T5qav\",\"error\":\"pinned: \"}]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"QmYwAPJzv5CZsnA625s3Xf2nemtYgPpHdWEz79ojWnPbdG\",\"Qmb8wsGZNFt5jVvB5QQnBmPTbA6dNpfAANhovJCF6T5qav\",\"QmS4ustL54uo8FzR9455qaxZwuMiUhyvMcX9Ba8nUH4uVv\",\"bafkreifzjut3te2nhyekklss27nh3k72ysco7y32koao5eei66wof36n5e\",\"zdj7WnRp5EQYEDsQ7gSj2d4JmNhHHu6U6GUiKKk5x5v7sFZR9\"],\"modes\":[4,0,1,2,3,5],\"vias\":[\"\",\"\",\"\",\"QmRAQBaaYaGNBJdQ4X3oM3yWcMBa6hgD5xTF1iHwLVrJe4\",\"\",\"\"],\"pin_error\":\"\",\"res_limit\":-1,\"present\":[true,true,true,true,true,true],\"has_errors\":[\"\",\"\",\"\",\"\",\"\",\"\"],\"del_errors\":[\"\",\"\",\"\",\"\",\"\",\"\"],\"quiet\":false,\"force\":false}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"QmYwAPJzv5CZsnA625s3Xf2nemtYgPpHdWEz79ojWnPbdG\",\"error\":\"pinned: recursive\"},{\"hash\":\"Qmb8wsGZNFt5jVvB5QQnBmPTbA6dNpfAANhovJCF6T5qav\",\"error\":\"pinned: direct\"},{\"hash\":\"QmS4ustL54uo8FzR9455qaxZwuMiUhyvMcX9Ba8nUH4uVv\",\"error\":\"pinned via QmRAQBaaYaGNBJdQ4X3oM3yWcMBa6hgD5xTF1iHwLVrJe4\"},{\"hash\":\"bafkreifzjut3te2nhyekklss27nh3k72ysco7y32koao5eei66wof36n5e\",\"error\":\"pinned: internal\"},{\"hash\":\"bafybeih4seckxx63qr3qu6wdxmqjgblqgy7zq7fufqyqqnps4x73ir6xja\",\"error\":\"pinned: any\"},{\"hash\":\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"error\":\"\"}]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[4,4],\"vias\":[\"\",\"\"],\"pin_error\":\"\",\"res_limit\":-1,\"present\":[true,true],\"has_errors\":[\"\",\"\"],\"del_errors\":[\"\",\"\"],\"quiet\":false,\"force\":false}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"error\":\"\"},{\"hash\":\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"error\":\"\"}]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[4,0],\"vias\":[\"\",\"\"],\"pin_error\":\"\",\"res_limit\":-1,\"present\":[true,true],\"has_errors\":[\"\",\"\"],\"del_errors\":[\"\",\"\"],\"quiet\":false,\"force\":false}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"error\":\"pinned: recursive\"},{\"hash\":\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"error\":\"\"}]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"QmYwAPJzv5CZsnA625s3Xf2nemtYgPpHdWEz79ojWnPbdG\",\"Qmb8wsGZNFt5jVvB5QQnBmPTbA6dNpfAANhovJCF6T5qav\",\"QmS4ustL54uo8FzR9455qaxZwuMiUhyvMcX9Ba8nUH4uVv\",\"bafkreifzjut3te2nhyekklss27nh3k72ysco7y32koao5eei66wof36n5e\"],\"modes\":[4,4,4,4,4],\"vias\":[\"\",\"\",\"\",\"\",\"\"],\"pin_error\":\"\",\"res_limit\":-1,\"present\":[true,true,true,true,true],\"has_errors\":[\"\",\"\",\"\",\"\",\"\"],\"del_errors\":[\"\",\"\",\"\",\"\",\"\"],\"quiet\":false,\"force\":false}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"error\":\"\"},{\"hash\":\"QmYwAPJzv5CZsnA625s3Xf2nemtYgPpHdWEz79ojWnPbdG\",\"error\":\"\"},{\"hash\":\"Qmb8wsGZNFt5jVvB5QQnBmPTbA6dNpfAANhovJCF6T5qav\",\"error\":\"\"},{\"hash\":\"QmS4ustL54uo8FzR9455qaxZwuMiUhyvMcX9Ba8nUH4uVv\",\"error\":\"\"},{\"hash\":\"bafkreifzjut3te2nhyekklss27nh3k72ysco7y32koao5eei66wof36n5e\",\"error\":\"\"}]}"}
+{"args":["{\"cids\":[\"bafkreifzjut3te2nhyekklss27nh3k72ysco7y32koao5eei66wof36n5e\"],\"modes\":[1],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1,\"present\":[true],\"has_errors\":[\"\"],\"del_errors\":[\"\"],\"quiet\":false,\"force\":false}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"bafkreifzjut3te2nhyekklss27nh3k72ysco7y32koao5eei66wof36n5e\",\"error\":\"pinned: direct\"}]}"}
+{"args":["{\"cids\":[\"zdj7WnRp5EQYEDsQ7gSj2d4JmNhHHu6U6GUiKKk5x5v7sFZR9\"],\"modes\":[0],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1,\"present\":[true],\"has_errors\":[\"\"],\"del_errors\":[\"\"],\"quiet\":false,\"force\":false}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"bafybeih4seckxx63qr3qu6wdxmqjgblqgy7zq7fufqyqqnps4x73ir6xja\",\"error\":\"pinned: recursive\"}]}"}
+{"args":["{\"cids\":[\"k51qzi5uqu5dj1okqp7h94qxopx6l8mdkki32vtby6gxw0mxzw99gh7lxn3ub1\"],\"modes\":[2],\"vias\":[\"QmRAQBaaYaGNBJdQ4X3oM3yWcMBa6hgD5xTF1iHwLVrJe4\"],\"pin_error\":\"\",\"res_limit\":-1,\"present\":[true],\"has_errors\":[\"\"],\"del_errors\":[\"\"],\"quiet\":false,\"force\":false}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"bafzaajaiaejca4xf2vuvz62yd3nixdmc3i44xoi5zigu4tbzsuz7njmjpfewazzn\",\"error\":\"pinned via QmRAQBaaYaGNBJdQ4X3oM3yWcMBa6hgD5xTF1iHwLVrJe4\"}]}"}
+{"args":["{\"cids\":[\"BAFKREIFZJUT3TE2NHYEKKLSS27NH3K72YSCO7Y32KOAO5EEI66WOF36N5E\"],\"modes\":[1],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1,\"present\":[true],\"has_errors\":[\"\"],\"del_errors\":[\"\"],\"quiet\":false,\"force\":false}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"bafkreifzjut3te2nhyekklss27nh3k72ysco7y32koao5eei66wof36n5e\",\"error\":\"pinned: direct\"}]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"QmYwAPJzv5CZsnA625s3Xf2nemtYgPpHdWEz79ojWnPbdG\",\"Qmb8wsGZNFt5jVvB5QQnBmPTbA6dNpfAANhovJCF6T5qav\"],\"modes\":[4,0,4],\"vias\":[\"\",\"\",\"\"],\"pin_error\":\"\",\"res_limit\":1,\"present\":[true,true,true],\"has_errors\":[\"\",\"\",\"\"],\"del_errors\":[\"\",\"\",\"\"],\"quiet\":false,\"force\":false}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"QmYwAPJzv5CZsnA625s3Xf2nemtYgPpHdWEz79ojWnPbdG\",\"error\":\"pinned: recursive\"},{\"hash\":\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"error\":\"\"},{\"hash\":\"Qmb8wsGZNFt5jVvB5QQnBmPTbA6dNpfAANhovJCF6T5qav\",\"error\":\"\"}]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"QmYwAPJzv5CZsnA625s3Xf2nemtYgPpHdWEz79ojWnPbdG\",\"Qmb8wsGZNFt5jVvB5QQnBmPTbA6dNpfAANhovJCF6T5qav\"],\"modes\":[4,0,4],\"vias\":[\"\",\"\",\"\"],\"pin_error\":\"\",\"res_limit\":0,\"present\":[true,true,true],\"has_errors\":[\"\",\"\",\"\"],\"del_errors\":[\"\",\"\",\"\"],\"quiet\":false,\"force\":false}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"QmYwAPJzv5CZsnA625s3Xf2nemtYgPpHdWEz79ojWnPbdG\",\"error\":\"pinned: recursive\"},{\"hash\":\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"error\":\"\"},{\"hash\":\"Qmb8wsGZNFt5jVvB5QQnBmPTbA6dNpfAANhovJCF6T5qav\",\"error\":\"\"}]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"QmYwAPJzv5CZsnA625s3Xf2nemtYgPpHdWEz79ojWnPbdG\"],\"modes\":[4,4],\"vias\":[\"\",\"\"],\"pin_error\":\"pins down\",\"res_limit\":-1,\"present\":[true,true],\"has_errors\":[\"\",\"\"],\"del_errors\":[\"\",\"\"],\"quiet\":false,\"force\":true}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"\",\"error\":\"pin check failed: pins down\"}]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"QmYwAPJzv5CZsnA625s3Xf2nemtYgPpHdWEz79ojWnPbdG\"],\"modes\":[4,4],\"vias\":[\"\",\"\"],\"pin_error\":\"pins down\",\"res_limit\":-1,\"present\":[true,true],\"has_errors\":[\"\",\"\"],\"del_errors\":[\"\",\"\"],\"quiet\":false,\"force\":false}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"\",\"error\":\"pin check failed: pins down\"}]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[0],\"vias\":[\"\"],\"pin_error\":\"pin \u003ccheck\u003e \u0026 \\\"broken\\\"\",\"res_limit\":-1,\"present\":[true],\"has_errors\":[\"\"],\"del_errors\":[\"\"],\"quiet\":false,\"force\":true}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"\",\"error\":\"pin check failed: pin \\u003ccheck\\u003e \\u0026 \\\"broken\\\"\"}]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[0],\"vias\":[\"\"],\"pin_error\":\"pin \u003ccheck\u003e \u0026 \\\"broken\\\"\",\"res_limit\":-1,\"present\":[true],\"has_errors\":[\"\"],\"del_errors\":[\"\"],\"quiet\":false,\"force\":false}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"\",\"error\":\"pin check failed: pin \\u003ccheck\\u003e \\u0026 \\\"broken\\\"\"}]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[4],\"vias\":[\"\"],\"pin_error\":\"pins déjà ✓ — ✂\",\"res_limit\":-1,\"present\":[true],\"has_errors\":[\"\"],\"del_errors\":[\"\"],\"quiet\":false,\"force\":false}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"\",\"error\":\"pin check failed: pins déjà ✓ — ✂\"}]}"}
+{"args":["{\"cids\":[],\"modes\":[],\"vias\":[],\"pin_error\":\"store gone\",\"res_limit\":-1,\"present\":[],\"has_errors\":[],\"del_errors\":[],\"quiet\":false,\"force\":false}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"\",\"error\":\"pin check failed: store gone\"}]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[4],\"vias\":[\"\"],\"unknown\":true,\"present\":[true],\"has_errors\":[\"\"],\"del_errors\":[\"\"],\"quiet\":false,\"force\":false}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"error\":\"\"}]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[4],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1,\"present\":[false],\"has_errors\":[\"\"],\"del_errors\":[\"\"],\"quiet\":false,\"force\":false}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"error\":\"ipld: could not find Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"}]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[4],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1,\"present\":[false],\"has_errors\":[\"\"],\"del_errors\":[\"\"],\"quiet\":false,\"force\":true}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"error\":\"\"}]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[4],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1,\"present\":[false],\"has_errors\":[\"\"],\"del_errors\":[\"\"],\"quiet\":true,\"force\":false}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"error\":\"ipld: could not find Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"}]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[4],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1,\"present\":[true],\"has_errors\":[\"has broke\"],\"del_errors\":[\"\"],\"quiet\":false,\"force\":false}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"error\":\"has broke\"}]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[4],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1,\"present\":[true],\"has_errors\":[\"\"],\"del_errors\":[\"disk on fire\"],\"quiet\":false,\"force\":false}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"error\":\"disk on fire\"}]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[4],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1,\"present\":[true],\"has_errors\":[\"\"],\"del_errors\":[\"disk on fire\"],\"quiet\":true,\"force\":false}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"error\":\"disk on fire\"}]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[0],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1,\"present\":[false],\"has_errors\":[\"has broke\"],\"del_errors\":[\"\"],\"quiet\":false,\"force\":true}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"error\":\"pinned: recursive\"}]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"QmYwAPJzv5CZsnA625s3Xf2nemtYgPpHdWEz79ojWnPbdG\",\"Qmb8wsGZNFt5jVvB5QQnBmPTbA6dNpfAANhovJCF6T5qav\",\"QmS4ustL54uo8FzR9455qaxZwuMiUhyvMcX9Ba8nUH4uVv\",\"bafkreifzjut3te2nhyekklss27nh3k72ysco7y32koao5eei66wof36n5e\",\"zdj7WnRp5EQYEDsQ7gSj2d4JmNhHHu6U6GUiKKk5x5v7sFZR9\"],\"modes\":[4,0,4,4,1,4],\"vias\":[\"\",\"\",\"\",\"\",\"\",\"\"],\"pin_error\":\"\",\"res_limit\":-1,\"present\":[true,false,false,true,true,true],\"has_errors\":[\"\",\"\",\"has broke\",\"\",\"\",\"\"],\"del_errors\":[\"\",\"\",\"\",\"del broke\",\"\",\"\"],\"quiet\":false,\"force\":false}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"QmYwAPJzv5CZsnA625s3Xf2nemtYgPpHdWEz79ojWnPbdG\",\"error\":\"pinned: recursive\"},{\"hash\":\"bafkreifzjut3te2nhyekklss27nh3k72ysco7y32koao5eei66wof36n5e\",\"error\":\"pinned: direct\"},{\"hash\":\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"error\":\"\"},{\"hash\":\"Qmb8wsGZNFt5jVvB5QQnBmPTbA6dNpfAANhovJCF6T5qav\",\"error\":\"has broke\"},{\"hash\":\"QmS4ustL54uo8FzR9455qaxZwuMiUhyvMcX9Ba8nUH4uVv\",\"error\":\"del broke\"},{\"hash\":\"bafybeih4seckxx63qr3qu6wdxmqjgblqgy7zq7fufqyqqnps4x73ir6xja\",\"error\":\"\"}]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"QmYwAPJzv5CZsnA625s3Xf2nemtYgPpHdWEz79ojWnPbdG\",\"Qmb8wsGZNFt5jVvB5QQnBmPTbA6dNpfAANhovJCF6T5qav\",\"QmS4ustL54uo8FzR9455qaxZwuMiUhyvMcX9Ba8nUH4uVv\"],\"modes\":[4,4,2,4],\"vias\":[\"\",\"\",\"QmRAQBaaYaGNBJdQ4X3oM3yWcMBa6hgD5xTF1iHwLVrJe4\",\"\"],\"pin_error\":\"\",\"res_limit\":-1,\"present\":[true,false,true,true],\"has_errors\":[\"\",\"\",\"\",\"\"],\"del_errors\":[\"del broke\",\"\",\"\",\"\"],\"quiet\":false,\"force\":true}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"Qmb8wsGZNFt5jVvB5QQnBmPTbA6dNpfAANhovJCF6T5qav\",\"error\":\"pinned via QmRAQBaaYaGNBJdQ4X3oM3yWcMBa6hgD5xTF1iHwLVrJe4\"},{\"hash\":\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"error\":\"del broke\"},{\"hash\":\"QmYwAPJzv5CZsnA625s3Xf2nemtYgPpHdWEz79ojWnPbdG\",\"error\":\"\"},{\"hash\":\"QmS4ustL54uo8FzR9455qaxZwuMiUhyvMcX9Ba8nUH4uVv\",\"error\":\"\"}]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[4],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1,\"present\":[false],\"has_errors\":[\"\"],\"del_errors\":[\"del broke\"],\"quiet\":false,\"force\":true}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"error\":\"del broke\"}]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[4],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1,\"present\":[true],\"has_errors\":[\"has broke\"],\"del_errors\":[\"del broke\"],\"quiet\":false,\"force\":false}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"error\":\"has broke\"}]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[4],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1,\"present\":[true],\"has_errors\":[\"has \u003cbroke\u003e \u0026 \\\"sad\\\"\"],\"del_errors\":[\"\"],\"quiet\":false,\"force\":false}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"error\":\"has \\u003cbroke\\u003e \\u0026 \\\"sad\\\"\"}]}"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[4],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1,\"present\":[true],\"has_errors\":[\"\"],\"del_errors\":[\"del ✓ failed — ✂\"],\"quiet\":false,\"force\":false}"],"fn":"RmBlocksFlat","ok":"{\"out\":[{\"hash\":\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"error\":\"del ✓ failed — ✂\"}]}"}
+{"args":[""],"error":"unexpected end of JSON input","fn":"FilterPinnedFlat"}
+{"args":["null"],"fn":"FilterPinnedFlat","ok":"{\"out\":[],\"still_okay\":[]}"}
+{"args":["{}"],"fn":"FilterPinnedFlat","ok":"{\"out\":[],\"still_okay\":[]}"}
+{"args":["x"],"error":"invalid character 'x' looking for beginning of value","fn":"FilterPinnedFlat"}
+{"args":["[]"],"error":"json: cannot unmarshal array into Go value of type blockstoreutilflat.filterPinnedSpec","fn":"FilterPinnedFlat"}
+{"args":["\"hi\""],"error":"json: cannot unmarshal string into Go value of type blockstoreutilflat.filterPinnedSpec","fn":"FilterPinnedFlat"}
+{"args":["42"],"error":"json: cannot unmarshal number into Go value of type blockstoreutilflat.filterPinnedSpec","fn":"FilterPinnedFlat"}
+{"args":["true"],"error":"json: cannot unmarshal bool into Go value of type blockstoreutilflat.filterPinnedSpec","fn":"FilterPinnedFlat"}
+{"args":["{\"cids\":"],"error":"unexpected end of JSON input","fn":"FilterPinnedFlat"}
+{"args":["{\"cids\":[]} x"],"error":"invalid character 'x' after top-level value","fn":"FilterPinnedFlat"}
+{"args":["{\"cids\":\"x\"}"],"error":"json: cannot unmarshal string into Go struct field filterPinnedSpec.cids of type []string","fn":"FilterPinnedFlat"}
+{"args":["{\"cids\":{\"a\":1}}"],"error":"json: cannot unmarshal object into Go struct field filterPinnedSpec.cids of type []string","fn":"FilterPinnedFlat"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[\"x\"],\"vias\":[\"\"]}"],"error":"json: cannot unmarshal string into Go struct field filterPinnedSpec.modes of type int","fn":"FilterPinnedFlat"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[1.5],\"vias\":[\"\"]}"],"error":"json: cannot unmarshal number 1.5 into Go struct field filterPinnedSpec.modes of type int","fn":"FilterPinnedFlat"}
+{"args":[""],"error":"unexpected end of JSON input","fn":"RmBlocksFlat"}
+{"args":["null"],"fn":"RmBlocksFlat","ok":"{\"out\":[]}"}
+{"args":["{}"],"fn":"RmBlocksFlat","ok":"{\"out\":[]}"}
+{"args":["x"],"error":"invalid character 'x' looking for beginning of value","fn":"RmBlocksFlat"}
+{"args":["[]"],"error":"json: cannot unmarshal array into Go value of type blockstoreutilflat.rmBlocksSpec","fn":"RmBlocksFlat"}
+{"args":["\"hi\""],"error":"json: cannot unmarshal string into Go value of type blockstoreutilflat.rmBlocksSpec","fn":"RmBlocksFlat"}
+{"args":["42"],"error":"json: cannot unmarshal number into Go value of type blockstoreutilflat.rmBlocksSpec","fn":"RmBlocksFlat"}
+{"args":["true"],"error":"json: cannot unmarshal bool into Go value of type blockstoreutilflat.rmBlocksSpec","fn":"RmBlocksFlat"}
+{"args":["{\"cids\":"],"error":"unexpected end of JSON input","fn":"RmBlocksFlat"}
+{"args":["{\"cids\":[]} x"],"error":"invalid character 'x' after top-level value","fn":"RmBlocksFlat"}
+{"args":["{\"cids\":\"x\"}"],"error":"json: cannot unmarshal string into Go struct field rmBlocksSpec.cids of type []string","fn":"RmBlocksFlat"}
+{"args":["{\"cids\":{\"a\":1}}"],"error":"json: cannot unmarshal object into Go struct field rmBlocksSpec.cids of type []string","fn":"RmBlocksFlat"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[\"x\"],\"vias\":[\"\"]}"],"error":"json: cannot unmarshal string into Go struct field rmBlocksSpec.modes of type int","fn":"RmBlocksFlat"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[1.5],\"vias\":[\"\"]}"],"error":"json: cannot unmarshal number 1.5 into Go struct field rmBlocksSpec.modes of type int","fn":"RmBlocksFlat"}
+{"args":["{\"cids\":[],\"modes\":[],\"vias\":[],\"quiet\":\"yes\"}"],"error":"json: cannot unmarshal string into Go struct field rmBlocksSpec.quiet of type bool","fn":"RmBlocksFlat"}
+{"args":["{\"cids\":[],\"modes\":[],\"vias\":[],\"quiet\":1.5}"],"error":"json: cannot unmarshal number into Go struct field rmBlocksSpec.quiet of type bool","fn":"RmBlocksFlat"}
+{"args":["{\"cids\":[\"not-a-cid\"],\"modes\":[4],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1}"],"error":"invalid cid: selected encoding not supported","fn":"FilterPinnedFlat"}
+{"args":["{\"cids\":[\"\"],\"modes\":[4],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1}"],"error":"invalid cid: cid too short","fn":"FilterPinnedFlat"}
+{"args":["{\"cids\":[\"Qm0\"],\"modes\":[4],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1}"],"error":"invalid cid: selected encoding not supported","fn":"FilterPinnedFlat"}
+{"args":["{\"cids\":[\"Qmf412\"],\"modes\":[4],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1}"],"error":"invalid cid: selected encoding not supported","fn":"FilterPinnedFlat"}
+{"args":["{\"cids\":[\"bafkrei!\"],\"modes\":[4],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1}"],"error":"invalid cid: illegal base32 data at input byte 6","fn":"FilterPinnedFlat"}
+{"args":["{\"cids\":[\"zb2rhe5P4gXftAVv\"],\"modes\":[4],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1}"],"error":"invalid cid: invalid cid: expected 1 as the cid version number, got: 7817","fn":"FilterPinnedFlat"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[2],\"vias\":[\"not-a-cid\"],\"pin_error\":\"\",\"res_limit\":-1}"],"error":"invalid cid: selected encoding not supported","fn":"FilterPinnedFlat"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"QmYwAPJzv5CZsnA625s3Xf2nemtYgPpHdWEz79ojWnPbdG\"],\"modes\":[4],\"vias\":[\"\",\"\"],\"pin_error\":\"\",\"res_limit\":-1}"],"error":"cids, modes and vias must have equal length","fn":"FilterPinnedFlat"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[4,0],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1}"],"error":"cids, modes and vias must have equal length","fn":"FilterPinnedFlat"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"QmYwAPJzv5CZsnA625s3Xf2nemtYgPpHdWEz79ojWnPbdG\"],\"modes\":[4,4],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1}"],"error":"cids, modes and vias must have equal length","fn":"FilterPinnedFlat"}
+{"args":["{\"cids\":[],\"modes\":[4],\"vias\":[],\"pin_error\":\"\",\"res_limit\":-1}"],"error":"cids, modes and vias must have equal length","fn":"FilterPinnedFlat"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":null,\"vias\":[\"\"]}"],"error":"cids, modes and vias must have equal length","fn":"FilterPinnedFlat"}
+{"args":["{\"cids\":[\"not-a-cid\"],\"modes\":[4],\"vias\":[\"\"],\"pin_error\":\"\",\"res_limit\":-1,\"present\":[true],\"has_errors\":[\"\"],\"del_errors\":[\"\"],\"quiet\":false,\"force\":false}"],"error":"invalid cid: selected encoding not supported","fn":"RmBlocksFlat"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\"],\"modes\":[2],\"vias\":[\"not-a-cid\"],\"pin_error\":\"\",\"res_limit\":-1,\"present\":[true],\"has_errors\":[\"\"],\"del_errors\":[\"\"],\"quiet\":false,\"force\":false}"],"error":"invalid cid: selected encoding not supported","fn":"RmBlocksFlat"}
+{"args":["{\"cids\":[\"Qmf412jQZiuVUtdgnB36FXFX7xg5V6KEbSJ4dpQuhkLyfD\",\"QmYwAPJzv5CZsnA625s3Xf2nemtYgPpHdWEz79ojWnPbdG\"],\"modes\":[4],\"vias\":[\"\",\"\"],\"pin_error\":\"\",\"res_limit\":-1,\"present\":[true,true],\"has_errors\":[\"\",\"\"],\"del_errors\":[\"\",\"\"],\"quiet\":false,\"force\":false}"],"error":"cids, modes and vias must have equal length","fn":"RmBlocksFlat"}
