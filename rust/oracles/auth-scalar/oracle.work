@@ -1,0 +1,6 @@
+go 1.26.0
+
+use (
+ /root/work/kubo-upstream
+ /root/work/kubo-upstream/rust/auth-scalar-rs/.rust-anything/go-original
+)

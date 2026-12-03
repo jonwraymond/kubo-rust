@@ -1,0 +1,6 @@
+{"fn":"AuthorizationHeaderFlat","args":["Bearer abc","",false]}
+{"fn":"AuthorizationHeaderFlat","args":["Bearer new","Bearer old",false]}
+{"fn":"AuthorizationHeaderFlat","args":["","Bearer old",false]}
+{"fn":"AuthorizationHeaderFlat","args":["日本語 👍🏽","existing",false]}
+{"fn":"AuthorizationHeaderFlat","args":["Bearer nil","old",true]}
+{"fn":"AuthorizationHeaderFlat","args":["\u0000\n","",false]}

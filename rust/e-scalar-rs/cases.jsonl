@@ -1,0 +1,706 @@
+{"args":["日本語のテキスト","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["hellotrailing.","HELLO"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a.b.c","  padded  "],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["NAME-","key_name-1"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["Hello World.leading","HELLO"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["İstanbul","İstanbul"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["emoji 👍🏽 mixhello","trailing."],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["é","日本語のテキストns:key.path"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["O","HELLO"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["HELLO","ns:key.path"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["éhello world","o "],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["İstanbul","tanbul"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["HELLO","a..b"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["./x/**/*.json",".leading"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["{name} has {count} items","﻿bom"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ated","tab\tseparated"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["İstanbul","key_name-1"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["é","﻿bom"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["straße","﻿bom"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ünïcödé","a"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ab","src/a/b.ts"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["line1\nline2","e2"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["rated","tab\tseparated"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ns:key.path","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["straßeHELLO","ünïcödé"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["straße","emoji 👍🏽 mix"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["straße","straße"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a","{name} has {count} items"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["İstanbul","src/a/b.ts"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["straße","a..b"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["tab\tseparateda😀b😀c","straße"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["HELLO","éΣΊΣΥΦΟΣ"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["Hello World","llo "],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["\nline2","a😀b😀cline1\nline2"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["emoji 👍🏽 mix","a😀b😀c"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a😀b😀c","hello"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["./x/**/*.json","ns:key.path"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["́","é"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["tab\tseparated","日本語のテキスト"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":[".leading","{name} has {count} items"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["Hello World{name} has {count} items","ΣΊΣΥΦΟΣ"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["日本語のテキスト","HELLO"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["tab\tseparated","  padded  "],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ünïcödé","{name} has {count} items"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["src/a/b.ts",".leading"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["İstanbultab\tseparated","e"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["tab\tseparated","﻿bom"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ns:key.path{name} has {count} items","ΣΊΣΥΦΟΣ"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["{name} has {count} items","ame} has {co"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["İstanbul","a:b:c"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["straße","ns:key.path"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":[":","HELLOİstanbul"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ns:key.pathHELLO",".leading"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a..b","ab  padded  "],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["İstanbul","ta"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ns:key.path","HELLO"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["hello worldtrailing.","abc"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a..b",".."],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["😀","😀"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["src/a/b.ts","a.b.c"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["日本語のテキスト","ab"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["İstanbulabc","é"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["tab\tseparated","tab\tseparatedünïcödé"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["./x/**/*.jsonstraße","hello"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["an","İstanbul"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["key_name-1ab","key_name-1"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["./x/**/*.json",":"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["","a.b.c"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["abcns:key.path","emoji 👍🏽 mix"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ünïcödéİstanbul","﻿bom"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["h","src/a/b.tsns:key.path"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a:b:c",":b"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a:b:c","trailing."],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["abc","😀"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["./x/**/*.json","a:b:c"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["hello world","a😀b😀c"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["trailing.","hello"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["😀","HELLO"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["Hello World","a😀b😀c日本語のテキスト"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":[":","İstanbul"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["{name} has {count} items","emoji 👍🏽 mix"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a😀b😀c","a😀"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["Hello Worldkey_name-1","ns:key.path"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ns:key.path","PATH"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a..babc","a..b  padded  "],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["**/","./x/**/*.json"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":[":","hello"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["日本語のテキスト","Hello World"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["straße","abé"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["{name} has {count} items","trailing."],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["  padded  ","d "],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["key_name-1","straße"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["😀","a"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["İstanbulsrc/a/b.ts",".leading"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["tab\tseparated","hello world"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["g",".leading"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["G",".leading"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["é","aabc"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":[".leading",""],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["src/a/b.ts","RC/A"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":[".leadingsrc/a/b.ts","src/a/b.ts"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["abc","a.b.c"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["{name} has {count} items  padded  ","é"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["İstanbul","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["hello worldsrc/a/b.ts","  padded  "],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["é","E"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a😀b😀ca","😀b😀c"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a😀b😀cline1\nline2","ünïcödé"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["straße","tab\tseparated"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":[".leading","I"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a.b.c","HELLO"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a😀b😀c","ab"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["src/a/b.tstab\tseparated","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["trailing.emoji 👍🏽 mix",""],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["hello","İstanbul"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["HELLO","hello"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["日本語のテキスト","é{name} has {count} items"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["İstanbul./x/**/*.json","./x/**/*.json"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["{name} has {count} items","😀"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["hello worldabc","hello world"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a:b:c","ns:key.path"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["HELLO","abc"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ame} has {count","src/a/b.ts{name} has {count} items"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a.b.ctrailing.","trailing."],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ab",":"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["-1","key_name-1"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["abc","a"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["llo","hello"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["tab\tseparated","\tSEPA"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["straße","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["İstanbul","日本語のテキスト"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["tab\tseparated﻿bom","tab\tseparated"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["","src/a/b.ts"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["Hello World","abc"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ng",".leading"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a😀b😀c","日本語のテキスト"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ΣΊΣΥΦΟΣ","Υ"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["tab\tseparated","helloa.b.c"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ahello","ΣΊΣΥΦΟΣ"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a",".leadingabc"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["llotraili","hellotrailing."],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a😀b😀c","line1\nline2:"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["abc","A"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["İstanbul",":"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["HELLO","😀"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ünïcödéa😀b😀c","HELLO"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["😀",".leading"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["straße","{name} has {count} items"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a😀b😀c","b😀c"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["trailing.","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["b","a..b﻿bom"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["line1\nline2","ab"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["﻿bom","ΣΊΣΥΦΟΣ"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["{name} has {count} items","} HAS {COUNT"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["😀﻿bom","a😀b😀c"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["b","ab"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["İstanbulünïcödé","ns:key.pathHELLO"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ns:key.path","日本語のテキスト"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ΣΊΣΥΦΟΣ",":"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["u","İstanbul"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["  padded  a","HELLOns:key.path"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["  padded  ","hello world😀"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["BC","abc"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["é","ΣΊΣΥΦΟΣ"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["line1\nline2","Hello Worlda:b:c"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["tab\tseparated","a.b.c"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ns:key.pathsrc/a/b.ts","straße"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a..b","HELLO"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["hello world",".leading"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a😀b😀c","hellotab\tseparated"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a.b.c:","  padded  "],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["é","😀HELLO"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["{name} has {count} items","src/a/b.tsline1\nline2"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["key_name-1","hello"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a😀b😀c","😀"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ünïcödé",""],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["straße","src/a/b.ts"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["﻿bom","hello"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["{name} has {count} items日本語のテキスト","日本語のテキスト"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["./x/**/*.json","emoji 👍🏽 mix﻿bom"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["abtrailing.","abtrailing"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["hello😀","abc"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a😀b😀c","😀B😀"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ns:key.path",".leading"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a..b","emoji 👍🏽 mix"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["abc","Hello World"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["","line1\nline2😀"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a😀b😀c:","ünïcödé"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["İstanbulline1\nline2","{name} has {count} items"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["./x/**/*.json","a.b.c"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["abcHELLO",".leading"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["line1\nline2","./x/**/*.json"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["日本語のテキスト","本"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a:b:c","İstanbul"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["hello","straße"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["Hello World","ello Wor"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a.b.c","ΣΊΣΥΦΟΣ"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["src/a/b.ts","ünïcödé"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":[":",":"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["Hello World","straße"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["héllo wörld","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["👍🏽 thumbs","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["日本語","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["é","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ılık ırmak","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["👨‍👩‍👧 family","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a b","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ΣΊΣΥΦΟΣ","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a😀b","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["﻿bom","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a²b x½ y①","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["aⅠb Ⅻ","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a𐐀b 𝐀bc","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["कि ٣٤","line1\nline2"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["日本語のテキスト","héllo wörld"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["日本語のテキスト","👍🏽 thumbs"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["日本語のテキスト","日本語"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["日本語のテキスト",""],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["日本語のテキスト","é"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["日本語のテキスト","İstanbul"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["日本語のテキスト","straße"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["日本語のテキスト","ılık ırmak"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["日本語のテキスト","👨‍👩‍👧 family"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["日本語のテキスト","a b"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["日本語のテキスト","ΣΊΣΥΦΟΣ"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["日本語のテキスト","a😀b"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["日本語のテキスト","﻿bom"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["日本語のテキスト","a²b x½ y①"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["日本語のテキスト","aⅠb Ⅻ"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["日本語のテキスト","a𐐀b 𝐀bc"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["日本語のテキスト","कि ٣٤"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["./x/**/*.json","a😀b😀cünïcödé"],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\na😀b😀cünïcödé"}
+{"args":["ab","abca:b:c"],"fn":"HandlerErrorFlat","ok":"ab in:\nabca:b:c"}
+{"args":["{name} has {count} itemsline1\nline2","AS {COUNT} ITEMSLINE1\nLINE2"],"fn":"HandlerErrorFlat","ok":"{name} has {count} itemsline1\nline2 in:\nAS {COUNT} ITEMSLINE1\nLINE2"}
+{"args":["tab\tseparated","😀"],"fn":"HandlerErrorFlat","ok":"tab\tseparated in:\n😀"}
+{"args":["😀",""],"fn":"HandlerErrorFlat","ok":"😀 in:\n"}
+{"args":["Hello World","hello world"],"fn":"HandlerErrorFlat","ok":"Hello World in:\nhello world"}
+{"args":[":","ns:key.path"],"fn":"HandlerErrorFlat","ok":": in:\nns:key.path"}
+{"args":["ünïcödé日本語のテキスト","emoji 👍🏽 mix"],"fn":"HandlerErrorFlat","ok":"ünïcödé日本語のテキスト in:\nemoji 👍🏽 mix"}
+{"args":["a.b.c","é"],"fn":"HandlerErrorFlat","ok":"a.b.c in:\né"}
+{"args":["İSTA","İstanbul"],"fn":"HandlerErrorFlat","ok":"İSTA in:\nİstanbul"}
+{"args":["{name} has {count} items",":"],"fn":"HandlerErrorFlat","ok":"{name} has {count} items in:\n:"}
+{"args":["😀","😀"],"fn":"HandlerErrorFlat","ok":"😀 in:\n😀"}
+{"args":["a.b.csrc/a/b.ts","t"],"fn":"HandlerErrorFlat","ok":"a.b.csrc/a/b.ts in:\nt"}
+{"args":["src/a/b.ts","{name} has {count} items"],"fn":"HandlerErrorFlat","ok":"src/a/b.ts in:\n{name} has {count} items"}
+{"args":["日本語のテキスト",".leading"],"fn":"HandlerErrorFlat","ok":"日本語のテキスト in:\n.leading"}
+{"args":["bom","﻿bom"],"fn":"HandlerErrorFlat","ok":"bom in:\n﻿bom"}
+{"args":["",""],"fn":"HandlerErrorFlat","ok":" in:\n"}
+{"args":["ns:key.path","ath"],"fn":"HandlerErrorFlat","ok":"ns:key.path in:\nath"}
+{"args":["r","trailing."],"fn":"HandlerErrorFlat","ok":"r in:\ntrailing."}
+{"args":["key_name-1","straßeİstanbul"],"fn":"HandlerErrorFlat","ok":"key_name-1 in:\nstraßeİstanbul"}
+{"args":["a:b:c","日本語のテキスト"],"fn":"HandlerErrorFlat","ok":"a:b:c in:\n日本語のテキスト"}
+{"args":[".leading","a:b:c"],"fn":"HandlerErrorFlat","ok":".leading in:\na:b:c"}
+{"args":["İstanbul","ΣΊΣΥΦΟΣ"],"fn":"HandlerErrorFlat","ok":"İstanbul in:\nΣΊΣΥΦΟΣ"}
+{"args":["key_name-1","trailing."],"fn":"HandlerErrorFlat","ok":"key_name-1 in:\ntrailing."}
+{"args":["abc","BC"],"fn":"HandlerErrorFlat","ok":"abc in:\nBC"}
+{"args":["İstanbulns:key.path","İstanbul./x/**/*.json"],"fn":"HandlerErrorFlat","ok":"İstanbulns:key.path in:\nİstanbul./x/**/*.json"}
+{"args":["İstanbul",".leading:"],"fn":"HandlerErrorFlat","ok":"İstanbul in:\n.leading:"}
+{"args":["tab\tseparated","a.b.c"],"fn":"HandlerErrorFlat","ok":"tab\tseparated in:\na.b.c"}
+{"args":["ΣΊΣΥΦΟΣ","hello world"],"fn":"HandlerErrorFlat","ok":"ΣΊΣΥΦΟΣ in:\nhello world"}
+{"args":["HELLO",":"],"fn":"HandlerErrorFlat","ok":"HELLO in:\n:"}
+{"args":["a:b:c","b"],"fn":"HandlerErrorFlat","ok":"a:b:c in:\nb"}
+{"args":["hello world","D"],"fn":"HandlerErrorFlat","ok":"hello world in:\nD"}
+{"args":["d","tab\tseparated"],"fn":"HandlerErrorFlat","ok":"d in:\ntab\tseparated"}
+{"args":["src/a/b.ts","a😀b😀c"],"fn":"HandlerErrorFlat","ok":"src/a/b.ts in:\na😀b😀c"}
+{"args":["﻿bom","﻿bomstraße"],"fn":"HandlerErrorFlat","ok":"﻿bom in:\n﻿bomstraße"}
+{"args":["","abc"],"fn":"HandlerErrorFlat","ok":" in:\nabc"}
+{"args":["ünïcödé","日本語のテキスト"],"fn":"HandlerErrorFlat","ok":"ünïcödé in:\n日本語のテキスト"}
+{"args":["bo","﻿bom"],"fn":"HandlerErrorFlat","ok":"bo in:\n﻿bom"}
+{"args":["ΣΊΣΥΦΟΣ","日本語のテキスト"],"fn":"HandlerErrorFlat","ok":"ΣΊΣΥΦΟΣ in:\n日本語のテキスト"}
+{"args":["","HELLO"],"fn":"HandlerErrorFlat","ok":" in:\nHELLO"}
+{"args":["ab","ΣΊΣΥΦΟΣ"],"fn":"HandlerErrorFlat","ok":"ab in:\nΣΊΣΥΦΟΣ"}
+{"args":["line1\nline2","abc"],"fn":"HandlerErrorFlat","ok":"line1\nline2 in:\nabc"}
+{"args":["Hello Worlda..b","ab"],"fn":"HandlerErrorFlat","ok":"Hello Worlda..b in:\nab"}
+{"args":["straße",".leading"],"fn":"HandlerErrorFlat","ok":"straße in:\n.leading"}
+{"args":["line1\nline2","E1\nLINE"],"fn":"HandlerErrorFlat","ok":"line1\nline2 in:\nE1\nLINE"}
+{"args":["é","emoji 👍🏽 mix"],"fn":"HandlerErrorFlat","ok":"é in:\nemoji 👍🏽 mix"}
+{"args":["/X/**/*","./x/**/*.json"],"fn":"HandlerErrorFlat","ok":"/X/**/* in:\n./x/**/*.json"}
+{"args":["İstanbul","éstraße"],"fn":"HandlerErrorFlat","ok":"İstanbul in:\néstraße"}
+{"args":["a:b:c","a"],"fn":"HandlerErrorFlat","ok":"a:b:c in:\na"}
+{"args":["日本語のテキスト","{name} has {count} items"],"fn":"HandlerErrorFlat","ok":"日本語のテキスト in:\n{name} has {count} items"}
+{"args":["line1\nline2","hello world"],"fn":"HandlerErrorFlat","ok":"line1\nline2 in:\nhello world"}
+{"args":[".TS","ΣΊΣΥΦΟΣsrc/a/b.ts"],"fn":"HandlerErrorFlat","ok":".TS in:\nΣΊΣΥΦΟΣsrc/a/b.ts"}
+{"args":["abc","AB"],"fn":"HandlerErrorFlat","ok":"abc in:\nAB"}
+{"args":["ΣΊΣΥΦΟΣ","é"],"fn":"HandlerErrorFlat","ok":"ΣΊΣΥΦΟΣ in:\né"}
+{"args":["{name} has {count} items",""],"fn":"HandlerErrorFlat","ok":"{name} has {count} items in:\n"}
+{"args":[".leading","src/a/b.ts"],"fn":"HandlerErrorFlat","ok":".leading in:\nsrc/a/b.ts"}
+{"args":["a..bsrc/a/b.ts","straße"],"fn":"HandlerErrorFlat","ok":"a..bsrc/a/b.ts in:\nstraße"}
+{"args":["HELLO",".leadingünïcödé"],"fn":"HandlerErrorFlat","ok":"HELLO in:\n.leadingünïcödé"}
+{"args":["a","a"],"fn":"HandlerErrorFlat","ok":"a in:\na"}
+{"args":["ünïcödé","a😀b😀c"],"fn":"HandlerErrorFlat","ok":"ünïcödé in:\na😀b😀c"}
+{"args":["li","ΣΊΣΥΦΟΣline1\nline2"],"fn":"HandlerErrorFlat","ok":"li in:\nΣΊΣΥΦΟΣline1\nline2"}
+{"args":["hello","日本語のテキスト"],"fn":"HandlerErrorFlat","ok":"hello in:\n日本語のテキスト"}
+{"args":["a😀b😀c","Hello World"],"fn":"HandlerErrorFlat","ok":"a😀b😀c in:\nHello World"}
+{"args":["src/a/b.ts","﻿bomé"],"fn":"HandlerErrorFlat","ok":"src/a/b.ts in:\n﻿bomé"}
+{"args":["","ns:key.path"],"fn":"HandlerErrorFlat","ok":" in:\nns:key.path"}
+{"args":["ab","a"],"fn":"HandlerErrorFlat","ok":"ab in:\na"}
+{"args":["a:b:c.leading","hello world"],"fn":"HandlerErrorFlat","ok":"a:b:c.leading in:\nhello world"}
+{"args":["O","HELLO"],"fn":"HandlerErrorFlat","ok":"O in:\nHELLO"}
+{"args":["emoji 👍🏽 mix","😀"],"fn":"HandlerErrorFlat","ok":"emoji 👍🏽 mix in:\n😀"}
+{"args":["Hello World","L"],"fn":"HandlerErrorFlat","ok":"Hello World in:\nL"}
+{"args":["key_name-1","KEY_NAME-"],"fn":"HandlerErrorFlat","ok":"key_name-1 in:\nKEY_NAME-"}
+{"args":["hello","a😀b😀c"],"fn":"HandlerErrorFlat","ok":"hello in:\na😀b😀c"}
+{"args":["abc","HELLOa..b"],"fn":"HandlerErrorFlat","ok":"abc in:\nHELLOa..b"}
+{"args":["tsa:b:","src/a/b.tsa:b:c"],"fn":"HandlerErrorFlat","ok":"tsa:b: in:\nsrc/a/b.tsa:b:c"}
+{"args":["日本語のテキスト","hello"],"fn":"HandlerErrorFlat","ok":"日本語のテキスト in:\nhello"}
+{"args":["key_name-1","Hello World"],"fn":"HandlerErrorFlat","ok":"key_name-1 in:\nHello World"}
+{"args":["{name} has {count} items","me} has {count} i"],"fn":"HandlerErrorFlat","ok":"{name} has {count} items in:\nme} has {count} i"}
+{"args":["İstanbul","日本語のテキスト"],"fn":"HandlerErrorFlat","ok":"İstanbul in:\n日本語のテキスト"}
+{"args":["  ","  padded  "],"fn":"HandlerErrorFlat","ok":"   in:\n  padded  "}
+{"args":["::","tab\tseparated"],"fn":"HandlerErrorFlat","ok":":: in:\ntab\tseparated"}
+{"args":[":","a.b.cns:key.path"],"fn":"HandlerErrorFlat","ok":": in:\na.b.cns:key.path"}
+{"args":["  padded  ","added "],"fn":"HandlerErrorFlat","ok":"  padded   in:\nadded "}
+{"args":["﻿bom","ns:key.path"],"fn":"HandlerErrorFlat","ok":"﻿bom in:\nns:key.path"}
+{"args":["İstanbul","Hello World{name} has {count} items"],"fn":"HandlerErrorFlat","ok":"İstanbul in:\nHello World{name} has {count} items"}
+{"args":["ünïcödé","{name} has {count} items"],"fn":"HandlerErrorFlat","ok":"ünïcödé in:\n{name} has {count} items"}
+{"args":["hello world","日本語のテキスト"],"fn":"HandlerErrorFlat","ok":"hello world in:\n日本語のテキスト"}
+{"args":[":","a:b:c"],"fn":"HandlerErrorFlat","ok":": in:\na:b:c"}
+{"args":["a:b:c",""],"fn":"HandlerErrorFlat","ok":"a:b:c in:\n"}
+{"args":["straßea:b:c","A:B"],"fn":"HandlerErrorFlat","ok":"straßea:b:c in:\nA:B"}
+{"args":["﻿bom","key_name-1"],"fn":"HandlerErrorFlat","ok":"﻿bom in:\nkey_name-1"}
+{"args":["é","Hello World"],"fn":"HandlerErrorFlat","ok":"é in:\nHello World"}
+{"args":["./x/**/*.json","line1\nline2"],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\nline1\nline2"}
+{"args":["straßehello","trailing.straße"],"fn":"HandlerErrorFlat","ok":"straßehello in:\ntrailing.straße"}
+{"args":["a..bHello World","  padded  "],"fn":"HandlerErrorFlat","ok":"a..bHello World in:\n  padded  "}
+{"args":["{name} has {count} items","s"],"fn":"HandlerErrorFlat","ok":"{name} has {count} items in:\ns"}
+{"args":["İstanbul","src/a/b.ts"],"fn":"HandlerErrorFlat","ok":"İstanbul in:\nsrc/a/b.ts"}
+{"args":["S","{name} has {count} items"],"fn":"HandlerErrorFlat","ok":"S in:\n{name} has {count} items"}
+{"args":[".leading","Hello World"],"fn":"HandlerErrorFlat","ok":".leading in:\nHello World"}
+{"args":["line1\nline2","{name} has {count} items"],"fn":"HandlerErrorFlat","ok":"line1\nline2 in:\n{name} has {count} items"}
+{"args":["emoji 👍🏽 mix","hello"],"fn":"HandlerErrorFlat","ok":"emoji 👍🏽 mix in:\nhello"}
+{"args":["a日本語のテキスト","straßeHello World"],"fn":"HandlerErrorFlat","ok":"a日本語のテキスト in:\nstraßeHello World"}
+{"args":["straße","straß"],"fn":"HandlerErrorFlat","ok":"straße in:\nstraß"}
+{"args":["abc",""],"fn":"HandlerErrorFlat","ok":"abc in:\n"}
+{"args":["key_name-1","HELLOHELLO"],"fn":"HandlerErrorFlat","ok":"key_name-1 in:\nHELLOHELLO"}
+{"args":["trailing.a😀b😀c","a😀b😀c"],"fn":"HandlerErrorFlat","ok":"trailing.a😀b😀c in:\na😀b😀c"}
+{"args":[":","{name} has {count} items"],"fn":"HandlerErrorFlat","ok":": in:\n{name} has {count} items"}
+{"args":["a..b日本語のテキスト","HELLO"],"fn":"HandlerErrorFlat","ok":"a..b日本語のテキスト in:\nHELLO"}
+{"args":["😀","日本語のテキスト"],"fn":"HandlerErrorFlat","ok":"😀 in:\n日本語のテキスト"}
+{"args":["key_name-1é","a"],"fn":"HandlerErrorFlat","ok":"key_name-1é in:\na"}
+{"args":["straße","ß"],"fn":"HandlerErrorFlat","ok":"straße in:\nß"}
+{"args":["","ünïcödé"],"fn":"HandlerErrorFlat","ok":" in:\nünïcödé"}
+{"args":["ünïcödé","  padded  "],"fn":"HandlerErrorFlat","ok":"ünïcödé in:\n  padded  "}
+{"args":["a😀b😀c","key_name-1"],"fn":"HandlerErrorFlat","ok":"a😀b😀c in:\nkey_name-1"}
+{"args":["e","é"],"fn":"HandlerErrorFlat","ok":"e in:\né"}
+{"args":["  padded  ns:key.path","hello world"],"fn":"HandlerErrorFlat","ok":"  padded  ns:key.path in:\nhello world"}
+{"args":["İstanbulns:key.path",":key.path"],"fn":"HandlerErrorFlat","ok":"İstanbulns:key.path in:\n:key.path"}
+{"args":["ns:key.pathHELLO","a😀b😀c"],"fn":"HandlerErrorFlat","ok":"ns:key.pathHELLO in:\na😀b😀c"}
+{"args":["😀","ns:key.path"],"fn":"HandlerErrorFlat","ok":"😀 in:\nns:key.path"}
+{"args":["﻿bom","m"],"fn":"HandlerErrorFlat","ok":"﻿bom in:\nm"}
+{"args":["ns:key.path","ns:key.path"],"fn":"HandlerErrorFlat","ok":"ns:key.path in:\nns:key.path"}
+{"args":["trailing.","straße"],"fn":"HandlerErrorFlat","ok":"trailing. in:\nstraße"}
+{"args":["😀a","ΣΊΣΥΦΟΣ"],"fn":"HandlerErrorFlat","ok":"😀a in:\nΣΊΣΥΦΟΣ"}
+{"args":["tab\tseparated","ate"],"fn":"HandlerErrorFlat","ok":"tab\tseparated in:\nate"}
+{"args":["ünïcödéhello world","a..b"],"fn":"HandlerErrorFlat","ok":"ünïcödéhello world in:\na..b"}
+{"args":["","{name} has {count} items"],"fn":"HandlerErrorFlat","ok":" in:\n{name} has {count} items"}
+{"args":["tab\tseparated","ünïcödé"],"fn":"HandlerErrorFlat","ok":"tab\tseparated in:\nünïcödé"}
+{"args":["hello world😀","ΣΊΣΥΦΟΣhello world"],"fn":"HandlerErrorFlat","ok":"hello world😀 in:\nΣΊΣΥΦΟΣhello world"}
+{"args":["./x/**/*.json",":"],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\n:"}
+{"args":["emoji 👍🏽 mix","日本語のテキスト"],"fn":"HandlerErrorFlat","ok":"emoji 👍🏽 mix in:\n日本語のテキスト"}
+{"args":["key_name-1","a.b.c"],"fn":"HandlerErrorFlat","ok":"key_name-1 in:\na.b.c"}
+{"args":["﻿bom","😀"],"fn":"HandlerErrorFlat","ok":"﻿bom in:\n😀"}
+{"args":["hello world","hello world"],"fn":"HandlerErrorFlat","ok":"hello world in:\nhello world"}
+{"args":["c","😀a:b:c"],"fn":"HandlerErrorFlat","ok":"c in:\n😀a:b:c"}
+{"args":["","key_name-1"],"fn":"HandlerErrorFlat","ok":" in:\nkey_name-1"}
+{"args":["src/a/b.ts","ünïcödé😀"],"fn":"HandlerErrorFlat","ok":"src/a/b.ts in:\nünïcödé😀"}
+{"args":["😀HELLO","src/a/b.ts"],"fn":"HandlerErrorFlat","ok":"😀HELLO in:\nsrc/a/b.ts"}
+{"args":["İstanbul","a..b"],"fn":"HandlerErrorFlat","ok":"İstanbul in:\na..b"}
+{"args":["ns:key.patha..b","."],"fn":"HandlerErrorFlat","ok":"ns:key.patha..b in:\n."}
+{"args":["./x/**/*.json","./x/**/*.json"],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\n./x/**/*.json"}
+{"args":["ΦΟΣ","ΣΊΣΥΦΟΣ"],"fn":"HandlerErrorFlat","ok":"ΦΟΣ in:\nΣΊΣΥΦΟΣ"}
+{"args":["line1\nline2","1\nlin"],"fn":"HandlerErrorFlat","ok":"line1\nline2 in:\n1\nlin"}
+{"args":["hello world","{name} has {count} items"],"fn":"HandlerErrorFlat","ok":"hello world in:\n{name} has {count} items"}
+{"args":["a","straße"],"fn":"HandlerErrorFlat","ok":"a in:\nstraße"}
+{"args":["é","é"],"fn":"HandlerErrorFlat","ok":"é in:\né"}
+{"args":["src/a/b.ts","HELLO"],"fn":"HandlerErrorFlat","ok":"src/a/b.ts in:\nHELLO"}
+{"args":["line1\nline2","ne1"],"fn":"HandlerErrorFlat","ok":"line1\nline2 in:\nne1"}
+{"args":[":",":"],"fn":"HandlerErrorFlat","ok":": in:\n:"}
+{"args":["emoji 👍🏽 mix",":"],"fn":"HandlerErrorFlat","ok":"emoji 👍🏽 mix in:\n:"}
+{"args":["straße","a"],"fn":"HandlerErrorFlat","ok":"straße in:\na"}
+{"args":["src/a/b.tshello","a.b.c"],"fn":"HandlerErrorFlat","ok":"src/a/b.tshello in:\na.b.c"}
+{"args":["日本語のテキスト","日本語のテキスト"],"fn":"HandlerErrorFlat","ok":"日本語のテキスト in:\n日本語のテキスト"}
+{"args":["日本語のテキストab","a.b.c"],"fn":"HandlerErrorFlat","ok":"日本語のテキストab in:\na.b.c"}
+{"args":["./x/**/*.jsonemoji 👍🏽 mix","Hello Worlda.b.c"],"fn":"HandlerErrorFlat","ok":"./x/**/*.jsonemoji 👍🏽 mix in:\nHello Worlda.b.c"}
+{"args":["a.b.c","straße"],"fn":"HandlerErrorFlat","ok":"a.b.c in:\nstraße"}
+{"args":["ab",""],"fn":"HandlerErrorFlat","ok":"ab in:\n"}
+{"args":["line1\nline2","﻿bom"],"fn":"HandlerErrorFlat","ok":"line1\nline2 in:\n﻿bom"}
+{"args":["a😀b😀c","日本語のテキスト"],"fn":"HandlerErrorFlat","ok":"a😀b😀c in:\n日本語のテキスト"}
+{"args":["AS {COUNT}","{name} has {count} items"],"fn":"HandlerErrorFlat","ok":"AS {COUNT} in:\n{name} has {count} items"}
+{"args":["tab\tseparated","HELLO"],"fn":"HandlerErrorFlat","ok":"tab\tseparated in:\nHELLO"}
+{"args":["a..b","."],"fn":"HandlerErrorFlat","ok":"a..b in:\n."}
+{"args":["./x/**/*.json","ΣΊΣΥΦΟΣ"],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\nΣΊΣΥΦΟΣ"}
+{"args":["a.b.c","key_name-1"],"fn":"HandlerErrorFlat","ok":"a.b.c in:\nkey_name-1"}
+{"args":["ünïcödéa:b:c","trailing."],"fn":"HandlerErrorFlat","ok":"ünïcödéa:b:c in:\ntrailing."}
+{"args":["HELL","HELLO"],"fn":"HandlerErrorFlat","ok":"HELL in:\nHELLO"}
+{"args":["","emoji 👍🏽 mixHELLO"],"fn":"HandlerErrorFlat","ok":" in:\nemoji 👍🏽 mixHELLO"}
+{"args":["key_name-1","😀"],"fn":"HandlerErrorFlat","ok":"key_name-1 in:\n😀"}
+{"args":["key_name-1","straße"],"fn":"HandlerErrorFlat","ok":"key_name-1 in:\nstraße"}
+{"args":["a😀b😀c","ΣΊΣΥΦΟΣ"],"fn":"HandlerErrorFlat","ok":"a😀b😀c in:\nΣΊΣΥΦΟΣ"}
+{"args":["a","ab"],"fn":"HandlerErrorFlat","ok":"a in:\nab"}
+{"args":["ΊΣΥΦ","ΣΊΣΥΦΟΣ"],"fn":"HandlerErrorFlat","ok":"ΊΣΥΦ in:\nΣΊΣΥΦΟΣ"}
+{"args":["HELLO😀","ünïcödé"],"fn":"HandlerErrorFlat","ok":"HELLO😀 in:\nünïcödé"}
+{"args":["HELLO","ns:key.path"],"fn":"HandlerErrorFlat","ok":"HELLO in:\nns:key.path"}
+{"args":[".leading","a.b.cünïcödé"],"fn":"HandlerErrorFlat","ok":".leading in:\na.b.cünïcödé"}
+{"args":["é","src/a/b.ts"],"fn":"HandlerErrorFlat","ok":"é in:\nsrc/a/b.ts"}
+{"args":["日本語のテキスト","ünïcödé"],"fn":"HandlerErrorFlat","ok":"日本語のテキスト in:\nünïcödé"}
+{"args":["hello",".leading"],"fn":"HandlerErrorFlat","ok":"hello in:\n.leading"}
+{"args":["İstanbul",""],"fn":"HandlerErrorFlat","ok":"İstanbul in:\n"}
+{"args":["Hello World.leading","O WORLD.L"],"fn":"HandlerErrorFlat","ok":"Hello World.leading in:\nO WORLD.L"}
+{"args":["src/a/b.ts","./x/**/*.json"],"fn":"HandlerErrorFlat","ok":"src/a/b.ts in:\n./x/**/*.json"}
+{"args":["a.b.cab","a😀b😀c"],"fn":"HandlerErrorFlat","ok":"a.b.cab in:\na😀b😀c"}
+{"args":["HELLO","L"],"fn":"HandlerErrorFlat","ok":"HELLO in:\nL"}
+{"args":["a..bHello World","lo "],"fn":"HandlerErrorFlat","ok":"a..bHello World in:\nlo "}
+{"args":[":","straße"],"fn":"HandlerErrorFlat","ok":": in:\nstraße"}
+{"args":[".","aa..b"],"fn":"HandlerErrorFlat","ok":". in:\naa..b"}
+{"args":["İstanbul","😀é"],"fn":"HandlerErrorFlat","ok":"İstanbul in:\n😀é"}
+{"args":["key_name-1{name} has {count} items","İstanbul"],"fn":"HandlerErrorFlat","ok":"key_name-1{name} has {count} items in:\nİstanbul"}
+{"args":["./x/**/*.json","﻿bom"],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\n﻿bom"}
+{"args":["aba.b.c","a..b"],"fn":"HandlerErrorFlat","ok":"aba.b.c in:\na..b"}
+{"args":["","./x/**/*.json"],"fn":"HandlerErrorFlat","ok":" in:\n./x/**/*.json"}
+{"args":["a..b","..b"],"fn":"HandlerErrorFlat","ok":"a..b in:\n..b"}
+{"args":["﻿bom","İstanbul"],"fn":"HandlerErrorFlat","ok":"﻿bom in:\nİstanbul"}
+{"args":["tab\tseparated","  padded  "],"fn":"HandlerErrorFlat","ok":"tab\tseparated in:\n  padded  "}
+{"args":["a..b","İstanbul"],"fn":"HandlerErrorFlat","ok":"a..b in:\nİstanbul"}
+{"args":["  padded  ","ab"],"fn":"HandlerErrorFlat","ok":"  padded   in:\nab"}
+{"args":["./x/**/*.json﻿bom","om"],"fn":"HandlerErrorFlat","ok":"./x/**/*.json﻿bom in:\nom"}
+{"args":["a.b.c","ab"],"fn":"HandlerErrorFlat","ok":"a.b.c in:\nab"}
+{"args":["ünïcödé./x/**/*.json",".leading"],"fn":"HandlerErrorFlat","ok":"ünïcödé./x/**/*.json in:\n.leading"}
+{"args":["line1\nline2","hello"],"fn":"HandlerErrorFlat","ok":"line1\nline2 in:\nhello"}
+{"args":["ab","a..b"],"fn":"HandlerErrorFlat","ok":"ab in:\na..b"}
+{"args":["  padded  ","﻿bom  padded  "],"fn":"HandlerErrorFlat","ok":"  padded   in:\n﻿bom  padded  "}
+{"args":["héllo wörld","a😀b😀cünïcödé"],"fn":"HandlerErrorFlat","ok":"héllo wörld in:\na😀b😀cünïcödé"}
+{"args":["👍🏽 thumbs","a😀b😀cünïcödé"],"fn":"HandlerErrorFlat","ok":"👍🏽 thumbs in:\na😀b😀cünïcödé"}
+{"args":["日本語","a😀b😀cünïcödé"],"fn":"HandlerErrorFlat","ok":"日本語 in:\na😀b😀cünïcödé"}
+{"args":["","a😀b😀cünïcödé"],"fn":"HandlerErrorFlat","ok":" in:\na😀b😀cünïcödé"}
+{"args":["é","a😀b😀cünïcödé"],"fn":"HandlerErrorFlat","ok":"é in:\na😀b😀cünïcödé"}
+{"args":["İstanbul","a😀b😀cünïcödé"],"fn":"HandlerErrorFlat","ok":"İstanbul in:\na😀b😀cünïcödé"}
+{"args":["straße","a😀b😀cünïcödé"],"fn":"HandlerErrorFlat","ok":"straße in:\na😀b😀cünïcödé"}
+{"args":["ılık ırmak","a😀b😀cünïcödé"],"fn":"HandlerErrorFlat","ok":"ılık ırmak in:\na😀b😀cünïcödé"}
+{"args":["👨‍👩‍👧 family","a😀b😀cünïcödé"],"fn":"HandlerErrorFlat","ok":"👨‍👩‍👧 family in:\na😀b😀cünïcödé"}
+{"args":["a b","a😀b😀cünïcödé"],"fn":"HandlerErrorFlat","ok":"a b in:\na😀b😀cünïcödé"}
+{"args":["ΣΊΣΥΦΟΣ","a😀b😀cünïcödé"],"fn":"HandlerErrorFlat","ok":"ΣΊΣΥΦΟΣ in:\na😀b😀cünïcödé"}
+{"args":["a😀b","a😀b😀cünïcödé"],"fn":"HandlerErrorFlat","ok":"a😀b in:\na😀b😀cünïcödé"}
+{"args":["﻿bom","a😀b😀cünïcödé"],"fn":"HandlerErrorFlat","ok":"﻿bom in:\na😀b😀cünïcödé"}
+{"args":["a²b x½ y①","a😀b😀cünïcödé"],"fn":"HandlerErrorFlat","ok":"a²b x½ y① in:\na😀b😀cünïcödé"}
+{"args":["aⅠb Ⅻ","a😀b😀cünïcödé"],"fn":"HandlerErrorFlat","ok":"aⅠb Ⅻ in:\na😀b😀cünïcödé"}
+{"args":["a𐐀b 𝐀bc","a😀b😀cünïcödé"],"fn":"HandlerErrorFlat","ok":"a𐐀b 𝐀bc in:\na😀b😀cünïcödé"}
+{"args":["कि ٣٤","a😀b😀cünïcödé"],"fn":"HandlerErrorFlat","ok":"कि ٣٤ in:\na😀b😀cünïcödé"}
+{"args":["./x/**/*.json","héllo wörld"],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\nhéllo wörld"}
+{"args":["./x/**/*.json","👍🏽 thumbs"],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\n👍🏽 thumbs"}
+{"args":["./x/**/*.json","日本語"],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\n日本語"}
+{"args":["./x/**/*.json",""],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\n"}
+{"args":["./x/**/*.json","é"],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\né"}
+{"args":["./x/**/*.json","İstanbul"],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\nİstanbul"}
+{"args":["./x/**/*.json","straße"],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\nstraße"}
+{"args":["./x/**/*.json","ılık ırmak"],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\nılık ırmak"}
+{"args":["./x/**/*.json","👨‍👩‍👧 family"],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\n👨‍👩‍👧 family"}
+{"args":["./x/**/*.json","a b"],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\na b"}
+{"args":["./x/**/*.json","a😀b"],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\na😀b"}
+{"args":["./x/**/*.json","a²b x½ y①"],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\na²b x½ y①"}
+{"args":["./x/**/*.json","aⅠb Ⅻ"],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\naⅠb Ⅻ"}
+{"args":["./x/**/*.json","a𐐀b 𝐀bc"],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\na𐐀b 𝐀bc"}
+{"args":["./x/**/*.json","कि ٣٤"],"fn":"HandlerErrorFlat","ok":"./x/**/*.json in:\nकि ٣٤"}
+{"args":["﻿bom","src/a/b.ts"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["./x/**/*.json","/*.J"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["﻿bom","tab\tseparated"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":[":Hello World","ORL"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a","  padded  Hello World"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["{name} has {count} items","ΣΊΣΥΦΟΣ"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["hello","a😀b😀c"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["  padded  ","d"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a..b",".b"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["abcemoji 👍🏽 mix","line1\nline2"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["traß","straße"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["{name} has {count} items","{name} has {count} itemsab"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a日本語のテキスト","{name} has {count} items"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ΣΊΣΥΦΟΣ","Hello World"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["straße","straße"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["straße","src/a/b.ts"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["{name} has {count} items","key_name-1a:b:c"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ス","日本語のテキスト"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ab","ΣΊΣΥΦΟΣ﻿bom"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["tab\tseparatedabc",":"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["key_name-1line1\nline2","straße:"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a:b:c",":c"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["hello","ΣΊΣΥΦΟΣ"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":[":a.b.c","emoji 👍🏽 mix"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["./x/**/*.json","./x/**/*.json"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a..b","  padded  "],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["  padded  "," "],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["key_name-1","日本語のテキスト"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a..b","a..b"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ab","{name} has {count} items"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["hello world"," world"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a😀b😀c","c"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["{name} has {count} items","emoji 👍🏽 mix"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a😀b😀c","./x/**/*.json"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["nbu","İstanbul"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a😀b😀c日本語のテキスト","trailing."],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["{name} has {count} items","trailing."],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":[".leading",".leading"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":[".leading","a..b"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["﻿bom","trailing.key_name-1"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":[" has {count} items","😀{name} has {count} items"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["Hello World","{name} has {count} items"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["HELLO","Hello World"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["emoji 👍🏽 mix","  padded  "],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":[":",":"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["日本語のテキスト","  padded  "],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ab","ünïcödé"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["é","e"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ab","日本語のテキスト"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["c","a.b.c"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["trailing.","ünïcödéé"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a:b:c","src/a/b.ts"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["line1\nline2","﻿bom"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["abc","emoji 👍🏽 mix"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["Hello Worldns:key.path","./x/**/*.json"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["straße",":"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["  padded  ","ab"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["tab\tseparated","é  padded  "],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["line1\nline2./x/**/*.json","HELLO"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["😀HELLO","HELLO"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["./x/**/*.json","HELLOemoji 👍🏽 mix"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a.b.c","./x/**/*.json"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["./x/**/*.json",""],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["Hello World","ns:key.path"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":[":  padded  ","ns:key.path"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a..b","./x/**/*.jsona"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["","helloabc"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a😀b😀cemoji 👍🏽 mix","👍🏽 M"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["./x/**/*.json","emoji 👍🏽 mix"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["src/a/b.ts","ünïcödé"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["abcé","bcé"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["key_name-1","é"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["src/a/b.tsa😀b😀c",""],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":[".leadingkey_name-1","  padded  "],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ünïcödéa😀b😀c","abc"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":[":","line1\nline2ΣΊΣΥΦΟΣ"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a😀b😀c","😀"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["key_name-1straße","a"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["HELLO","ELLO"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["trailing.","Hello World"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["","./x/**/*.json"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a","A"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["﻿bom","line1\nline2"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a:b:c","a:"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["line1\nline2","😀key_name-1"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ünïcödé  padded  ","ab"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["hello worldhello world","straße"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["src/a/b.ts",".leading"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["Hello Worldünïcödé","日本語のテキスト"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["😀","ab"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a..b","hello"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a.","a..b"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["Y_NAME-1","key_name-1"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["İstanbul","a..b"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a:b:cé",""],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["trailing.","日本語のテキスト"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["😀","abc"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a..babc","abc"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["tab\tseparated","{name} has {count} items"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ab","ns:key.path日本語のテキスト"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["straße","日本語のテキスト"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ΣΊΣΥΦΟΣ:",":"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["abc","straße"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["{name} has {count} items"," {coun"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["﻿bom日本語のテキスト","a😀b😀c"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":[".leadinga:b:c","trailing."],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["{name} has {count} items﻿bom","  padded  line1\nline2"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["line1\nline2","😀"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["HELLO","{name} has {count} items"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a:b:c","a:b:c"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a:b:c","c"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["src/a/b.tstrailing.","hello"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["src/a/b.ts","é"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["emoji 👍🏽 mix{name} has {count} items","﻿bom"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ab","abca:b:c"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["é","straße"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["tab\tseparated","a.b.c"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["key_name-1",""],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["straße","😀"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["src/a/b.ts","abc"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["src/a/b.ts",""],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a.b.c","😀"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["src/a/b.tsa..b","SA..B"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["Hello World",".leading"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["{name} has {count} items","İstanbul"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["src/a/b.ts","rc/a/b."],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["😀a:b:c","😀a:b"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["İstanbul","emoji 👍🏽 mix"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["😀","trailing."],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["hello","straßehello world"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["HELLO","LO"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["key_name-1","-"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a..b","😀"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["tab\tseparated","par"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ünïcödé","trailing."],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["b","ab"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["  padded  ","emoji 👍🏽 mix"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["hello world./x/**/*.json","İstanbul"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ns:key.path","hello world"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["BOM","﻿bom"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a.b.c","Hello World"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a😀b😀cé","É"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["b","﻿bom"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ab",""],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["abcHello World","a"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["İstanbul","hello world"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a.b.c","ns:key.path"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":[".leadingline1\nline2",".leadinga"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["**/*","./x/**/*.json"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a😀b😀c","key_name-1日本語のテキスト"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["./x/**/*.json","é"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a.b.c","hello world"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["日本語のテキスト","a.b.cé"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ΣΊΣΥΦΟΣ","a.b.c{name} has {count} items"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["😀","ΣΊΣΥΦΟΣ"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ünïcödé","line1\nline2"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["é","emoji 👍🏽 mix"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["aba..b","key_name-1"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["trailing.İstanbul","ΣΊΣΥΦΟΣ"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["","日本語のテキストsrc/a/b.ts"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["key_name-1","Hello World"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["","İstanbul"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a","a"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a:b:c","a..bns:key.path"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["  padded  ",":"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["straße","e"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["/X/**","./x/**/*.jsona..b"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["straßea😀b😀c","😀"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["hello world","é"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["straße","a"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ine2","line1\nline2"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["HELLO","key_name-1"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ns:key.path","é"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["İstanbul","helloé"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a.b.c","key_name-1"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["  padded  tab\tseparated","a😀b😀ca"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["İstanbul","ul"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a😀b😀c","﻿bom"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["İstanbul","ünïcödé"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a.b.chello world","d"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["tab\tseparated","ed"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":[" wo","hello world"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["hellohello","ab"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["trailing.","{name} has {count} items"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["abc","Hello World"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["﻿BO","﻿bom"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["abkey_name-1","é{name} has {count} items"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["HELLO","é"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ΣΊΣΥΦΟΣHello World","src/a/b.ts"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["HELLO","O"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a.b.ctrailing.",""],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ΣΊΣΥΦΟΣé","straße"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a.b.c","b."],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["﻿bom","./x/**/*.json"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["HELLOΣΊΣΥΦΟΣ","ELLO"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["src/a/b.ts","a:b:c"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["﻿bom","key_name-1"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["line1\nline2","a:b:c"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["{name} has {count} items","h"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["hello world","abc"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["héllo wörld","src/a/b.ts"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["👍🏽 thumbs","src/a/b.ts"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["日本語","src/a/b.ts"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["","src/a/b.ts"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["é","src/a/b.ts"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["İstanbul","src/a/b.ts"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ılık ırmak","src/a/b.ts"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["👨‍👩‍👧 family","src/a/b.ts"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a b","src/a/b.ts"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["ΣΊΣΥΦΟΣ","src/a/b.ts"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a😀b","src/a/b.ts"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a²b x½ y①","src/a/b.ts"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["aⅠb Ⅻ","src/a/b.ts"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["a𐐀b 𝐀bc","src/a/b.ts"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["कि ٣٤","src/a/b.ts"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["﻿bom","héllo wörld"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["﻿bom","👍🏽 thumbs"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["﻿bom","日本語"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["﻿bom",""],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["﻿bom","é"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["﻿bom","İstanbul"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["﻿bom","straße"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["﻿bom","ılık ırmak"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["﻿bom","👨‍👩‍👧 family"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["﻿bom","a b"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["﻿bom","ΣΊΣΥΦΟΣ"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["﻿bom","a😀b"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["﻿bom","﻿bom"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["﻿bom","a²b x½ y①"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["﻿bom","aⅠb Ⅻ"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["﻿bom","a𐐀b 𝐀bc"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["﻿bom","कि ٣٤"],"fn":"TypeErrUnknown","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["string","int"],"fn":"TypeErrFlat","ok":"expected type string, got int"}
+{"args":["nil","string"],"fn":"TypeErrFlat","ok":"expected type \u003cnil\u003e, got string"}
+{"args":["error","[]byte"],"fn":"TypeErrFlat","ok":"expected type *errors.errorString, got []uint8"}
+{"args":["unknown","bool"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got bool"}
+{"args":["日本語","emoji 👍🏽"],"fn":"TypeErrFlat","ok":"expected type escalar.namedValue, got escalar.namedValue"}
+{"args":["boom","stack line 1\nstack line 2"],"fn":"HandlerErrorFlat","ok":"boom in:\nstack line 1\nstack line 2"}
+{"args":["","\u0000\n"],"fn":"HandlerErrorFlat","ok":" in:\n\u0000\n"}
+{"args":["日本語 👍🏽","frame"],"fn":"HandlerErrorFlat","ok":"日本語 👍🏽 in:\nframe"}
+{"args":["int64","uint64"],"fn":"TypeErrUnknown","ok":"expected type int64, got uint64"}
+{"args":["nil","nil"],"fn":"TypeErrUnknown","ok":"expected type \u003cnil\u003e, got \u003cnil\u003e"}

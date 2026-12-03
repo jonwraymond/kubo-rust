@@ -1,0 +1,47 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/work/kubo-upstream",
+  "unit": "rust/oracles/auth-scalar/auth.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "auth-scalar-rs",
+  "exports": [
+    {
+      "name": "AuthorizationHeaderFlat",
+      "file": "rust/oracles/auth-scalar/auth.go",
+      "line": 25,
+      "params": [
+        {
+          "name": "authorization",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "existing",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "useNil",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false,
+          "native_type": "bool"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string, error)",
+      "prototype": "func AuthorizationHeaderFlat(authorization, existing string, useNil bool) (string, error)"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

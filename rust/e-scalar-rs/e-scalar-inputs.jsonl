@@ -1,0 +1,10 @@
+{"fn":"TypeErrFlat","args":["string","int"]}
+{"fn":"TypeErrFlat","args":["nil","string"]}
+{"fn":"TypeErrFlat","args":["error","[]byte"]}
+{"fn":"TypeErrFlat","args":["unknown","bool"]}
+{"fn":"TypeErrFlat","args":["日本語","emoji 👍🏽"]}
+{"fn":"HandlerErrorFlat","args":["boom","stack line 1\nstack line 2"]}
+{"fn":"HandlerErrorFlat","args":["","\u0000\n"]}
+{"fn":"HandlerErrorFlat","args":["日本語 👍🏽","frame"]}
+{"fn":"TypeErrUnknown","args":["int64","uint64"]}
+{"fn":"TypeErrUnknown","args":["nil","nil"]}

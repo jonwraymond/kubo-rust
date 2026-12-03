@@ -1,0 +1,96 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/work/kubo-upstream",
+  "unit": "rust/oracles/e-scalar/e.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "e-scalar-rs",
+  "exports": [
+    {
+      "name": "TypeErrFlat",
+      "file": "rust/oracles/e-scalar/e.go",
+      "line": 40,
+      "params": [
+        {
+          "name": "expectedType",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "actualType",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func TypeErrFlat(expectedType, actualType string) string"
+    },
+    {
+      "name": "HandlerErrorFlat",
+      "file": "rust/oracles/e-scalar/e.go",
+      "line": 45,
+      "params": [
+        {
+          "name": "message",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "stack",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func HandlerErrorFlat(message, stack string) string"
+    },
+    {
+      "name": "TypeErrUnknown",
+      "file": "rust/oracles/e-scalar/e.go",
+      "line": 52,
+      "params": [
+        {
+          "name": "expectedType",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "actualType",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func TypeErrUnknown(expectedType, actualType string) string"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/root/work/kubo-upstream",
+  "unit": "rust/oracles/helpers-scalar/helpers.go",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "helpers-scalar-rs",
+  "exports": [
+    {
+      "name": "LifecycleCancelledFlat",
+      "file": "rust/oracles/helpers-scalar/helpers.go",
+      "line": 15,
+      "params": [],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func LifecycleCancelledFlat() bool"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}
